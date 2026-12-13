@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#173044">
+<meta name="description" content="巴黎短途独行攻略：机场进城、铁塔夜景、卢浮宫和额外半天备选。可离线阅读，导航与预约需联网。">
+<title>巴黎短途独行攻略</title>
+<style>
+:root{--ink:#193246;--ink2:#304c5d;--muted:#62727b;--paper:#f6f2e9;--white:#fffefa;--line:#d9dedb;--gold:#bd9152;--goldlight:#f2e4cb;--bluewash:#eaf1f3;--green:#276459;--greenwash:#e9f3ec;--warn:#80500f;--warnwash:#fff1d8;--radius:18px;--shadow:0 8px 26px #17304409}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}button,select,summary,input[type=checkbox]{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b58033;outline-offset:4px}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}button{color:inherit}h1,h2,h3,h4,p{margin:0}h2{font-size:25px;line-height:1.35;letter-spacing:-.5px}h3{font-size:19px;line-height:1.45}p+ p{margin-top:10px}ul,ol{margin:10px 0 0;padding-left:1.25em}li+li{margin-top:5px}.wrap{width:min(1080px,calc(100% - 44px));margin:auto}.hero{background:var(--ink);color:#fff9eb;padding:36px 0 30px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-110px;top:-140px;width:450px;height:450px;border:1px solid #ffffff10;border-radius:50%;pointer-events:none}.eyebrow{font-size:12px;letter-spacing:3px;font-weight:600;color:#d1b78e;text-transform:uppercase}.hero-grid{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;margin-top:14px}.hero h1{font-size:clamp(32px,5vw,51px);letter-spacing:-1.6px;line-height:1.2;font-weight:720}.subtitle{font-size:15px;max-width:690px;color:#e0e9e9;margin-top:15px;line-height:1.8}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}.ghost-button{border:1px solid #ffffff50;background:#ffffff08;color:inherit;border-radius:10px;padding:9px 15px;font-size:14px;min-height:42px}.hero-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:25px;font-size:12px;color:#e0e8e8}.hero-meta span{border:1px solid #ffffff25;border-radius:99px;padding:3px 11px}.hero-meta .date{color:#f3d6a8;border-color:#f3d6a84d}.intro{margin:24px 0 18px}.pending{background:var(--warnwash);border-left:3px solid var(--gold);padding:15px 18px;border-radius:0 12px 12px 0;color:#654a23;font-size:14px}.pending strong{display:block;color:#573d17;margin-bottom:4px}.pending-list{display:flex;gap:4px 20px;flex-wrap:wrap;padding-left:1.15em;margin-top:5px}.pending-list li{margin:0}.assumptions{margin-top:10px;font-size:13px;color:var(--muted)}.assumptions summary{padding:4px 0;color:var(--ink2);width:fit-content}.config{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}.config-title{display:flex;align-items:center;gap:10px;margin-bottom:15px;font-size:15px;font-weight:650}.config-title span{font-weight:400;font-size:12px;color:var(--muted)}.control-grid{display:grid;grid-template-columns:1.3fr 1fr auto;gap:18px;align-items:end}.field{display:flex;flex-direction:column;gap:7px;font-size:13px;color:var(--muted)}select{width:100%;min-height:45px;padding:9px 34px 9px 12px;border-radius:9px;border:1px solid #bbc9cc;background:#fffefa;color:var(--ink);font-size:14px;appearance:auto}.weather-switch{display:flex;gap:9px;align-items:center;min-height:45px;font-size:14px;white-space:nowrap}.weather-switch input{accent-color:var(--green);width:19px;height:19px}.scenario-note{margin-top:16px;padding:13px 15px;background:var(--bluewash);border-radius:10px;font-size:14px;color:var(--ink2)}.airport-info{margin-top:12px;font-size:13px;color:var(--muted)}.airport-info summary{display:flex;gap:8px;align-items:baseline;color:var(--ink2);list-style:none}.airport-info summary:before{content:"+";font-weight:700;color:var(--gold)}.airport-info[open] summary:before{content:"−"}.airport-info ul{margin:10px 0 0 17px}.tabs-wrap{position:sticky;top:0;z-index:10;background:#f6f2e9f5;backdrop-filter:blur(12px);border-bottom:1px solid #d6dcd9;margin-top:23px}.tabs{display:flex;gap:9px;padding:11px 0;overflow:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{padding:10px 18px;border:0;background:transparent;color:var(--muted);border-radius:10px;white-space:nowrap;font-size:14px;font-weight:600;min-height:44px}.tab[aria-selected=true]{background:var(--ink);color:#fff9eb}.tab small{font-weight:400;opacity:.75;margin-left:5px;font-size:11px}.panel{padding-top:28px;padding-bottom:40px;animation:show .16s ease-out}.panel[hidden]{display:none}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:25px;margin-bottom:22px}.section-head p{font-size:14px;color:var(--muted);margin-top:6px;max-width:800px}.section-label{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:650;margin-bottom:6px}.small-badge{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--goldlight);color:#775624;white-space:nowrap}.timeline{display:flex;flex-direction:column;gap:15px}.event{display:grid;grid-template-columns:122px 1fr;gap:20px;position:relative}.event-time{font-variant-numeric:tabular-nums;font-size:16px;font-weight:650;padding-top:19px;line-height:1.45;color:var(--ink2)}.event-content{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:18px 21px;box-shadow:0 3px 12px #1c354403;min-width:0}.event-head{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.event-title{font-size:18px;font-weight:650;line-height:1.5}.event-tag{font-size:11px;line-height:1.5;padding:3px 8px;background:var(--bluewash);color:#3b5c65;border-radius:5px;white-space:nowrap}.event-summary{font-size:14px;color:#425963;margin-top:7px}.event-bottom{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}.link-pill{font-size:12px;border:1px solid #cfd9d6;color:#305a55;padding:4px 10px;border-radius:7px;text-decoration:none;display:inline-flex;align-items:center;gap:5px;min-height:32px}.link-pill:hover{background:var(--greenwash)}.source-links{display:inline-flex;gap:6px;font-size:11px;align-items:center;flex-wrap:wrap}.source-links a{text-decoration:none;color:var(--muted);padding:2px 3px}.event details{border-top:1px solid #e6e9e3;margin-top:13px;padding-top:8px;font-size:13px;color:#49616a}.event details summary{color:var(--ink2);font-size:12px;line-height:1.8;min-height:30px;padding-top:3px;width:fit-content}.event details ul{margin:6px 0 3px}.rain-note{font-size:13px;background:#edf3f7;color:#3a596e;padding:10px 12px;margin-top:12px;border-radius:8px}.rain-note strong{font-weight:650}.empty{padding:20px;border:1px dashed var(--line);border-radius:12px;font-size:14px;color:var(--muted)}.route-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:25px 0 0}.route-box summary{font-weight:650;font-size:17px}.route-box .route-intro{font-size:13px;color:var(--muted);margin-top:8px}.route-list{list-style:none;counter-reset:route;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:17px}.route-list li{counter-increment:route;position:relative;padding:14px 14px 14px 45px;background:#f5f4ec;border-radius:10px;margin:0}.route-list li:before{content:counter(route);position:absolute;left:15px;top:16px;width:20px;height:20px;background:var(--ink);color:#fff9eb;font-size:11px;text-align:center;line-height:20px;border-radius:50%}.route-list strong{font-size:14px;display:block}.route-list p{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.8}.extension-note{padding:16px 19px;border-radius:12px;background:var(--warnwash);color:#755320;font-size:14px;margin-bottom:20px}.practical-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.practical-card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:21px;min-width:0}.practical-card .card-intro{font-size:13px;color:var(--muted);margin-top:7px}.info-item{padding-top:13px;margin-top:13px;border-top:1px solid #e5e8e2}.info-item:first-of-type{margin-top:10px}.info-item h4{font-size:14px;font-weight:650}.info-item p{font-size:13px;color:#49616a;margin-top:5px;white-space:pre-line}.info-item .link-pill{margin-top:7px}.practical-wide{grid-column:1/-1}.budget-table{border-collapse:collapse;width:100%;margin-top:15px;font-size:13px;text-align:left}.budget-table th{font-weight:500;color:var(--muted);padding:9px 10px;border-bottom:1px solid #cfd8d4}.budget-table td{padding:11px 10px;border-bottom:1px solid #e4e8e0;vertical-align:top}.budget-table td:first-child{width:23%;color:var(--ink2)}.budget-table td:nth-child(2){width:22%;font-weight:600;white-space:nowrap}.budget-table td:nth-child(3){color:var(--muted)}.check-header{display:flex;align-items:center;gap:14px;justify-content:space-between}.check-count{font-size:12px;color:var(--green);font-variant-numeric:tabular-nums}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:15px}.checkrow{display:flex;gap:11px;align-items:flex-start;font-size:13px;padding:9px 0;color:var(--ink2);cursor:pointer}.checkrow input{width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:var(--green)}.checkrow:has(input:checked) span{color:#7c8988;text-decoration:line-through;text-decoration-color:#adb9b4}.check-help{font-size:11px;color:var(--muted);margin-top:10px}.source-section{margin-top:22px;background:transparent}.source-section summary{font-size:14px;font-weight:600;width:fit-content}.source-intro{font-size:12px;color:var(--muted);margin:10px 0 0}.source-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin-top:16px}.source-list li{margin:0;padding:10px 0;border-top:1px solid #d9dfd9;scroll-margin-top:95px;font-size:12px;min-width:0}.source-list li:target{background:var(--goldlight);border-radius:6px;padding:10px}.source-list a{font-weight:550;overflow-wrap:anywhere}.source-list .source-note{font-size:11px;margin-top:3px;color:var(--muted)}.footer{border-top:1px solid var(--line);padding:21px 0 30px;font-size:12px;color:var(--muted)}.footer strong{color:var(--ink2)}.footer-row{display:flex;gap:25px;align-items:start;justify-content:space-between}.footer-note{max-width:800px}.top-link{white-space:nowrap;text-decoration:none;font-size:12px}.toast{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);padding:9px 16px;border-radius:8px;background:var(--ink);color:#fff9eb;font-size:12px;z-index:30;box-shadow:0 6px 24px #0002;max-width:85vw;text-align:center}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.js-warning{padding:25px;color:#704709;background:#fff1d8}.print-only{display:none}@keyframes show{from{opacity:.65;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.wrap{width:calc(100% - 30px)}.hero{padding:27px 0 25px}.hero-grid{grid-template-columns:1fr;gap:19px}.hero h1{font-size:35px;letter-spacing:-1px}.hero-actions{gap:8px}.ghost-button{font-size:12px;padding:7px 12px;min-height:36px}.hero-meta{margin-top:19px;gap:7px;font-size:11px}.hero-meta span{padding:3px 9px}.subtitle{font-size:14px}.intro{margin-top:18px}.pending{font-size:12px;padding:13px 15px}.pending-list{display:block}.pending-list li+li{margin-top:3px}.config{padding:17px 16px}.config-title{display:block;font-size:14px;margin-bottom:13px}.config-title span{display:block;margin-top:3px}.control-grid{grid-template-columns:1fr 1fr;gap:12px}.weather-switch{grid-column:1/-1;min-height:32px;font-size:13px}select{font-size:12px;padding-left:8px;min-height:43px}.field{font-size:12px;gap:5px}.scenario-note{font-size:12px;line-height:1.8;margin-top:11px;padding:11px 12px}.airport-info{font-size:12px}.airport-info summary{align-items:start}.tabs-wrap{margin-top:19px}.tabs{gap:5px;padding:9px 0}.tab{font-size:12px;padding:8px 12px;min-height:39px}.tab small{display:none}.panel{padding-top:23px;padding-bottom:28px}h2{font-size:23px}.section-head{margin-bottom:18px;gap:12px}.section-head p{font-size:12px}.small-badge{font-size:10px;padding:4px 8px}.event{grid-template-columns:1fr;gap:7px}.event-time{font-size:13px;padding:0 0 0 3px;display:flex;align-items:center;gap:8px}.event-time:before{content:"";height:6px;width:6px;background:var(--gold);border-radius:50%;flex:0 0 auto}.timeline{gap:19px}.event-content{padding:16px}.event-title{font-size:16px}.event-tag{font-size:10px;white-space:normal;flex:0 0 auto;max-width:33%;text-align:center}.event-summary{font-size:13px}.event details{font-size:12px}.event-bottom{gap:7px;margin-top:11px}.link-pill{font-size:11px;min-height:34px;padding:4px 9px}.rain-note{font-size:12px}.route-box{padding:17px}.route-box summary{font-size:15px}.route-list{grid-template-columns:1fr;gap:9px}.route-list strong{font-size:13px}.route-list p{font-size:12px}.extension-note{font-size:12px;padding:13px 15px}.practical-grid{grid-template-columns:1fr;gap:15px}.practical-card{padding:18px}.practical-card h3{font-size:17px}.practical-wide{grid-column:auto}.budget-table{font-size:12px}.budget-table th,.budget-table td{padding:10px 5px}.budget-table td:first-child{width:26%}.budget-table td:nth-child(2){width:23%;white-space:normal}.checklist{grid-template-columns:1fr;gap:2px}.checkrow{font-size:12px;padding:8px 0}.source-list{grid-template-columns:1fr;gap:3px}.footer{font-size:11px}.footer-row{gap:15px}.top-link{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.panel{animation:none}}
+@media print{@page{size:A4;margin:15mm}body{background:white;color:#152f3e;font-size:11px;line-height:1.6}.wrap{width:100%}.hero{background:white;color:#152f3e;padding:0 0 12px;border-bottom:2px solid #173044}.hero:after,.hero-actions,.intro,.config,.tabs-wrap,.top-link,.toast{display:none!important}.hero-grid{display:block;margin-top:3px}.eyebrow{color:#6f5334}.hero h1{font-size:27px}.subtitle{color:#3a5260;font-size:11px;line-height:1.65;margin-top:9px}.hero-meta{color:#445a65;font-size:10px;margin-top:10px}.hero-meta span,.hero-meta .date{border:0;color:#3b5260;padding:0;margin-right:10px}.panel,.panel[hidden]{display:block!important;padding:18px 0 7px;animation:none}.panel[data-print-skip=true]{display:none!important}h2{font-size:19px}h3{font-size:15px}.section-head{margin-bottom:12px}.section-head p{font-size:10px}.small-badge{display:none}.event{grid-template-columns:90px 1fr;gap:12px;break-inside:avoid}.event-time{font-size:12px;padding-top:10px}.timeline{gap:9px}.event-content{padding:10px 13px;box-shadow:none;border-radius:8px}.event-title{font-size:13px}.event-summary,.event details,.rain-note{font-size:10px}.event details{padding-top:4px;margin-top:6px}.event details summary{display:none}details>*:not(summary){display:block!important}.event-bottom{margin-top:6px}.link-pill{border:0;padding:0;min-height:0;font-size:9px}.event-tag{font-size:9px}.source-links{font-size:8px}.event details ul{display:block!important}.route-box{padding:12px;margin-top:13px;break-inside:avoid}.route-box summary{font-size:14px}.route-box .route-intro{font-size:10px}.route-list{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}.route-list strong{font-size:11px}.route-list p{font-size:9px}.route-list li{padding:9px 10px 9px 37px}.route-list li:before{left:10px;top:11px}.practical-grid{gap:12px}.practical-card{padding:13px;break-inside:avoid;border-radius:8px}.info-item h4{font-size:11px}.info-item p,.practical-card .card-intro{font-size:10px}.info-item{padding-top:7px;margin-top:7px}.checklist{display:grid!important;grid-template-columns:1fr 1fr;gap:3px 15px}.checkrow{font-size:10px;padding:4px 0}.checkrow input{height:12px;width:12px}.budget-table{font-size:10px}.budget-table th,.budget-table td{padding:6px 7px}.source-section{margin-top:15px;break-before:avoid}.source-list{display:grid!important;grid-template-columns:1fr 1fr;gap:5px 15px}.source-list li{font-size:9px;padding:6px 0;break-inside:avoid}.source-list .source-note{font-size:8px}.footer{font-size:9px;padding-top:12px}.print-only{display:block!important;font-size:10px;padding:9px 0;color:#425963}.extension-note{font-size:10px;padding:10px 12px}.source-list a::after{content:" (" attr(href) ")";font-weight:400;font-size:7px;overflow-wrap:anywhere}a{color:#20594f}.check-help{font-size:9px}}
+.priority-note{background:var(--goldlight);border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:17px 20px;margin:0 0 24px;color:#61471f;break-inside:avoid}.priority-note h3{font-size:17px;color:#563d16}.priority-note p{font-size:13px;line-height:1.85;margin-top:7px}.priority-note .priority-main{font-size:14px;font-weight:600}.priority-note .source-links a{color:#6f542c}
+@media(max-width:760px){.priority-note{padding:14px 15px;margin-bottom:22px}.priority-note h3{font-size:15px}.priority-note p,.priority-note .priority-main{font-size:12px}}
+@media print{.priority-note{padding:11px 13px;margin-bottom:13px}.priority-note h3{font-size:13px}.priority-note p,.priority-note .priority-main{font-size:10px}}
+.rush-gate{margin-top:17px;background:#fff9ed;border:1px solid #d9bb83;border-radius:16px;padding:20px 22px}.rush-gate[hidden]{display:none!important}.rush-gate h2{font-size:19px;letter-spacing:0}.rush-intro{font-size:13px;color:#765a30;margin-top:7px}.rush-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:11px}.rush-eta-field{margin-top:9px;max-width:360px}.rush-eta-field input{border:1px solid #bbad96;border-radius:8px;background:var(--white);padding:9px 12px;font-size:15px;color:var(--ink);min-height:44px;width:100%}.gate-status{padding:12px 14px;margin-top:14px;border-radius:9px;font-size:13px;line-height:1.8;background:#f3e8d1;color:#66491e}.gate-status[data-state=blocked]{background:#fae7df;color:#803c24}.gate-status[data-state=window]{background:#e9f0f3;color:#294d62}.gate-milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:13px}.gate-milestones div{font-size:12px;color:#6d5736;padding-top:9px;border-top:1px solid #dfc9a5}.gate-milestones strong{display:block;font-size:14px;color:#59411f;font-variant-numeric:tabular-nums}.gate-reminder{font-size:11px;color:#765a30;margin-top:10px}.blocked-route{background:#faeee7;border:1px solid #e1c7b5;padding:20px;border-radius:13px;color:#784a30;font-size:14px}.blocked-route strong{display:block;font-size:16px;margin-bottom:7px}.blocked-route p+p{margin-top:8px}.experience-status{padding:18px 20px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;background:var(--goldlight);margin-bottom:21px}.experience-status h3{font-size:17px;color:#63491f}.experience-status p,.experience-status li{font-size:13px;color:#715b39;margin-top:6px}.experience-list{display:grid;grid-template-columns:1fr 1fr;gap:15px}.experience-item{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:19px}.experience-item h3{font-size:16px;margin-top:8px}.experience-decision{display:inline-block;font-size:11px;color:#365e62;background:var(--bluewash);border-radius:5px;padding:3px 8px}.experience-item p{font-size:13px;line-height:1.85;color:#49616a;margin-top:8px}.experience-item .source-links{margin-top:8px}.experience-leads{margin-top:24px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:21px}.experience-leads h3{font-size:17px}.experience-leads>p{font-size:12px;color:var(--muted);margin-top:7px}.experience-lead{padding-top:12px;margin-top:12px;border-top:1px solid #e2e7df}.experience-lead a{font-size:13px;font-weight:550}.experience-lead p{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.8}.experience-endnote{margin-top:17px;font-size:12px;color:var(--muted)}
+@media(max-width:760px){.rush-gate{padding:17px 16px}.rush-gate h2{font-size:16px}.rush-intro{font-size:12px}.rush-checks{grid-template-columns:1fr;gap:0}.rush-eta-field{max-width:none}.gate-status{font-size:12px}.gate-milestones{grid-template-columns:1fr;gap:7px}.gate-milestones div{display:flex;gap:13px;align-items:baseline;font-size:11px;padding-top:7px}.gate-milestones strong{font-size:13px;min-width:115px}.gate-reminder{font-size:10px}.blocked-route{padding:16px;font-size:12px}.blocked-route strong{font-size:14px}.experience-status{padding:15px 16px}.experience-status h3{font-size:15px}.experience-status p,.experience-status li{font-size:12px}.experience-list{grid-template-columns:1fr;gap:12px}.experience-item{padding:16px}.experience-item h3{font-size:15px}.experience-item p{font-size:12px}.experience-leads{padding:17px}.experience-leads h3{font-size:15px}.experience-lead a{font-size:12px}}
+@media print{.rush-gate{padding:12px;margin-top:14px;break-inside:avoid}.rush-gate h2{font-size:14px}.rush-intro,.gate-status{font-size:10px}.rush-checks,.rush-eta-field{display:none}.gate-milestones{grid-template-columns:repeat(3,1fr);gap:9px}.gate-milestones strong{font-size:11px}.gate-milestones div{font-size:9px}.gate-reminder{font-size:9px}.blocked-route{padding:12px;font-size:10px}.blocked-route strong{font-size:12px}.experience-status{padding:12px}.experience-status h3{font-size:13px}.experience-status p,.experience-status li{font-size:10px}.experience-list{gap:10px}.experience-item{padding:12px;break-inside:avoid}.experience-item h3{font-size:12px}.experience-item p{font-size:10px}.experience-decision{font-size:9px}.experience-leads{padding:13px}.experience-lead{break-inside:avoid}.experience-lead a,.experience-lead p{font-size:10px}.experience-endnote{font-size:9px}}
+.rush-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}.rush-fields .rush-eta-field{max-width:none;margin-top:0}.rush-airport-note{font-size:12px;color:#6c5330;margin-top:9px;line-height:1.85}
+@media(max-width:760px){.rush-fields{grid-template-columns:1fr;gap:12px}.rush-airport-note{font-size:12px}}
+@media print{.rush-fields{display:none}.rush-airport-note{font-size:10px}}
+.map-disclaimer{font-size:13px;line-height:1.9;padding:14px 17px;background:var(--bluewash);border-radius:11px;color:#3b5967;margin-bottom:18px}.map-controls{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:12px}.map-zoom-control{display:flex;align-items:center;gap:13px;font-size:12px;color:var(--ink2)}.map-zoom-control input{width:155px;accent-color:var(--ink)}.map-reset{min-height:38px;border:1px solid #bdcccb;border-radius:8px;padding:6px 13px;background:var(--white);font-size:12px}.map-plan-label{font-size:13px;color:var(--ink2);font-weight:600;margin-bottom:12px}.map-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr);gap:17px;align-items:start}.map-stage{position:relative;overflow:hidden;background:#fdfbf5;border:1px solid #cad6d4;border-radius:15px}.map-stage svg.reference-map{width:100%;height:auto;display:block;aspect-ratio:5/3}.map-stage .map-north{position:absolute;right:13px;top:10px;width:25px;height:45px;pointer-events:none;background:#fdfbf5e8;border-radius:5px}.map-stage-caption{position:absolute;left:11px;bottom:8px;right:45px;font-size:10px;line-height:1.5;color:#6a7a7b;background:#fdfbf5e8;width:fit-content;max-width:85%;padding:2px 5px;border-radius:3px;pointer-events:none}.map-point{cursor:pointer}.map-point:focus-visible{outline:none}.map-point:focus-visible .map-pin-bubble{stroke:#b58033;stroke-width:4}.map-pin-number{font:600 17px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;pointer-events:none}.map-detail{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.map-detail .detail-index{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:var(--ink);color:#fff9eb;font-size:13px;margin-bottom:8px}.map-detail h3{font-size:17px}.map-detail p{font-size:12px;color:#4c626d;line-height:1.9;margin-top:9px}.map-detail .link-pill{margin-top:11px}.map-legend{display:flex;gap:7px 17px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#526970}.map-legend span{display:inline-flex;gap:7px;align-items:center}.map-legend svg{width:31px;height:8px;flex:0 0 auto}.map-point-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:19px}.map-place-button{min-height:44px;display:flex;gap:9px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:9px;background:var(--white);padding:9px 11px;font-size:12px;color:var(--ink2)}.map-place-button[aria-pressed=true]{border-color:var(--green);background:var(--greenwash)}.map-place-button span:first-child{display:inline-flex;justify-content:center;align-items:center;height:23px;min-width:23px;border-radius:50%;font-size:11px;background:var(--bluewash);color:#355b64}.map-place-button[aria-pressed=true] span:first-child{background:var(--green);color:white}.map-place-button .map-place-name{min-width:0;line-height:1.6}.map-help{font-size:11px;color:var(--muted);margin-top:12px}.map-blocked{margin-bottom:15px;font-size:13px;color:#80512b;background:#faeee7;border-radius:9px;padding:12px 15px}
+@media(max-width:760px){.map-layout{grid-template-columns:1fr}.map-stage svg.reference-map{aspect-ratio:6/5}.map-controls{gap:9px}.map-zoom-control{font-size:11px;gap:9px}.map-zoom-control input{width:112px}.map-reset{font-size:11px;min-height:36px;padding:6px 10px}.map-disclaimer{font-size:12px;padding:12px 14px}.map-plan-label{font-size:12px}.map-detail{padding:16px}.map-detail h3{font-size:16px}.map-point-list{grid-template-columns:1fr 1fr;gap:8px}.map-place-button{font-size:11px;padding:8px}.map-stage-caption{font-size:9px}.map-help{font-size:10px}.map-blocked{font-size:12px}.map-pin-number{font-size:18px}}
+@media print{.map-controls{display:none}.map-disclaimer{font-size:10px;padding:10px}.map-layout{grid-template-columns:2fr 1fr;gap:12px}.map-stage{break-inside:avoid}.map-detail{font-size:10px;padding:12px}.map-detail h3{font-size:13px}.map-detail p{font-size:10px}.map-point-list{grid-template-columns:repeat(3,1fr);gap:6px}.map-place-button{font-size:9px;min-height:28px;padding:6px}.map-help,.map-legend{font-size:9px}.map-blocked{font-size:10px}}
+.personal-settings{margin-top:18px;background:var(--white);border:1px solid var(--line);border-radius:15px;padding:17px 20px}.personal-settings>summary{font-size:15px;font-weight:650;color:var(--ink);line-height:1.8}.personal-settings>summary small{font-size:11px;font-weight:400;color:var(--muted);margin-left:9px}.personal-timezone{font-size:12px;color:var(--muted);margin:12px 0}.personal-fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 17px}.personal-fields .wide-field{grid-column:1/-1}.personal-fields input,.personal-fields textarea{width:100%;min-height:43px;border:1px solid #bbc9cc;border-radius:8px;padding:9px 11px;background:var(--white);color:var(--ink);font-size:13px;line-height:1.6}.personal-fields input[type=checkbox]{min-height:0}.personal-fields .field[hidden]{display:none!important}.personal-advanced{border-top:1px solid #e2e7df;margin-top:17px;padding-top:11px}.personal-advanced>summary{font-size:13px;color:var(--ink2);padding:4px 0}.personal-advanced .personal-fields{margin-top:13px}.personal-verify{margin-top:12px;font-size:12px}.personal-verify[hidden]{display:none}.personal-notes{font-size:11px;line-height:1.9;color:var(--muted);margin-top:11px}.personal-reset{border:1px solid #ccd6d2;background:transparent;border-radius:8px;padding:7px 12px;min-height:36px;font-size:11px;margin-top:14px}.personal-results{margin-top:13px;padding:17px 20px;background:#eaf0ef;border-radius:12px;color:#31554f;font-size:13px}.personal-results h3{font-size:16px;margin-bottom:7px}.personal-results p+p{margin-top:7px}.personal-result-state{display:inline-block;font-size:11px;padding:3px 8px;border-radius:5px;background:#ffffff9c;color:#3b645d;margin-bottom:9px}.personal-milestones{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:13px}.personal-milestones>div{padding:10px 11px;border:1px solid #c3d2cb;border-radius:9px;background:#ffffff75;min-width:0}.personal-milestones strong{font-size:17px;display:block;color:#244a43;font-variant-numeric:tabular-nums;line-height:1.6}.personal-milestones span{font-size:11px;color:#526d67}.personal-parameters{font-size:11px;line-height:1.8;margin-top:10px;color:#59716b}.personal-nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.personal-warning{margin-top:11px;background:#fff0d9;border-left:3px solid #bb8c48;color:#71501e;padding:11px 13px;border-radius:0 8px 8px 0;font-size:12px}.personal-warning strong{font-weight:650}.personal-switches{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.personal-switches button{padding:6px 10px;min-height:34px;border:1px solid #bba57e;border-radius:7px;background:#fffaf1;color:#71501e;font-size:11px}.personal-pdf-note{font-size:11px;margin-top:10px;color:#56706a}.schedule-adjustment{padding:13px 16px;margin-bottom:17px;background:var(--bluewash);border-radius:10px;font-size:12px;line-height:1.85;color:#3c5d69}.removed-events{font-size:12px;color:#6b767a;border:1px dashed #c5ceca;border-radius:10px;padding:11px 14px;margin-top:15px}.removed-events summary{font-size:12px}.removed-events ul{font-size:11px;line-height:1.8}.map-destination-note{font-size:12px;border-top:1px solid var(--line);margin-top:17px;padding-top:13px;color:var(--muted)}
+@media(max-width:760px){.personal-settings{padding:15px}.personal-settings>summary{font-size:13px}.personal-settings>summary small{display:block;margin-left:0;font-size:10px}.personal-fields{grid-template-columns:1fr;gap:11px}.personal-fields .wide-field{grid-column:auto}.personal-fields input{font-size:12px}.personal-results{padding:15px;font-size:12px}.personal-results h3{font-size:14px}.personal-milestones{grid-template-columns:1fr 1fr;gap:8px}.personal-milestones strong{font-size:15px}.personal-parameters{font-size:10px}.personal-warning{font-size:11px}.personal-pdf-note{font-size:10px}.schedule-adjustment{font-size:11px;padding:11px 13px}.personal-timezone{font-size:11px}}
+@media print{.personal-settings{display:none!important}.personal-results{padding:11px;font-size:10px;break-inside:avoid}.personal-results h3{font-size:13px}.personal-milestones strong{font-size:13px}.personal-milestones span,.personal-parameters,.personal-pdf-note{font-size:8px}.personal-warning{font-size:9px}.personal-switches{display:none}.schedule-adjustment{font-size:9px;padding:9px}.removed-events{font-size:9px}.removed-events ul{font-size:8px}}
+
+/* Mobile publishing adjustments: content and itinerary logic remain unchanged. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.pdf-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#f3d6a8;border-color:#f3d6a8;color:#193246;text-decoration:none;font-weight:650}
+.mobile-use-note{font-size:14px;line-height:1.8;color:#dce7e7;margin-top:15px;max-width:790px}
+@media(max-width:760px){
+ body{font-size:16px;line-height:1.8}
+ .subtitle,.pending,.assumptions,.scenario-note,.airport-info,.section-head p,.event-summary,.event details,.rain-note,.empty,.route-box .route-intro,.route-list p,.extension-note,.practical-card .card-intro,.info-item p,.budget-table,.checkrow,.priority-note p,.priority-note .priority-main,.rush-intro,.rush-airport-note,.gate-status,.blocked-route,.experience-status p,.experience-status li,.experience-item p,.experience-lead p,.experience-endnote,.experience-leads p,.map-blocked,.map-disclaimer,.map-detail p,.personal-results,.personal-warning,.schedule-adjustment,.removed-events,.removed-events ul{font-size:16px}
+ .hero-meta,.hero-meta span,.mobile-use-note,.field,.config-title span,.weather-switch,.section-label,.small-badge,.event-time,.event-tag,.event details summary,.link-pill,.source-links,.check-count,.check-help,.source-intro,.source-list li,.source-list .source-note,.footer,.top-link,.eyebrow,.gate-reminder,.gate-milestones div,.experience-decision,.map-zoom-control,.map-plan-label,.map-place-button,.map-help,.map-stage-caption,.map-legend,.personal-settings>summary small,.personal-timezone,.personal-advanced>summary,.personal-verify,.personal-notes,.personal-result-state,.personal-milestones span,.personal-parameters,.personal-pdf-note,.removed-events summary{font-size:14px}
+ .config-title,.route-list strong,.info-item h4,.experience-lead a,.personal-settings>summary,.map-detail h3,.personal-results h3{font-size:16px}
+ .event-title,.priority-note h3,.experience-status h3,.experience-item h3{font-size:18px}
+ .gate-milestones strong,.personal-milestones strong{font-size:17px}
+ .control-grid{grid-template-columns:1fr}
+ select,input:not([type=checkbox]):not([type=range]),textarea,.personal-fields input:not([type=checkbox]),.personal-fields textarea,.rush-eta-field input{font-size:16px;min-height:48px;max-width:100%}
+ button,.ghost-button,.tab,.map-reset,.map-place-button,.personal-reset,.personal-switches button{font-size:14px;min-height:44px;min-width:44px}
+ .link-pill{min-height:44px;padding:8px 11px;justify-content:center}
+ .ghost-button{padding:9px 13px}
+ .weather-switch,.checkrow{min-height:44px}
+ summary,.event details summary,.assumptions summary,.personal-advanced>summary{min-height:44px;padding-top:8px;padding-bottom:8px}
+ .source-links a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:14px;padding:0}
+ .source-list a{display:inline-block;min-height:44px;padding:7px 0}
+ input[type=checkbox]{width:22px;height:22px;flex-shrink:0}
+ input[type=range]{min-height:44px}
+ .map-zoom-control{flex-wrap:wrap}
+ .map-point-list{grid-template-columns:1fr}
+ .event-content,.personal-results,.map-detail,.budget-table{overflow-wrap:anywhere}
+ .budget-table th,.budget-table td{font-size:16px}
+ .personal-result-state{line-height:1.6}
+ .map-place-button span:first-child,.map-detail .detail-index{font-size:14px}
+ .map-stage-caption{font-size:14px;line-height:1.45}
+ .small-badge{white-space:normal;line-height:1.5}
+ .section-head{align-items:flex-start}
+}
+@media print{.mobile-use-note{display:none!important}}
+
+
+.online-map-toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:11px}
+.online-map-toolbar button{min-height:44px;font-size:14px;padding:8px 12px;border:1px solid #bdcccb;border-radius:8px;background:var(--white)}
+.online-map-status{font-size:14px;line-height:1.8;color:#49626e;margin-bottom:10px}
+.online-map-status[data-state=error],.online-map-status[data-state=degraded],.online-map-status[data-state=local]{padding:12px;background:var(--warnwash);border-radius:9px;color:#735123;font-size:16px}
+.online-map-canvas{height:460px;width:100%;border:1px solid #cad6d4;border-radius:14px;background:#eef1eb;isolation:isolate;z-index:0}
+.online-map-canvas[hidden]{display:none!important}
+.online-map-canvas iframe{width:100%;height:100%;border:0;border-radius:inherit;display:block}
+.online-map-attribution{font-size:14px;line-height:1.8;margin-top:8px;color:var(--muted)}
+.online-map-attribution a{min-height:44px;display:inline-flex;align-items:center}
+.online-map-pin-shell{background:transparent;border:0;display:flex;align-items:center;justify-content:center}
+.online-map-pin{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#fffefa;color:#5c747a;border:2px solid #8a9d9d;box-shadow:0 2px 7px #17304426;font:650 15px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.online-map-pin.is-active{color:#173044;border-color:#173044}.online-map-pin.is-selected{color:white;border-color:#276459;background:#276459}
+.online-map-popup{font-size:16px;line-height:1.7;color:#193246}.online-map-popup strong{font-size:17px}.online-map-popup p{font-size:16px;line-height:1.7;margin:8px 0}.online-map-popup .link-pill{font-size:14px;min-height:44px}
+#online-map-canvas .leaflet-control-zoom a{width:44px;height:44px;line-height:44px;font-size:24px}
+#online-map-canvas .leaflet-control-attribution{font-size:12px;line-height:1.6;background:#fffefae8}
+.offline-map-details{margin-top:23px;padding:15px;border:1px solid var(--line);border-radius:13px;background:#fffefa80}
+.offline-map-details>summary{font-size:16px;font-weight:600;min-height:44px;padding:8px 0}
+.offline-map-details .map-disclaimer{margin-top:10px}.offline-map-details .map-stage{margin-top:10px}
+@media(max-width:760px){.online-map-canvas{height:410px}.online-map-status{font-size:16px}.offline-map-details{padding:12px}.online-map-attribution{font-size:14px}}
+@media print{.online-map-card{display:none!important}.offline-map-details{border:0;padding:0}.offline-map-details>summary{font-size:13px}.offline-map-details>*:not(summary){display:block!important}}
+
+</style>
+</head>
+<body id="top">
+<noscript><div class="js-warning">请在浏览器中启用 JavaScript 以查看交互攻略；随附的 PDF 可直接离线查阅。</div></noscript>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Paris · A short winter stay</div>
+  <div class="hero-grid"><div><h1 id="page-title">巴黎短途独行攻略</h1><p class="subtitle" id="subtitle"></p></div><div class="hero-actions"><a class="ghost-button pdf-button" id="pdf-link" href="./paris_solo_pocket.pdf" target="_blank" rel="noopener noreferrer">查看两页PDF ↗</a><button type="button" class="ghost-button" id="print-button">打印详细版</button><button type="button" class="ghost-button" id="checklist-button">出门前清单 ↗</button></div></div>
+  <div class="hero-meta"><span class="date" id="date-label"></span><span id="time-zone"></span><span>正文可离线阅读</span><span id="updated"></span></div>
+  <p class="mobile-use-note">手机中若预览异常，请在 Safari / Chrome 打开。输入只在当前浏览器保存，不会自动与朋友同步。</p>
+</div></header>
+<main class="wrap">
+  <div class="intro"><div class="pending" id="pending-block" hidden></div><details class="assumptions" id="assumptions-block" hidden><summary>行程前提与使用说明</summary><ul id="assumptions-list"></ul></details></div>
+  <section class="config" aria-label="行程条件">
+    <div class="config-title">按你的安排切换路线<span>选择方案，并在下方填写到达方式与地点；首日入馆须另核对票、寄存和真实到达窗口。</span></div>
+    <div class="control-grid">
+      <label class="field">游玩方案<select id="scenario-select"></select></label>
+      <label class="field" id="arrival-airport-selector">抵达机场 · 与到达设置同步<select id="airport-select"></select></label>
+      <label class="weather-switch"><input type="checkbox" id="rain-toggle"><span>下雨 / 想少走路</span></label>
+    </div>
+    <div class="scenario-note" id="scenario-note" role="status" aria-live="polite"></div>
+    <details class="airport-info" id="airport-info"><summary id="airport-summary"></summary><ul id="airport-details"></ul></details>
+  </section>
+  <section class="rush-gate" id="rush-gate" aria-labelledby="rush-gate-title" hidden>
+    <h2 id="rush-gate-title">B · 首日入馆的执行条件</h2>
+    <p class="rush-intro" id="rush-intro">想把卢浮宫放在首日时，先按实际票面、寄存确认和实时导航核对条件。</p>
+    <p class="rush-airport-note" id="rush-airport-note"></p>
+    <div class="rush-checks">
+      <label class="checkrow"><input type="checkbox" id="rush-ticket"><span id="rush-ticket-label">已持13日16:30有效时段票</span></label>
+      <label class="checkrow"><input type="checkbox" id="rush-storage"><span>已确认寄存点接受我的箱子尺寸，并可按计划办理寄存</span></label>
+    </div>
+    <div class="rush-fields"><label class="field">已选择的寄存点<select id="rush-storage-select"></select></label><label class="field rush-eta-field">预计抵达寄存点 · 按实时导航填写<input type="time" id="rush-eta" step="60" aria-describedby="rush-status"></label><label class="field rush-eta-field">预计办妥寄存后到正确入口 · 自行填写<input type="time" id="rush-entrance-eta" step="60" aria-describedby="rush-status"></label></div>
+    <p class="gate-reminder" id="rush-cutoff-note">本攻略预留线：不晚于16:10到寄存点，再办理寄存并前往入口。</p>
+    <div class="gate-status" id="rush-status" data-state="pending" role="status" aria-live="polite"></div>
+    <div class="gate-milestones">
+      <div><strong id="rush-entrance-target">16:15–16:25</strong><span>到正确入口的目标时间</span></div>
+      <div><strong id="rush-stop-time">16:30</strong><span>还未到正确入口，停止追赶</span></div>
+      <div><strong id="rush-official-times">17:00 / 17:30</strong><span>官方最后入场 / 开始清场</span></div>
+    </div>
+    <p class="gate-reminder">以上为本攻略的预留与止损线；勾选条件不构成入场许可，现场安检、排队和临时调整仍可能使计划失败。</p>
+  </section>
+  <details class="personal-settings" id="personal-settings">
+    <summary>填写到达、住宿和离开巴黎的信息<small>自动刷新夜景、次晨入馆、取箱与启程时间</small></summary>
+    <p class="personal-timezone" id="personal-timezone">全部日期和时间均按巴黎当地时间填写。</p>
+    <div class="personal-fields">
+      <label class="field">到达方式<select id="a-mode"></select></label>
+      <label class="field">预计到达日期时间 · 巴黎当地<input id="a-datetime" type="datetime-local"></label>
+      <label class="field" id="a-airport-field">抵达机场<select id="a-airport"></select></label>
+      <label class="field" id="a-station-field">抵达车站<select id="a-station"></select></label>
+      <label class="field wide-field" id="a-custom-station-field">自定义抵达车站名称与地址<input id="a-custom-station" type="text" maxlength="300" autocomplete="off"></label>
+      <label class="field">住宿片区 · 地图只标区域参考<select id="p-hotel-area"></select></label>
+      <label class="field">酒店名称 · 可选<input id="p-hotel-name" type="text" maxlength="160" autocomplete="off"></label>
+      <label class="field wide-field">酒店完整地址 · 用于导航，不自动定位<input id="p-hotel-address" type="text" maxlength="500" autocomplete="off"></label>
+      <label class="field wide-field">市内出行偏好 · 机场接驳另核<select id="p-city-transport"><option value="ride">Uber / 正规出租车优先</option><option value="public">公共交通优先</option></select></label>
+      <label class="field">离开方式<select id="p-mode"><option value="unknown">下一程尚未确定</option><option value="end">仅设置结束游玩时间</option><option value="flight">飞机起飞</option><option value="train">火车发车</option></select></label>
+      <label class="field">离开 / 截止日期时间 · 巴黎当地<input id="p-datetime" type="datetime-local"></label>
+      <label class="field" id="p-airport-field">出发机场<select id="p-airport"></select></label>
+      <label class="field" id="p-station-field">出发车站<select id="p-station"></select></label>
+      <label class="field" id="p-custom-station-field">自定义车站名称与地址<input id="p-custom-station" type="text" maxlength="300" autocomplete="off"></label>
+      <label class="field" id="p-service-field">交通类型<select id="p-service"></select></label>
+      <label class="field wide-field" id="p-trip-note-field">航班 / 车次与其他备注 · 可选<input id="p-trip-note" type="text" maxlength="300" autocomplete="off"></label>
+    </div>
+    <details class="personal-advanced"><summary>调整交通与缓冲 · 初始数值为规划预留</summary>
+      <div class="personal-fields">
+        <label class="field">到达手续 / 出站 · 分钟<input id="a-exit" type="number" min="0" max="1440" step="1"></label>
+        <label class="field">抵达机场 / 车站 → 酒店 · 分钟<input id="a-transfer" type="number" min="0" max="1440" step="1"></label>
+        <label class="field">到店寄存 / 放箱 · 分钟<input id="a-drop" type="number" min="0" max="1440" step="1"></label>
+        <label class="field">酒店 → 铁塔观景台 · 分钟<input id="a-to-tower" type="number" min="0" max="1440" step="1"></label>
+        <label class="field">酒店 → 卢浮宫入口 · 分钟<input id="p-to-louvre" type="number" min="0" max="1440" step="1"></label>
+        <label class="field" id="p-lead-field">提前到正确机场 / 车站 · 分钟<input id="p-lead" type="number" min="0" max="1440" step="1"></label>
+        <label class="field" id="p-transfer-field">酒店 → 机场 / 车站门到门 · 分钟<input id="p-transfer" type="number" min="0" max="1440" step="1"></label>
+        <label class="field" id="p-to-hotel-field">最后景点 → 酒店 · 分钟<input id="p-to-hotel" type="number" min="0" max="1440" step="1"></label>
+        <label class="field" id="p-luggage-field">到店取箱与整理 · 分钟<input id="p-luggage" type="number" min="0" max="1440" step="1"></label>
+        <label class="field" id="p-buffer-field">额外交通机动 · 分钟<input id="p-buffer" type="number" min="0" max="1440" step="1"></label>
+      </div>
+      <label class="checkrow personal-verify" id="p-verified-field"><input id="p-verified" type="checkbox"><span>我已按具体酒店、航站楼 / 车站及出行日期，用实时路线核对交通用时</span></label>
+      <p class="personal-notes" id="personal-service-note"></p>
+      <p class="personal-notes" id="arrival-service-note"></p>
+      <p class="personal-notes">地址仅用于生成导航链接；这里不会读取实时交通、车次或酒店坐标。换住宿、目的地或交通类型后，需要重新核对。</p>
+    </details>
+    <p class="personal-notes">设置保存在当前浏览器。点击外部导航时，相应地址才会传给地图服务。</p>
+    <button type="button" class="personal-reset" id="personal-reset">恢复基准到达，清空住宿与离开信息</button>
+  </details>
+  <section class="personal-results" id="arrival-results" aria-live="polite" aria-label="到达与夜景计算结果"></section>
+  <section class="personal-results" id="personal-results" aria-live="polite" aria-label="个性化行程计算结果"></section>
+  <div class="print-only" id="print-context"></div>
+</main>
+<nav class="tabs-wrap" aria-label="攻略导航"><div class="wrap"><div class="tabs" role="tablist" aria-label="攻略章节">
+  <button class="tab" type="button" role="tab" id="tab-day1" aria-controls="panel-day1" aria-selected="true" data-tab="day1">抵达与夜景 <small>12 / 13</small></button>
+  <button class="tab" type="button" role="tab" id="tab-day2" aria-controls="panel-day2" aria-selected="false" tabindex="-1" data-tab="day2">次日上午 <small>12 / 14</small></button>
+  <button class="tab" type="button" role="tab" id="tab-extra" aria-controls="panel-extra" aria-selected="false" tabindex="-1" data-tab="extra">额外半天 <small>可选</small></button>
+  <button class="tab" type="button" role="tab" id="tab-practical" aria-controls="panel-practical" aria-selected="false" tabindex="-1" data-tab="practical">票务 · 交通 · 清单</button>
+  <button class="tab" type="button" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false" tabindex="-1" data-tab="experience">经验与避坑</button>
+  <button class="tab" type="button" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="false" tabindex="-1" data-tab="map">真实地图</button>
+</div></div></nav>
+<div class="wrap">
+  <section class="panel" id="panel-day1" role="tabpanel" aria-labelledby="tab-day1"></section>
+  <section class="panel" id="panel-day2" role="tabpanel" aria-labelledby="tab-day2" hidden></section>
+  <section class="panel" id="panel-extra" role="tabpanel" aria-labelledby="tab-extra" hidden></section>
+  <section class="panel" id="panel-practical" role="tabpanel" aria-labelledby="tab-practical" hidden></section>
+  <section class="panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" hidden></section>
+  <section class="panel" id="panel-map" role="tabpanel" aria-labelledby="tab-map" hidden></section>
+</div>
+<footer class="footer"><div class="wrap footer-row"><div class="footer-note"><p><strong>正文离线可用；地图导航、购票及实时交通查询需要联网。</strong></p><p id="footer-note"></p></div><a class="top-link" href="#top">回到顶部 ↑</a></div></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<script id="trip-data" type="application/json">{"meta":{"title":"巴黎短停 · 四套方案","subtitle":"13:30抵达基准，铁塔夜景优先，市内首选Uber或正规出租车。按到达、住宿与离开信息调整四套方案；离线参考地图配两页A4速查。","dateLabel":"2026.12.13 周日 — 12.14 周一","updated":"2026-12-13","timezone":"巴黎当地时间 CET / UTC+1（比北京时间晚7小时）","defaults":{"scenario":"normal","airport":"unknown"},"assumptions":["基准日期为2026年12月13日周日13:30机场落地，至14日中午或傍晚；HTML可改本次到达/离开时间与机场或火车站，全部按巴黎当地时间。","最初12:00是暂定结束游玩的时间；若14日上午实际上完全没空，选择B或C，不能默认还能补卢浮宫。","带行李箱，机场和住宿未确认，门票状态待确认；所有时段均为规划建议，不代表已有票、已有柜位或实时路况。","A/D先酒店寄存；B首日极限不绕酒店，直达已确认的近馆寄存点，逛完再入住。","Louvre店16:10 / Châtelet店16:00到店、16:15–16:25入口、16:30停止追赶为本攻略缓冲点；17:00末入、17:30清场为馆方规则。","市内优先Uber或正规出租车，公共交通作为备选；机场接驳单独选择。默认时长仅为可编辑预留，不含任何已确认叫车订单。"],"pending":["补充到达日期/时间/机场或火车站，以及下一程与住宿地址","查所选方案实际票：13日16:30或14日早场","若选B，确认寄存尺寸/柜位并用实时导航重新判断"],"edition":"V4 · 13:30抵达 / 市内叫车优先 / 到达—住宿—离开联动"},"sources":[{"id":"1","title":"卢浮宫：开放时间与票价","url":"https://www.louvre.fr/en/visit/tickets-and-prices","note":"周一/周日开放；EEA与非EEA票价；建议预约。"},{"id":"2","title":"卢浮宫：当周开放展厅","url":"https://www.louvre.fr/en/visit/list-of-available-galleries","note":"12月1–15日700厅关闭；其他临时调整以现场为准。"},{"id":"3","title":"卢浮宫：入口与交通","url":"https://www.louvre.fr/en/visit/map-entrances-directions","note":"金字塔、99 rue de Rivoli的Carrousel入口及适用条件。"},{"id":"4","title":"卢浮宫：寄存与设施","url":"https://www.louvre.fr/en/visit/visitor-amenities","note":"超过55×35×20厘米物品不得入馆；免费小件柜。"},{"id":"5","title":"卢浮宫：官方大师作品路线","url":"https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces","note":"官方路线标称90分钟，本攻略另留安检、排队与离馆时间。"},{"id":"6","title":"卢浮宫：蒙娜丽莎与迦拿的婚礼","url":"https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-superstar-and-a-wedding-crowd","note":"Denon馆1层711厅，两幅画同厅。"},{"id":"7","title":"卢浮宫藏品：胜利女神","url":"https://collections.louvre.fr/en/ark:/53355/cl010252531","note":"Denon馆Daru阶梯/703厅。"},{"id":"8","title":"卢浮宫藏品：米洛的维纳斯","url":"https://collections.louvre.fr/en/ark:/53355/cl010277627","note":"Sully馆0层；展厅编号以现场指示为准。"},{"id":"9","title":"铁塔：夜间灯光与闪灯","url":"https://www.toureiffel.paris/en/news/visit/what-time-does-eiffel-tower-light-and-sparkle","note":"天黑后整点闪灯5分钟；本攻略选19:00或20:00。"},{"id":"10","title":"铁塔：票价与日期营业时间","url":"https://www.toureiffel.paris/en/rates-opening-times","note":"12/13–14官网列09:30–23:00；本行程仅外观，无需登塔票。"},{"id":"11","title":"铁塔：交通位置","url":"https://www.toureiffel.paris/en/access-map","note":"Trocadéro、Bir-Hakeim等周边站点及官方地址。"},{"id":"12","title":"IDFM：CDG/ORY机场票","url":"https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/detail/ticket-paris-region-aeroports","note":"2026成人单程€14；不覆盖BVA机场巴士。"},{"id":"13","title":"RATP：机场票使用条件","url":"https://www.ratp.fr/en/titres-et-tarifs/ticket-paris-region-aeroports","note":"两小时内不出闸换乘；与普通地铁票的载体兼容限制。"},{"id":"14","title":"IDFM：2026交通票价","url":"https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026","note":"市内Métro–Train–RER成人单程€2.55。"},{"id":"15","title":"RER B：12/12–13局部减班公告","url":"https://maligneb.fr/mouvement-social-rer-b-2026-12-13-dec/","note":"北段预计运行四分之三班次；该公告不代表14日实时状态。"},{"id":"16","title":"Aérobus：BVA机场巴士","url":"https://www.aerobus.fr/tarifs","note":"A01往返Porte Maillot，成人单程€17.90、往返€29.90，1.5小时起。"},{"id":"17","title":"法国政府：2026机场出租车固定价","url":"https://www.service-public.gouv.fr/particuliers/actualites/A15396","note":"仅适用于巴黎市界内与机场间的持牌巴黎出租车直接行程。"},{"id":"18","title":"巴黎圣母院：官方免费预约","url":"https://resa.notredamedeparis.fr/fr/reservationindividuelle/tickets","note":"查询时页面提示当日分批放出免费时段；不保证有号。"},{"id":"19","title":"巴黎圣母院：参观说明","url":"https://www.notredamedeparis.fr/visiter/informations-pratiques/","note":"教堂主体参观免费；宗教活动、现场排队和周边工程会影响安排。"},{"id":"20","title":"法国内政部：游客安全","url":"https://www.masecurite.interieur.gouv.fr/en/practical-sheets/security-for-tourists","note":"防扒窃、假签名募捐、正规渠道购票。"},{"id":"21","title":"法国内政部：紧急号码","url":"https://www.masecurite.interieur.gouv.fr/en/practical-sheets/les-numeros-nationaux","note":"112通用紧急求助；17警方；15医疗急救。"},{"id":"22","title":"Le Wilson：官方菜单与地址","url":"https://www.le-wilson.fr/menu/","note":"烤鸡€19、牛排薯条€22；当天营业和座位仍需现场确认。"},{"id":"23","title":"Maison Kayser：Louvre–Palais Royal店","url":"https://maison-kayser.com/boulangerie/louvre-palais-royal/","note":"4 rue de l’Échelle；官网周一07:00–20:30。"},{"id":"24","title":"卢浮宫：官方时段购票入口","url":"https://ticket.louvre.fr/en","note":"未核实12月14日09:00实时余票，没有代订或购票。"},{"id":"25","title":"铁塔：登塔所需时间","url":"https://www.toureiffel.paris/en/faq/getting-tower/how-long-does-visit-take","note":"如改变主意：二层至少1.5小时，登顶至少2.5小时。"},{"id":"26","title":"卢浮宫：错过预约时段后的规则","url":"https://contact.louvre.fr/hc/en-gb/articles/12838533512093-Can-I-come-at-a-different-time-than-the-booked-one","note":"迟到按无票游客等候条件处理并走金字塔；不能依赖统一30分钟宽限。"},{"id":"27","title":"卢浮宫：门票退改与快速通道FAQ","url":"https://www.louvre.fr/en/visit/faq/tickets-and-prices","note":"票通常不可修改、交换或退款；馆方取消等例外另按条款。"},{"id":"28","title":"Stow Your Bags：Louvre寄存店","url":"https://www.stowyourbags.com/en/shop/paris/luggage-storage-louvre/","note":"9 rue de l’Échelle；每天07:00–23:00。未验证实时柜位。"},{"id":"29","title":"Stow Your Bags：Châtelet–Les Halles寄存店","url":"https://www.stowyourbags.com/en/shop/paris/chatelet-les-halles/","note":"19 rue du Roule；每天07:00–23:00。未验证实时柜位。"},{"id":"30","title":"Stow Your Bags：预订、尺寸、付款和取件","url":"https://www.stowyourbags.com/en/faq.html","note":"预订不可退款；不收现金；按实际箱体尺寸选择柜型。"},{"id":"31","title":"RATP：ORY机场14号线替代Orlybus","url":"https://www.ratp.fr/orlybus","note":"ORY至Châtelet约25分钟车内时间；不是落地到博物馆的门到门时间。"},{"id":"32","title":"Transilien：14号线站序","url":"https://www.transilien.com/fr/page-lignes/metro-14","note":"ORY进城方向Saint-Denis Pleyel；可在Pyramides下车前往卢浮宫附近。"},{"id":"33","title":"卢浮宫：开放与清场时间","url":"https://www.louvre.fr/en/visit/hours-admission","note":"周日09:00–18:00；末次入场17:00；17:30开始清场。"},{"id":"34","title":"Paris Aéroport：出发易读指南","url":"https://www.parisaeroport.fr/docs/default-source/passager-fichiers/preparer/mon-guide-voyage-au-d%C3%A9part-falc.pdf","note":"官方易读指南建议至少提前3小时到机场；本工具在航司要求未知时作为默认预留。"},{"id":"35","title":"Eurostar：建议到站时间","url":"https://www.eurostar.com/us-en/travel-info/your-trip/check-in","note":"去伦敦Standard/Plus巴黎北站建议75–90分钟；具体票面建议优先，提前30分钟关闭检票不等于建议到站时间。"},{"id":"36","title":"SNCF：TGV / OUIGO 到站与关门","url":"https://www.sncf-connect.com/en-en/tgv","note":"OUIGO要求提前30分钟到站，5分钟前起不保证登车；45分钟是本攻略默认预留。"},{"id":"37","title":"Aérobus：去BVA建议何时出发","url":"https://www.aerobus.fr/how-early-catch-bus-beauvais-airport","note":"专题建议巴士在起飞前3小时30分从巴黎发车，不是到达机场时间；须按实际班次规划。"},{"id":"38","title":"Aérobus：常见问题","url":"https://www.aerobus.fr/faq","note":"提前10–15分钟到巴士站；航班延误时仍按原定航班时间安排。FAQ与专题存在3小时/3.5小时差异，本攻略采用较保守专题值。"},{"id":"39","title":"Uber：巴黎乘车与价格查询","url":"https://www.uber.com/global/en/r/cities/paris-idf-fr/","note":"在巴黎可通过Uber请求车辆，输入起终点查看当前产品与价格。页面平均价格不等于本行程报价。"},{"id":"40","title":"Uber：预先报价如何计算","url":"https://help.uber.com/fr-FR/riders/article/how-do-upfront-fares-work?nodeId=5073140f-3d5f-4046-80da-2db9ed7b11b3","note":"报价包含路线与需求因素；路线或行程时长显著变化等情况下最终金额可能调整。本攻略不提供实时叫车报价。"}],"footerNote":"2026-12-13核实。时长为规划预留，未验证余票、柜位、实时队列或道路。已收到小红书搜索页截图，尚未取得笔记正文。地图为方位参考；到达/住宿/离开信息填写后由本地规则重算，须用实际交通与票面要求校正。PDF保留13日13:30落地的两页A4基准，个性化结果以HTML为准。","day1":[{"time":"13:30","title":"飞机落地 · 先处理入境与行李","summary":"把13:30当作飞机到达时间，先完成入境、取箱子、联网和确认机场。","details":["先看机票或航班信息里的机场代码：CDG戴高乐、ORY奥利、BVA博韦。不能只凭“Paris”判断。","预留约60–90分钟处理到达手续；申根内航班可能更快，排队或行李延误也可能更久。","在机场先上洗手间、给手机补电，保存酒店地址及进城路线。"],"tag":"不安排景点","sources":[]},{"time":"约16:00–18:30","title":"进城 → 酒店放下行李箱","summary":"先去住宿办理入住或寄存，再带小包出门；CDG/ORY通常按17:30–18:30安顿作计划。","details":["CDG：RER B进城，2026/12/13北段有减班；也可用机场正规出租车。","ORY：地铁14号线进城，再按酒店位置换乘。BVA通常更晚，切换机场可查看专用晚一档路线。","如果18:15还没离开酒店，直接改看20:00闪灯，不赶19:00。若酒店在机场或远郊，先重算进城路线。","可选加项：只有17:15前已在卢浮宫附近酒店放好箱子，才安排17:30–18:00金字塔外观；18:00左右离开，按实时导航去Trocadéro看19:00夜景。晚到就跳过外观，优先保留铁塔。"],"tag":"先放箱子","sources":["12","15","16","1"]},{"time":"18:30–18:50","title":"Trocadéro平台 · 先拍完整铁塔","summary":"导航到Place du Trocadéro，选择平台上有人流、视野开阔的位置。","details":["附近地铁站：Trocadéro（6、9号线）；具体从酒店怎么换乘，按住宿地址查实时导航。","到达后先认清返程地铁入口；酒店到这里的准确路线以实时导航为准。","先拍全景，再拍人像；手机用1倍镜头、适度降低曝光，能更好保留灯光。","无需进入塔下安检区，也无需购买登塔票。切勿为拍照进入车道或翻越围栏。"],"tag":"拍照20分钟","sources":["11"],"mapQuery":"Place du Trocadéro Paris","rain":"只留10–15分钟户外拍照；在附近营业咖啡馆暖身，整点前再回平台。"},{"time":"19:00–19:05","title":"看铁塔闪灯 · 晚到就改20:00","summary":"天黑后，铁塔通常在每个整点闪灯5分钟；提前10–15分钟就位。","details":["本次目标是19:00；交通或入住慢就改20:00。灯光如遇临时调整，以官网和现场为准。","19:15晚餐方案看完闪灯后直接留在Trocadéro附近。若另走到Pont d’Iéna再返回，需多留45–60分钟，并把晚餐顺延到约20:00。","保持在照明良好、有行人的区域。遇冷风或疲劳，直接进入晚餐环节。"],"tag":"今晚重点","sources":["9"],"mapQuery":"Place du Trocadéro Paris","url":"https://www.toureiffel.paris/en/news/visit/what-time-does-eiffel-tower-light-and-sparkle","rain":"保留一次5分钟闪灯即可；不再往塔下或河岸下层绕行。"},{"time":"19:15–20:15","title":"顺路吃晚餐 · Le Wilson可作备选","summary":"在Trocadéro附近坐下吃一顿热食；预留€25–40，排队明显就换邻店。","details":["Le Wilson：2 Place du Trocadéro et du 11 Novembre。官网周日08:30–次日01:30；厨房与座位以当天为准。","官方菜单参考：烤鸡配土豆泥€19；牛排薯条€22；鸭胸€26。€25–40是晚餐预算，不是套餐承诺。","看20:00闪灯时，晚餐顺延到20:15左右；不为打卡某家店额外奔波。"],"tag":"一人也好点","sources":["22"],"mapQuery":"Le Wilson 2 Place du Trocadéro Paris","url":"https://www.le-wilson.fr/menu/"},{"time":"约20:30–21:30","title":"回住宿 · 整理第二天门票","summary":"按酒店位置坐地铁或正规出租车回去，睡前确认卢浮宫电子票和寄存安排。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","晚一档看20:00闪灯，则回住宿约21:00–22:00，视距离而定。","第二天准备带小包：证件、门票、手机、充电宝、银行卡、少量饮用水；箱子留在酒店。","如次日09:00无票，先看“无票备选”，不要默认现场一定买得到。"],"tag":"保留体力","sources":["20"]}],"scenarios":{"normal":{"label":"A · 次日上午入馆（推荐）","note":"13日晚铁塔外观 + 14日09:00卢浮宫。按巴黎市内住宿估算，11:15左右开始取箱，12:00结束市区游玩；需先订到合适的卢浮宫时段。","day2":[{"time":"07:30–08:10","title":"早餐 → 退房 / 寄存行李","summary":"在酒店附近吃早餐，完成退房并确认寄存凭证与最晚取箱时间。","details":["确认酒店愿意在退房后继续保管箱子；不保证所有住宿提供此服务。证件、贵重物品自己带。","若住在卢浮宫附近，可选Maison Kayser，4 rue de l’Échelle；官网周一07:00开门。","牛角包或巧克力酥配热饮，预留€6–10；该金额为预算，非已核实套餐价。"],"tag":"箱子留酒店","sources":["23"],"mapQuery":"Maison Kayser 4 rue de l’Échelle Paris","url":"https://maison-kayser.com/boulangerie/louvre-palais-royal/","kind":"morning"},{"time":"08:30–09:00","title":"到卢浮宫入口 · 找预约队列","summary":"以09:00预约为目标，提前到入口附近辨认队列、准备票与证件并预留安检。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","默认金字塔入口Pyramide：持票游客走对应队列。预约不代表无需安检或完全免排队。","下雨可考虑Carrousel入口，99 rue de Rivoli；按官网资格说明及当日开放情况使用。","不要带行李箱来碰运气：超过55×35×20厘米的物品连接待区也不能进入。","附近地铁站：Palais-Royal / Musée du Louvre（1、7号线）；Pyramides（14号线）也可步行前往。"],"tag":"需先拿到票","sources":["3","4","24"],"mapQuery":"Pyramide du Louvre Paris","url":"https://ticket.louvre.fr/en","rain":"持票者可查Carrousel室内入口（99 rue de Rivoli）；以现场开放及队列指示为准。"},{"time":"09:00–10:50","title":"卢浮宫精简参观 · 两件优先，一件机动","summary":"重点看胜利女神、蒙娜丽莎；同厅顺看《迦拿的婚礼》，维纳斯留作机动。","details":["09:00是预约时段，不等于已经走进展厅。安检、检票和寻路都算在这段时间里。","先以Denon德农馆为重心：胜利女神（Daru阶梯/703厅）→蒙娜丽莎（1层711厅）。","时间充足再去Sully叙利馆0层看维纳斯；直接跟Vénus de Milo指示，避免为集齐“三宝”赶路。","最迟10:50开始朝出口走；若蒙娜丽莎排队太长，先删维纳斯与额外拍照。","本次700厅在12月1–15日关闭，不把该厅大型法国绘画排作必看。"],"tag":"主行程核心","sources":["2","5","6","7","8"],"url":"https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces","kind":"museum"},{"time":"10:50–11:15","title":"出馆 → 金字塔外观留念","summary":"取回小件寄存物，拍几张金字塔与宫殿外观，完成这次巴黎的第二个重点。","details":["先确认已拿齐物品再离开。现场取物与出口拥挤时，主动取消拍照。","若时间尚早，只在附近走一小段，不再跨城区加景点。"],"tag":"预留离馆缓冲","sources":["4"],"mapQuery":"Pyramide du Louvre Paris","rain":"取消外观拍照，出馆后直接前往取行李。"},{"time":"11:15–12:00","title":"回酒店取箱子 · 中午结束主行程","summary":"此段给取行李和后续出发留余量；12:00是结束游玩，不是保证到达机场。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","若酒店较远，需提前出馆；最好选择距卢浮宫约20–30分钟内的住宿。","若决定多留半天，箱子继续寄存，并切换“延长至傍晚”方案。","后续航班/火车须另加交通和候车、安检、值机缓冲。"],"tag":"主方案结束","sources":[],"kind":"luggage"}],"extraNote":"以下为可选的延长路线。决定加半天后，请切换上方“延长至傍晚”，让上午卢浮宫也更从容；另确认后续交通与酒店寄存。","day1Title":"先安顿，看铁塔夜景","day1Note":"14日上午确实可用且有合适票时选A；当晚不赶入馆。","day2Title":"次日上午，留给卢浮宫","louvreDay":"day2"},"rush":{"label":"B · 首日入馆（条件式备选）","note":"13:30落地的首日条件式方案：先确认13日16:30票与寄存，再看所选店截止和入口ETA。机场不同不能仅靠落地时刻判断；14日无时间时仍有这条备选。","day1Title":"首日入馆，先核对实际到达窗口","day1Note":"基准抵达已提前至13:30，首日比原计划多90分钟。仍以真实门票、寄存和全程ETA判断；此表默认16:30票，其他票面时段须相应提前。","day2Title":"次日没有时间，不预设补馆","day2Note":"不要把14日上午可用当作首日失败后的默认补救。","day1":[{"time":"出发前 / 落地后核对","title":"先查票与寄存，确定能否启动B","summary":"必须有13日16:30实际票、合适柜位，以及实时导航可达窗口；本攻略没有验证余票或代订。","details":["先查票，再核对机场和寄存，不为“只要花钱就能赶上”追加不可控成本。","门票与独立柜预订通常不可退款；决定买首日票前应接受赶不上的风险。","若实际有16:00票且能15:45左右办妥寄存并到正确入口，可争取更长参观；本条件卡仍按16:30票演示，不能用它保证16:00票可赶上。更早票要按真实入境、柜位和全程ETA另核。"],"tag":"三条件都要有","sources":["24","26","27","30"],"url":"https://ticket.louvre.fr/en"},{"time":"13:30","title":"落地 → 入境 → 取箱","summary":"尽快正常完成手续；不用这张理想时间表替代真实到达进度。","details":["滑行、下机、边检和等行李均可能消耗窗口。需要本人完成的手续不能省略。","手机准备好电子票、寄存订单、地图；有箱子不走“到馆再找免费寄存”的路线。"],"tag":"实际进度优先","sources":["4"]},{"time":"出机场时","title":"实时重算：能否按所选寄存点赶上","summary":"Louvre店需16:10前到店，Châtelet店需16:00前到店；存箱后仍须16:25前到正确入口。13:30落地后ORY/CDG都有条件可尝试；BVA须核实巴士班次和市内转场，余量最紧。","details":["ORY：最好15:30–15:35已在14号线进城列车上；在Pyramides下车再寄存。约30分钟车内时间+出站、寄存和步行只是规划估算。","CDG：按已出发车辆或列车的实时到达时间，再加寄存、走路；北段减班。不能把车内30–40分钟当作落地到展厅用时。","预计晚于所选寄存点的规划阈值，或柜位/票未确定，就切C；这些阈值不是馆方规定。即使到店及时，也要复核实际存箱后到入口的时间。"],"tag":"第一次取舍","sources":["15","31","32"]},{"time":"约16:05–16:15","title":"近馆寄存 · 不绕酒店","summary":"优先已确认的Louvre店：Stow Your Bags，9 rue de l’Échelle；寄存后直接步行入馆。","details":["官网每天07:00–23:00；先确认箱体尺寸与柜型，柜位未实时核实。到店操作、找店和步行都占时间。","Châtelet备选店在19 rue du Roule，距入口更远，应15:55–16:00前到店，另留10–20分钟步行与找入口；不能套用Louvre店的16:10阈值。","不接受现金，订单通常不退款；已排满或操作不顺时，不能无上限继续寻找第二家。"],"tag":"箱子先存好","sources":["28","29","30"],"mapQuery":"Stow Your Bags 9 rue de l’Échelle Paris","url":"https://www.stowyourbags.com/en/shop/paris/luggage-storage-louvre/"},{"time":"16:15–16:25","title":"到正确入口，准备16:30时段","summary":"持票按现场开放情况使用金字塔对应队列或Carrousel（99 rue de Rivoli）。","details":["预约、快通道、导览都不能免除安检；Carrousel不保证更快。","官方说明错过预约时段按无票游客等候条件处理并去金字塔。没有可依赖的统一“迟到30分钟保证”。","16:30还没到正确入口，按本攻略停止追赶、转外观；已经到队列也请工作人员确认能否在末次入场前进入。"],"tag":"第二次取舍","sources":["3","26"],"mapQuery":"Carrousel du Louvre 99 rue de Rivoli Paris","url":"https://contact.louvre.fr/hc/en-gb/articles/12838533512093-Can-I-come-at-a-different-time-than-the-booked-one","rain":"雨天可查Carrousel，但不能为追“人少入口”在几个入口间来回绕。"},{"time":"16:30起","title":"安检检票 → Denon一件主目标","summary":"若约16:45进入展厅，可能只剩30–45分钟有效参观；也可能更短，甚至赶不上入馆。","details":["争取蒙娜丽莎（Denon 1层711厅），经过Daru阶梯时短看胜利女神。若作品前排队过长或已限流，就改看同区可看的作品。","不加维纳斯、不跨馆、不为拍照倒走。17:20左右开始朝出口走，17:30服从清场。","17:00是官方最后入场，17:30开始清空展厅，18:00闭馆；在17点前排上队不等于获得入馆保证。"],"tag":"一件为主，不保证三宝","sources":["33","5","6","7","2"],"url":"https://www.louvre.fr/en/visit/hours-admission"},{"time":"约17:45–19:15","title":"取箱 → 酒店入住 → 前往Trocadéro","summary":"先取回寄存箱子，再完成入住；这一次把酒店放在入馆之后。","details":["如出馆或入住晚，不再加其他景点；晚餐可安排在闪灯后。","门票未能使用时，按已购买产品的条款处理，不承诺免费退款或改次日。"],"tag":"取回箱子","sources":["27","30"]},{"time":"19:45–20:05","title":"Trocadéro夜景与20:00闪灯","summary":"提前10–15分钟就位，看完整铁塔；慢一点可改21:00，仍以体力与返程为准。","details":["平台外观不需要登塔票，天黑后通常每整点闪灯5分钟。","不为赶整点奔跑，避免走进道路、围栏或僻静河岸下层。"],"tag":"夜景优先","sources":["9","11","20"],"mapQuery":"Place du Trocadéro Paris","url":"https://www.toureiffel.paris/en/news/visit/what-time-does-eiffel-tower-light-and-sparkle","rain":"保留一次闪灯，拍完进室内暖身。"},{"time":"20:15以后","title":"晚餐 → 回酒店休息","summary":"在观景点附近吃饭，之后回住宿；不再追加跨城区夜游。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","Le Wilson可作顺路备选，预留€25–40；实际菜单、座位和厨房以现场为准。"],"tag":"完成首日","sources":["22"],"mapQuery":"Le Wilson 2 Place du Trocadéro Paris"}],"day2":[{"time":"按后续安排","title":"14日没有时间：直接衔接下一程","summary":"本方案不占用第二天上午；按本人航班、火车或其他安排另留交通、取箱与安检时间。","details":["12:00结束游玩和12:00飞机起飞是不同概念。若出现具体出发时间，应重新倒推。","若13日未能入馆而第二天也没有空，外观游不等于完成入馆愿望；不能承诺免费把票改到翌日。"],"tag":"不预设可补馆","sources":["27"]}],"louvreDay":"day1","unsupportedAirports":[],"extraNote":"这套方案按第二天没有时间设计。只有后续安排实际放宽，才能改用D的额外半天。","louvreRoute":[{"title":"只设一件主要目标","text":"优先争取蒙娜丽莎；安检和队列可能使可用时间不足，不能保证看到指定作品。"},{"title":"Denon 1层711厅","text":"跟La Joconde / Mona Lisa指示；Daru阶梯的胜利女神只作顺路短停。不加Sully的维纳斯。[6][7]"},{"title":"17:20左右开始向出口走","text":"17:30展厅清场；现场若已限流或要求离开，直接服从，不追三宝。[33]"}]},"exterior":{"label":"C · 无票 / 晚点，外观与夜景","note":"没有合适门票，或首日极限条件失效：把卢浮宫改为可选外观，铁塔夜景保留。外观不等于完成入馆；若入馆不可替代，需要调整抵达或次日安排。","day1Title":"放下箱子，保留两处外观与夜景","day1Note":"当晚按实际进城时间删减，优先铁塔整点闪灯。","day2Title":"次日按实际可用时间安排","day1":[{"time":"13:30–约18:00","title":"落地、进城、先放箱子","summary":"无票、交通晚点或极限条件不成立时，先按机场与酒店的实际情况安顿。","details":["CDG/ORY/BVA时间不同，BVA更晚。不要把已失效的入馆时间表一路顺延。","如果13日已购买未使用的票，按原票条款处理；外观替代不保证退款。"],"tag":"不赌现场票","sources":["15","16","27"]},{"time":"约18:00–18:30，可删","title":"卢浮宫金字塔外观","summary":"酒店顺路且来得及时就拍外观；进城很晚时直接略过，保留铁塔夜景。","details":["这是外观，未完成博物馆入内。Cour Napoléon常规至21:00，院落通行以现场为准，不走已关闭的Cour Carrée。","若已接近铁塔目标整点，优先去Trocadéro。"],"tag":"可选外观","sources":["33"],"mapQuery":"Pyramide du Louvre Paris","rain":"缩短到10分钟，或直接跳过。"},{"time":"19:30–20:05","title":"铁塔夜景 · 20:00闪灯","summary":"在Trocadéro平台看全景。晚到可选21:00，疲劳时只保留短暂停留。","details":["如果实际到得早，19:00也可；不用等待固定某一场。"],"tag":"首晚重点","sources":["9","11"],"mapQuery":"Place du Trocadéro Paris","rain":"只看一场5分钟闪灯就去吃热食。"},{"time":"20:15以后","title":"晚餐 → 返回住宿","summary":"附近用餐并回酒店，第二天没有时间就直接接后续安排。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。"],"tag":"轻松收尾","sources":["22"]}],"day2":[{"time":"按后续安排","title":"14日没有时间：直接衔接下一程","summary":"本方案不占用第二天上午；按本人航班、火车或其他安排另留交通、取箱与安检时间。","details":["12:00结束游玩和12:00飞机起飞是不同概念。若出现具体出发时间，应重新倒推。","若13日未能入馆而第二天也没有空，外观游不等于完成入馆愿望；不能承诺免费把票改到翌日。"],"tag":"不预设可补馆","sources":["27"]}],"louvreDay":null,"extraNote":"若第二天后来有空，可重新查票并切A/D；没有空就不安排补馆。","airportOverrides":{"BVA":{"note":"BVA进城较晚，优先20:00/21:00铁塔，卢浮宫外观按实际情况删减。","day1":[{"time":"13:30","title":"飞机落地 · 先处理入境与行李","summary":"把13:30当作飞机到达时间，先完成入境、取箱子、联网和确认机场。","details":["先看机票或航班信息里的机场代码：CDG戴高乐、ORY奥利、BVA博韦。不能只凭“Paris”判断。","预留约60–90分钟处理到达手续；申根内航班可能更快，排队或行李延误也可能更久。","在机场先上洗手间、给手机补电，保存酒店地址及进城路线。"],"tag":"不安排景点","sources":[]},{"time":"约16:00–19:00+","title":"BVA巴士进城 → 酒店放箱子","summary":"Aérobus A01前往Porte Maillot，再转市内交通；这一段不能按CDG的车程估算。","details":["巴士官方车程1.5小时起；成人单程€17.90，另加市内交通。[16]","落地到安顿按3–4小时或更长预留。遵守箱子先放酒店的顺序，晚到就下调景点数量。"],"tag":"进城耗时更长","sources":["16"],"url":"https://www.aerobus.fr/tarifs"},{"time":"约19:30–19:50","title":"到Trocadéro平台 · 看体力决定","summary":"已顺利安顿、仍有体力时，去平台拍完整铁塔；不为整点奔跑。","details":["若交通不顺，可改21:00；若太累就只吃饭休息。第二天没有时间时，不预设还能补铁塔或卢浮宫。","到平台后先认清返程地铁入口，保留回酒店的体力。"],"tag":"允许顺延","sources":["11"],"mapQuery":"Place du Trocadéro Paris","rain":"大雨或冷风时只保留短暂停留，优先室内晚餐。"},{"time":"20:00–20:05","title":"铁塔整点闪灯","summary":"按20:00为目标，提前10–15分钟就位；赶不上可顺延，不能保证这一档一定赶得上。","details":["天黑后通常每整点闪灯5分钟。只在平台外观，无需登塔票。"],"tag":"晚一档","sources":["9"],"mapQuery":"Place du Trocadéro Paris","rain":"看完即去吃饭，不再向塔下或河岸延伸。"},{"time":"20:15–21:00","title":"Trocadéro附近晚餐","summary":"Le Wilson可作顺路备选，预留€25–40；排队明显则换邻近营业店。","details":["官网参考：烤鸡€19、牛排薯条€22；当日营业与厨房供应以现场为准。"],"tag":"热食休息","sources":["22"],"mapQuery":"Le Wilson 2 Place du Trocadéro Paris","url":"https://www.le-wilson.fr/menu/"},{"time":"约21:00–22:00","title":"回酒店休息","summary":"按酒店距离安排返程，核对下一程交通和取行李时间。","details":["若直到21:00才看闪灯，回程会继续顺延。太累时不补第二个夜景点。","额外半天只有后续安排实际放宽才可使用，不默认第二天仍有可用游玩时间。"],"tag":"优先休息","sources":[]}]}}},"extended":{"label":"D · 延长半天（更从容）","note":"此时间表与地图按14日09:00早场：上午卢浮宫约至11:45，下午左岸与圣母院，约17:00取箱结束。住宿和离开时间会联动删减；若实际只有下午票，须按备用说明重排，不能沿用这张早场时间表。","day2":[{"time":"07:30–08:10","title":"早餐 → 退房 / 寄存行李","summary":"在酒店附近吃早餐，完成退房并确认寄存凭证与最晚取箱时间。","details":["确认酒店愿意在退房后继续保管箱子；不保证所有住宿提供此服务。证件、贵重物品自己带。","若住在卢浮宫附近，可选Maison Kayser，4 rue de l’Échelle；官网周一07:00开门。","牛角包或巧克力酥配热饮，预留€6–10；该金额为预算，非已核实套餐价。"],"tag":"箱子留酒店","sources":["23"],"mapQuery":"Maison Kayser 4 rue de l’Échelle Paris","url":"https://maison-kayser.com/boulangerie/louvre-palais-royal/","kind":"morning"},{"time":"08:30–09:00","title":"到卢浮宫入口 · 找预约队列","summary":"以09:00预约为目标，提前到入口附近辨认队列、准备票与证件并预留安检。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","默认金字塔入口Pyramide：持票游客走对应队列。预约不代表无需安检或完全免排队。","下雨可考虑Carrousel入口，99 rue de Rivoli；按官网资格说明及当日开放情况使用。","不要带行李箱来碰运气：超过55×35×20厘米的物品连接待区也不能进入。","附近地铁站：Palais-Royal / Musée du Louvre（1、7号线）；Pyramides（14号线）也可步行前往。"],"tag":"需先拿到票","sources":["3","4","24"],"mapQuery":"Pyramide du Louvre Paris","url":"https://ticket.louvre.fr/en","rain":"持票者可查Carrousel室内入口（99 rue de Rivoli）；以现场开放及队列指示为准。"},{"time":"09:00–11:45","title":"更从容地逛卢浮宫","summary":"保留胜利女神、蒙娜丽莎、同厅大画与维纳斯；遇到喜欢的作品可以多停一会儿。","details":["按精简路线走，留出安检、排队与休息；不要因为多一小时就增加多个远馆区。","11:45开始离馆，约12:00–12:10完成取小件与外观拍照，再衔接下午路线。","700厅关闭；现场临时封闭的展厅直接跳过。"],"tag":"加半天更舒适","sources":["2","5","6","7","8"],"url":"https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces","kind":"museum"},{"time":"11:45–12:10","title":"离馆 · 开始额外半天","summary":"箱子继续留在已确认可寄存的酒店，带小包走塞纳河两岸。","details":["先确认酒店最晚取箱时间；若下午将转往机场或车站，倒推交通时间后再决定走多远。","下午默认是步行、午餐与圣母院外观，没有额外必须购买的门票。"],"tag":"切换额外半天","sources":[],"mapQuery":"Pont des Arts Paris"}],"extraNote":"此半天接在09:00早场之后，按12:10–17:00规划。住宿较远、天气差或需提前离开时删去末段街区散步。若持下午卢浮宫票，应改上午街区、下午入馆，当前地图不自动换成下午票路线。","day1Title":"先看夜景，次日慢慢逛","day1Note":"确认可把14日游玩延长至傍晚后选D。","day2Title":"上午卢浮宫 · 本表按09:00早场","louvreDay":"day2"}},"extra":[{"time":"12:10–12:40","title":"艺术桥 Pont des Arts → 左岸","summary":"从卢浮宫向塞纳河走，过艺术桥到左岸；把这段作为轻松的巴黎散步。","details":["约30分钟含拍照，走上层主路和桥面；这是规划估算，按现场人流与通行情况调整。","不用再赶到铁塔，今天围绕卢浮宫—圣日耳曼—西岱岛这一片走。"],"tag":"顺路散步","sources":[],"mapQuery":"Pont des Arts Paris","rain":"直接去左岸室内午餐，跳过桥上久留；大雨时先在卢浮宫附近吃饭。"},{"time":"12:40–13:40","title":"圣日耳曼一带午餐","summary":"选择有明码菜单、正在营业的咖啡馆或brasserie；预留€20–30。","details":["这是预算，不是指定餐厅报价；不为网红店长队消耗下午时间。","若圣母院免费预约放出适合的下午时段，可在坐下休息时查看。"],"tag":"午餐与休息","sources":[],"mapQuery":"Saint-Germain-des-Prés Paris"},{"time":"13:40–14:10","title":"步行前往西岱岛","summary":"由左岸往巴黎圣母院走，经过塞纳河与城市街景，按导航选择有人行道的路线。","details":["步行按20–30分钟估算；若累了可用实时导航选公共交通或正规出租车。","圣母院周边有整修工程时，按现场指示绕行。"],"tag":"慢慢走","sources":["19"],"mapQuery":"Cathédrale Notre-Dame de Paris","rain":"缩短步行，抵达后先确认有无可用入场时段，不在户外久等。"},{"time":"14:10–15:10","title":"巴黎圣母院 · 外观为基础，入内随缘","summary":"教堂主体参观免费；有合适免费时段、排队可控时再入内，没有就看外观。","details":["官网预约页当前提示：当日分批放出时段。没有代订，也未核实实时名额。","只从官方页面预约，不购买所谓“圣母院普通入场票”。塔楼、珍宝馆等另有规则，本路线不安排。","不预约也可能进入，但时间紧不建议长时间排队。若等候明显超过20–30分钟就缩短或改外观。","正在进行宗教活动时保持安静，遵守现场参观引导。"],"tag":"可选免费入内","sources":["18","19"],"mapQuery":"6 Parvis Notre-Dame Place Jean-Paul II Paris","url":"https://resa.notredamedeparis.fr/fr/reservationindividuelle/tickets","rain":"有免费预约则以室内参观为主；没时段就附近喝热饮，不把雨中排队当必做项。"},{"time":"15:10–16:00","title":"拉丁区短逛 / 一杯热饮","summary":"在圣米歇尔附近走一小段，选暖和的地方休息；体力够才继续拍照。","details":["保持在已打开的主路和有人流的街区；这是弹性时段，可直接删除。","如后续交通较紧，从这里提前回酒店取箱。"],"tag":"可随时删减","sources":[],"mapQuery":"Place Saint-Michel Paris","rain":"把这一段改成室内咖啡休息，之后直接回酒店。"},{"time":"16:00–17:00","title":"回酒店取箱 · 傍晚结束","summary":"根据住宿位置和寄存截止时间安排取箱，为下一程留出交通缓冲。","details":["市内优先Uber或正规出租车；用App核对接驾等待、行驶时间与准确上下车点，公共交通作为备选。","此处的17:00不是机场抵达时间。后续航班按本人航司要求倒推到场时间；车站也需额外留候车与安检时间。","若酒店离左岸较远或线路受影响，取消前一段街区散步。"],"tag":"加半天结束","sources":[],"kind":"luggage"}],"airports":{"unknown":{"label":"机场待确认","summary":"先看机票机场代码；CDG/ORY与BVA不能套用同一进城时间。","details":["本页默认把19:00铁塔闪灯作为目标、20:00作后备，均须先完成进城与放箱子。","选择CDG可看到RER B减班提醒；选择ORY看14号线；选择BVA会切换更晚的抵达当晚路线。","没有酒店地址时无法给出精确换乘站和酒店门到门路线。"]},"CDG":{"label":"CDG · 戴高乐","summary":"RER B进城，机场票€14；12/13北段减班，建议多留候车时间。","details":["跟随“Paris par train / RER B”标志到机场铁路站，乘往巴黎市区方向列车，按酒店位置选择下车与换乘。","机场到市内住宿的门到门交通先按60–90分钟估算，另加入境取箱；减班、候车或换乘复杂时更久。","官方公告：12月13日Gare du Nord—CDG/Mitry北段预计运行四分之三班次，本次事件不要求在Gare du Nord额外换车。[15]","机场成人票€14，可在兼容手机或Navigo Easy上使用；普通€2.55市内票不能代替机场票。[12–14]","持牌巴黎出租车直达市内：右岸€56、左岸€65；仅在巴黎市界内适用，预约可能有附加费。机场只走正式Taxi排队点。[17]","计划17:30–18:30安顿；若18:15还未从酒店出发，改20:00看闪灯。"]},"ORY":{"label":"ORY · 奥利","summary":"地铁14号线进城，机场票€14；到住宿交通先按45–70分钟估算。","details":["跟随地铁14号线标志，进城方向Saint-Denis Pleyel，再按酒店位置决定下车或换乘。","45–70分钟为机场到巴黎市内住宿的规划估算，不包含入境与取箱；住远或有线路变化时需增加。","使用Paris Region \u003c\u003e Airports机场票€14；普通市内票不覆盖ORY机场特殊区间。[12–14]","持牌巴黎出租车直达市内：右岸€45、左岸€36；巴黎市界外和网约车不适用这张固定价表。[17]","不根据常规车程保证准点，出机场前查IDFM/RATP实时状态。"]},"BVA":{"label":"BVA · 博韦","summary":"Aérobus A01到Porte Maillot，巴士至少1.5小时；13:30落地后夜景按安顿进度选择19:00/20:00。","details":["购买Aérobus A01官方票往Paris Porte Maillot，再坐市内地铁/交通去酒店，先放箱子。[16]","官方巴士车程1.5小时起，不含候车、道路延误与巴黎市内换乘；落地到安顿先按3–4小时或更长预留。","成人单程€17.90、往返€29.90；只有确实从同机场返程才考虑往返票。€14机场铁路票不覆盖这趟巴士。[12,16]","13:30落地后争取从容看19:00或20:00闪灯；若进城很晚，再改21:00。时间由到达与住宿设置重算。","如果很晚或疲惫，可只在酒店附近吃饭，次日优先守住卢浮宫；铁塔外观移到额外半天。"],"day1":[{"time":"13:30","title":"飞机落地 · 先处理入境与行李","summary":"把13:30当作飞机到达时间，先完成入境、取箱子、联网和确认机场。","details":["先看机票或航班信息里的机场代码：CDG戴高乐、ORY奥利、BVA博韦。不能只凭“Paris”判断。","预留约60–90分钟处理到达手续；申根内航班可能更快，排队或行李延误也可能更久。","在机场先上洗手间、给手机补电，保存酒店地址及进城路线。"],"tag":"不安排景点","sources":[]},{"time":"约16:00–19:00+","title":"BVA巴士进城 → 酒店放箱子","summary":"Aérobus A01前往Porte Maillot，再转市内交通；这一段不能按CDG的车程估算。","details":["巴士官方车程1.5小时起；成人单程€17.90，另加市内交通。[16]","落地到安顿按3–4小时或更长预留。遵守箱子先放酒店的顺序，晚到就下调景点数量。"],"tag":"进城耗时更长","sources":["16"],"url":"https://www.aerobus.fr/tarifs"},{"time":"约19:30–19:50","title":"到Trocadéro平台 · 看体力决定","summary":"已顺利安顿、仍有体力时，去平台拍完整铁塔；不为整点奔跑。","details":["若交通不顺，改21:00，或当晚只吃饭休息，把铁塔挪到延长半天。","到平台后先认清返程地铁入口，保留回酒店的体力。"],"tag":"允许顺延","sources":["11"],"mapQuery":"Place du Trocadéro Paris","rain":"大雨或冷风时只保留短暂停留，优先室内晚餐。"},{"time":"20:00–20:05","title":"铁塔整点闪灯","summary":"按20:00为目标，提前10–15分钟就位；赶不上可顺延，不能保证这一档一定赶得上。","details":["天黑后通常每整点闪灯5分钟。只在平台外观，无需登塔票。"],"tag":"晚一档","sources":["9"],"mapQuery":"Place du Trocadéro Paris","rain":"看完即去吃饭，不再向塔下或河岸延伸。"},{"time":"20:15–21:00","title":"Trocadéro附近晚餐","summary":"Le Wilson可作顺路备选，预留€25–40；排队明显则换邻近营业店。","details":["官网参考：烤鸡€19、牛排薯条€22；当日营业与厨房供应以现场为准。"],"tag":"热食休息","sources":["22"],"mapQuery":"Le Wilson 2 Place du Trocadéro Paris","url":"https://www.le-wilson.fr/menu/"},{"time":"约21:00–22:00","title":"回酒店休息","summary":"按酒店距离安排返程，确认次日09:00卢浮宫票和箱子寄存。","details":["若直到21:00才看闪灯，回程会继续顺延。太累时不要硬补第二个夜景点。"],"tag":"优先休息","sources":[]}]}},"louvreRoute":[{"title":"先找Denon德农馆","text":"09:00票先安检、检票；拿一份馆内地图。主方案只做约2小时精简参观，别按展厅数量贪多。"},{"title":"胜利女神 · Daru阶梯 / 703厅","text":"看雕塑与阶梯的整体视角；跟随Victoire de Samothrace指示。展出位置依据官方藏品资料。[7]"},{"title":"蒙娜丽莎 · Denon 1层711厅","text":"跟La Joconde / Mona Lisa指示；排队中顺看对面的《迦拿的婚礼》。排队时间不可预先保证。[6]"},{"title":"维纳斯 · Sully 0层，机动项","text":"跟Vénus de Milo指示。时间紧先删这一项；官方页面的厅号存在差异，以现场导向为准。[8]"},{"title":"主方案10:50开始离馆","text":"取小件、金字塔拍照再回酒店拿箱子。若加半天，可延长至11:45开始离馆。"},{"title":"700厅本次关闭","text":"官网公布12月1–15日Salle Mollien关闭；不把该厅作品列成必看，其他展厅以当天开放为准。[2]"}],"sections":[{"id":"priority","title":"按时间选方案，不把次晨当默认后备","intro":"铁塔夜景始终优先；卢浮宫能否入馆由票、行李与实际时间共同决定。","items":[{"title":"A / D：次日有空，优先早场","text":"A约09:00–10:50参观、12:00结束；D可逛至11:45并加下午散步。13日先安顿，19:00或20:00看铁塔。","sourceIds":["1","9"]},{"title":"B：次日没空，首日有条件尝试","text":"查13日16:30票，先近馆寄存，争取16:15–16:25到入口，参观后再去酒店、20:00铁塔。票、柜位或实时窗口缺一项就改C。","sourceIds":["26","28","33"]},{"title":"C：停止追赶后保住夜景","text":"16:30还未到正确入口，不依赖迟到宽限继续追；17:00是官方末次入场。改卢浮宫外观与铁塔夜景，不能把外观写成入馆。","sourceIds":["26","33"]}]},{"id":"tickets","title":"门票：先对应所选方案，再查实际时段","intro":"A/D优先14日09:00；B需13日16:30实际可订。未核实余票，攻略没有代购。","items":[{"title":"官网选日期、时段、票种","text":"按方案查13日16:30或14日09:00，核对日期、姓名和资格后再付款，保存电子票；不要购买日期或时段不符的“便宜票”。","sourceIds":["1","24"],"url":"https://ticket.louvre.fr/en"},{"title":"27岁中国短期游客，通常按€32预算","text":"2026年非EEA公民且非EEA居民普通票€32；若持符合条件的EEA居留证明，可能适用€22。27岁不享受未满26岁的青年免费条件。","sourceIds":["1"],"url":"https://www.louvre.fr/en/visit/tickets-and-prices"},{"title":"没有09:00票怎么办","text":"仅有09:30票时以Denon为主，仍在10:50开始离馆，实际展厅参观可能不足90分钟；若只剩更晚时段，优先用额外半天调整。完全无票就执行外观/街区备选，现场票不保证。","sourceIds":["1"]},{"title":"正常开放并不等于实时保证","text":"13日周日、14日周一常规09:00–18:00；17:00末入、17:30清场。13:30落地比旧基准多90分钟，首日可按B条件核对；16:00等更早票需更早到入口，不能套用16:30的截止线。","sourceIds":["1","2"],"url":"https://www.louvre.fr/en/visit/tickets-and-prices"},{"title":"迟到不是免费通行技巧","text":"超出预约时段，官网规定按无票游客的入场和等候条件处理，并去金字塔。不要采信“迟到半小时走出口免排队”的个别故事。","sourceIds":["26"],"url":"https://contact.louvre.fr/hc/en-gb/articles/12838533512093-Can-I-come-at-a-different-time-than-the-booked-one"},{"title":"票通常不能免费改到第二天","text":"普通入场票按所选日期时段使用，通常不可改、换或退；馆方取消等例外另按条款。买极限首日票前接受赶不上的风险。","sourceIds":["27"],"url":"https://www.louvre.fr/en/visit/faq/tickets-and-prices"}]},{"id":"luggage","title":"首日极限：两处独立寄存备选","intro":"商业寄存是减少酒店绕路的选择；并非馆方服务，未检查实时柜位。","items":[{"title":"Louvre店 · 9 rue de l’Échelle","text":"Stow Your Bags；每天07:00–23:00。适合ORY乘14号线到Pyramides或出租车直达；寄存后到具体入口仍预留5–10分钟及找路。需量箱体并确认柜位。","sourceIds":["28"],"url":"https://www.stowyourbags.com/en/shop/paris/luggage-storage-louvre/"},{"title":"Châtelet店 · 19 rue du Roule","text":"每天07:00–23:00，适合RER B到Châtelet–Les Halles后顺路寄存；到馆正确入口另按导航预留约10–20分钟，不能套用更近店的步行时间。若用于B首日极限，到店目标应提前至15:55–16:00，并复核寄存后16:25前能否到正确入口。","sourceIds":["29"],"url":"https://www.stowyourbags.com/en/shop/paris/chatelet-les-halles/"},{"title":"下单前确认尺寸、时长和取件","text":"按柜型/时长结算，不把“€1.49起”当大箱半天价；不接受现金，预订不可退款。B可预留€7–15寄存预算（估算），实际以合适柜型结算为准。","sourceIds":["28","29","30"],"url":"https://www.stowyourbags.com/en/faq.html"}]},{"id":"hotel","title":"住宿与行李：先让早晨省心","intro":"A/D先酒店寄存；B把入住移到卢浮宫之后，使用已确认的近馆独立寄存。","items":[{"title":"优先看Palais-Royal / Pyramides一带","text":"以酒店到卢浮宫入口步行约10–20分钟为选址目标；也可考虑Opéra附近，再按实际地址核算到馆时间。14号线Pyramides对ORY进城较方便。","sourceIds":["3","12"]},{"title":"下单前问清寄存与前台时间","text":"到店能否先放箱子？14日退房后能否继续寄存至中午或傍晚？是否收费、何时必须取走？有箱子时也留意电梯与楼梯情况。","sourceIds":[]},{"title":"卢浮宫不能代替大箱寄存处","text":"超过55×35×20厘米的物品不得进入馆内，包括接待区。免费自助柜适合允许带入的小件；优先把箱子留在住宿。","sourceIds":["4"],"url":"https://www.louvre.fr/en/visit/visitor-amenities"},{"title":"酒店不能寄存时","text":"提前选好并确认营业时间、位置、可接收箱子尺寸与取件截止时间的正规寄存点；寄存不成功就先解决行李，不拖箱子直接去排入馆队。","sourceIds":[]}]},{"id":"transport","title":"市内优先叫车 · 机场接驳另核","intro":"按用户偏好，市内优先Uber或正规出租车，公共交通为备选。填入酒店后可打开对应驾车参考路线；接驾时间、交通和价格以当时App为准。","items":[{"title":"市内首选：Uber / 正规出租车","text":"酒店↔卢浮宫、酒店↔Trocadéro观景平台、酒店↔巴黎市内火车站优先叫车。目的地用完整地址，留出接驾等待、道路拥堵和下车后步行；到金字塔附近仍需走到正确队列。","sourceIds":["39","40"],"url":"https://m.uber.com/"},{"title":"价格与车程：下单前再核","text":"在Uber输入真实起终点，先看车型、预计接驾和价格。网页导航给的是驾车路线，不能替代App的接驾与费用；增加停靠、改变目的地或明显延长行程，价格可能调整。正规出租车机场固定价不适用于Uber。","sourceIds":["17","39","40"],"url":"https://help.uber.com/fr-FR/riders/article/how-do-upfront-fares-work?nodeId=5073140f-3d5f-4046-80da-2db9ed7b11b3"},{"title":"机场接驳备选：CDG / ORY铁路€14","text":"买Paris Region \u003c\u003e Airports票，装入兼容手机或Navigo Easy；两小时内不出闸的轨道换乘可衔接，公交/电车不包含。","sourceIds":["12","13"],"url":"https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/detail/ticket-paris-region-aeroports"},{"title":"市内公共交通备选：€2.55与载体限制","text":"Métro–Train–RER市内成人单程€2.55，不能替代机场票。已有普通地铁票的同一载体可能无法再装机场票；购票前请工作人员确认，避免在闸机前才处理。","sourceIds":["13","14"],"url":"https://www.ratp.fr/en/titres-et-tarifs/ticket-paris-region-aeroports"},{"title":"12/13 CDG方向RER B减班","text":"官方预计Gare du Nord—CDG/Mitry北段四分之三班次，本次不要求在Gare du Nord额外换车；14日状态须另查。","sourceIds":["15"],"url":"https://maligneb.fr/mouvement-social-rer-b-2026-12-13-dec/"},{"title":"使用公共交通备选时再查实时线路","text":"用Île-de-France Mobilités或RATP查询当时路线；地图给出的用时另加步行找出口、行李与候车余量。","sourceIds":["12","13"],"url":"https://www.iledefrance-mobilites.fr/"},{"title":"正规机场出租车固定价","text":"CDG→巴黎右岸€56/左岸€65；ORY→右岸€45/左岸€36。限持牌巴黎出租车、巴黎市界内直接行程，预约可能另收费；不适用于网约车或郊区酒店。","sourceIds":["17"],"url":"https://www.service-public.gouv.fr/particuliers/actualites/A15396"}]},{"id":"tower","title":"铁塔外观：本次无需买票","intro":"本次明确优先夜景：保留一次整点闪灯与平台全景，适合刚落地的晚上。","items":[{"title":"从Trocadéro看铁塔","text":"公共平台外观拍照无需登塔票；主方案选19:00闪灯，晚到改20:00。向塔下步行只是体力允许时的可选段。","sourceIds":["9","11"],"url":"https://www.toureiffel.paris/en/access-map"},{"title":"如临时改变主意想登塔","text":"官网电梯二层成人€23.50、全程电梯登顶€36.70；27岁按成人。二层至少1.5小时、登顶至少2.5小时，并另留安检和排队；会挤占晚餐与休息。","sourceIds":["10","25"],"url":"https://ticket.toureiffel.paris/"},{"title":"不预设可买到临时登塔票","text":"查询时官网列12/13–14开放09:30–23:00，但未查到实时余票，天气和客流也可能限制登顶。本次默认不登塔。","sourceIds":["10"]}]},{"id":"fallback","title":"无票、下雨、晚点时怎么改","intro":"先守住已确认的预约、行李与返程，再选择景点数量。","items":[{"title":"首日极限任一条件失效","text":"票或柜位未确定、预计Louvre店16:10后到店 / Châtelet店16:00后到店，或16:30仍未到正确入口：切C。寄存后仍应16:25前到入口；这些是本攻略取舍节点，17:00为馆方末入。","sourceIds":["26","33"]},{"title":"卢浮宫全无票：上午外观与附近散步","text":"可改08:30早餐→09:00金字塔外观→09:30 Palais-Royal庭院/街区→10:30热饮→11:15取箱。庭院开放与道路以现场为准；这不等同于完成卢浮宫入馆愿望。","sourceIds":[]},{"title":"仅有下午票：用额外半天交换顺序","text":"上午看圣母院外观和街区，午饭后按实际预约时段进卢浮宫，至少预留2小时参观及离馆。若要17:00左右取箱结束，优先14:00或更早的票；更晚预约须同步延后结束时间。删除原下午散步，先核实酒店寄存截止时间。 D主时间表与地图以09:00早场为基础，不会因这条说明自动换成下午票路线。","sourceIds":[]},{"title":"下雨或风大","text":"晚间只看一场闪灯就吃饭回酒店；上午优先室内卢浮宫，外观拍照删减。下午有圣母院免费时段才入内，否则热饮休息后取箱。","sourceIds":["18"]},{"title":"BVA晚到：先尝试20:00 / 21:00夜景，疲劳时主动取舍","text":"夜景优先：只要能从容到场且体力允许，晚到改20:00或21:00闪灯，删去卢浮宫外观及额外步行。若确实太晚或太累，可改次日下午看铁塔外观，但白天不等同于夜景；要看夜景需等天黑后的整点，并同步延后离开安排。","sourceIds":[]}]},{"id":"food","title":"两家顺路餐饮备选","intro":"只作为不绕路的选择；当天座位、厨房与菜单仍以现场为准。","items":[{"title":"晚餐：Le Wilson，Trocadéro","text":"2 Place du Trocadéro。官网周日08:30–次日01:30；烤鸡€19、牛排薯条€22、鸭胸€26。预留€25–40，不排长队。","sourceIds":["22"],"url":"https://www.le-wilson.fr/menu/"},{"title":"早餐：Maison Kayser，卢浮宫附近","text":"4 rue de l’Échelle。官网周一07:00–20:30；牛角包/巧克力酥配热饮，€6–10为预算，非官方套餐价。酒店早餐更顺路就不必绕来。","sourceIds":["23"],"url":"https://maison-kayser.com/boulangerie/louvre-palais-royal/"},{"title":"点餐可以直接展示","text":"Une table pour une personne, s’il vous plaît.（请给我一人位。）\nUne carafe d’eau, s’il vous plaît.（请给我一壶饮用水。）\nL’addition, s’il vous plaît.（请结账。）","sourceIds":[]}]},{"id":"solo","title":"独行随身卡","intro":"带小包、走明亮主路，疲惫时主动缩短路线。","items":[{"title":"交通与拍照时","text":"拉链包放身前；手机不用时收好；箱子不要离开视线。不给陌生人操作售票机或银行卡，票只从官方渠道买。","sourceIds":["20"]},{"title":"遇到搭讪、募捐或纠缠","text":"对签名募捐、围上来送东西等直接拒绝离开。感觉不舒服就进入营业店、酒店或找工作人员，避免进入僻静地方。","sourceIds":["20"]},{"title":"晚上回程与随身物品","text":"保存酒店地址、门票和离线地图；给信任的人留行程与回住宿时间。带充电宝、舒适防滑鞋、防风防水外套和折叠伞。","sourceIds":[]},{"title":"紧急号码","text":"112：通用紧急求助；17：警方；15：医疗急救。紧急时先说明所在地址/地标与发生了什么。","sourceIds":["21"],"url":"https://www.masecurite.interieur.gouv.fr/en/practical-sheets/les-numeros-nationaux"}]}],"budget":[{"label":"卢浮宫","value":"€32","note":"非EEA公民且非EEA居民普通票；符合EEA资格可能€22。[1]"},{"label":"铁塔外观","value":"€0","note":"不登塔，平台外观和看闪灯无需登塔票。"},{"label":"市内叫车预算（优先）","value":"约4程，先留€60–120","note":"A方案按酒店↔铁塔、酒店↔卢浮宫约4程，每程€15–30只是预算假设。实际取决于地址、车型、需求和路况，可能超出此范围；按App报价。[39,40]"},{"label":"A市内叫车方案合计（机场另算）","value":"约€125–205","note":"预算算式：卢浮宫€32 + 晚餐早餐€31–50 + 市内4程叫车€60–120，取整展示。机场往返、住宿、寄存、购物另计；不是实时报价。"},{"label":"CDG / ORY机场铁路备选","value":"€14 / 单程","note":"机场铁路票；BVA另算；返机场再买一程。[12]"},{"label":"市内轨道交通备选","value":"€2.55 / 次","note":"按3–5次预留€7.65–12.75；不含机场特殊区间。[14]"},{"label":"晚餐 + 早餐","value":"€31–50","note":"晚餐€25–40，早餐€6–10；这是规划预算。"},{"label":"A公共交通对照合计（备选）","value":"约€85–110","note":"只在市内以公共交通为主时适用：一次CDG/ORY机场铁路、卢浮宫、3–5次市内交通、晚餐早餐；不含住宿、返机场、寄存、购物及可选载体费。不能作为Uber首选方案总价。"},{"label":"额外半天增量","value":"餐饮约€20–35，交通另计","note":"午餐与热饮的规划预算；新增叫车及寄存按实际支付另加。"},{"label":"BVA机场巴士","value":"€17.90 / 单程","note":"A01到Porte Maillot；往返€29.90，仅确需BVA往返时考虑。[16]"},{"label":"B馆外寄存","value":"另预留€7–15","note":"按柜型与时长的规划预算；实际看合适尺寸柜的结算页，未订柜。[28–30]"},{"label":"B交通可能增量","value":"按实际机场/方式","note":"若用持牌出租车替代€14铁路，CDG右岸固定价€56约多€42（预约等附加费另计）；Uber按App实价，不能直接套这张差价表。[17,39,40]"}],"checklist":[{"id":"airport","text":"从机票确认机场代码、航站楼和到达时间"},{"id":"louvre","text":"确认所选方案实际门票日期/时段，并保存电子票"},{"id":"hotel","text":"订好酒店，保存地址与入住指引"},{"id":"luggage","text":"确认入住前 / 退房后的箱子寄存与取件截止时间"},{"id":"rushcheck","text":"若选首日B，票、寄存与实时ETA同时成立，知道何时转C"},{"id":"traffic","text":"出机场前查当日交通，CDG留意RER B减班"},{"id":"ticket","text":"买对机场票，确认手机或卡内票种可用"},{"id":"essentials","text":"证件、银行卡、手机、充电宝和小包已备好"},{"id":"warm","text":"准备防风防水外套、伞、舒适防滑鞋"},{"id":"offline","text":"离线保存酒店地址、门票、攻略和地图"},{"id":"return","text":"确认中午 / 傍晚之后的交通，并另留缓冲"}],"rush":{"slot":"16:30","cutoffStorage":"16:10","targetEntrance":"16:15–16:25","stopChasing":"16:30","lastAdmission":"17:00","clearance":"17:30","note":"基准已改为13:30落地，多出90分钟。票、寄存和真实到达窗口须同时成立；通过检查也不保证安检与入馆。默认Louvre近馆店最晚16:10到；Châtelet店最晚16:00到；均须寄存后16:25前到正确入口。","conditions":["已取得13日16:30实际预约票","已确认近馆寄存点、柜型和可用柜位","实时预计Louvre店16:10前 / Châtelet店16:00前到店，且存箱后仍能16:15–16:25到正确入口"],"airportNotes":{"unknown":"先确认具体机场或火车站。13:30落地只是起点；未知地点不能推算必能赶上16:30。","ORY":"13:30落地后，若手续和行李顺利，14号线进城有条件争取16:30票。按实际出站时间及Pyramides之后的寄存、步行重算；不要把列车车上时间当门到门。","CDG":"13:30落地后有条件尝试：入境取箱、RER B/出租车与市内段都计入ETA。12/13 RER B减班，仍需Louvre店16:10 / Châtelet店16:00前到，存箱后16:25前到入口。","BVA":"余量最紧：纯机场巴士至少90分钟，另加出站、等车和市内交通。13:30+默认75分钟手续+90分钟巴士已到16:15，尚未计市内段；只有实际手续更快且真实班次/全程ETA满足截止才保留尝试。15:00等更晚抵达不能凭理想巴士车程赶这张票。"},"storageOptions":[{"id":"louvre","label":"Louvre店 · 9 rue de l’Échelle","cutoffStorage":"16:10"},{"id":"chatelet","label":"Châtelet店 · 19 rue du Roule","cutoffStorage":"16:00"}],"cutoffEntrance":"16:25"},"planMatrix":[{"id":"normal","name":"A 次晨早场","when":"14日上午可用且有票","louvre":"14日09:00–10:50","night":"13日19:00/20:00","choice":"首选"},{"id":"rush","name":"B 首日入馆","when":"想首日入馆，且票+寄存+全程ETA均满足","louvre":"13日16:30预约，实际展厅可能仅30–45分钟","night":"13日20:00/21:00","choice":"条件严格"},{"id":"exterior","name":"C 外观替代","when":"无票、延误、B条件不成立","louvre":"只看金字塔外观，不入馆","night":"13日19:00/20:00/21:00择一","choice":"保住夜景"},{"id":"extended","name":"D 加半天","when":"14日可延长至傍晚","louvre":"14日09:00–11:45；下午票须另排，见备用说明","night":"13日晚先看","choice":"更从容"}],"experienceReview":{"status":"小红书原帖尚未核读 · 已完成官方规则复核","scope":"已收到用户提供的小红书“巴黎攻略”搜索页链接和截图；截图可见笔记标题与封面，但看不到正文、图片组与评论。浏览器连接仍不可用，公开链接也未返回笔记全文，因此本版尚未核读原帖。下表为公开攻略说法的官方复核与本次规划取舍，不冒充小红书实测。","items":[{"claim":"提前看路线，只抓少量重点","decision":"采纳为本次规划","reason":"A优先Denon，B只设一件主目标；依据官方作品路线压缩，不承诺快速集齐三宝。","sourceIds":["5","6","7"]},{"claim":"Carrousel是不用排队的秘密入口","decision":"只采纳入口位置，舍弃免排队保证","reason":"99 rue de Rivoli可供持票游客按现场条件使用，仍须安检；何处更快取决于当天队列。","sourceIds":["3","26"]},{"claim":"大箱子到了卢浮宫再免费寄存","decision":"纠正","reason":"超55×35×20厘米物品连接待区也不能进入；B应先用馆外寄存，A/D可用酒店。","sourceIds":["4","28","29"]},{"claim":"16:30票迟到到17:00也一样能进","decision":"不采用","reason":"超出预约时段按无票游客等候条件处理，需到金字塔；没有统一30分钟宽限保证。17:00是末次入场，不是开始排队的时限。","sourceIds":["26","33"]},{"claim":"22–32欧是官网票价随机浮动","decision":"纠正","reason":"2026普通票价与EEA公民/居民资格相关；27岁中国短期游客通常按€32，符合资格者可能€22。","sourceIds":["1"]},{"claim":"周末也能像周三/周五那样逛夜场","decision":"不用于本次","reason":"本次13日是周日，18:00闭馆、17:30清场，不能照搬别的星期的攻略。","sourceIds":["33"]},{"claim":"先买了再免费改期或退款","decision":"不采用","reason":"普通票通常不可改、换、退；独立寄存预订也通常不退款。","sourceIds":["27","30"]},{"claim":"铁塔多跑几个机位才值得","decision":"按本次时间缩减","reason":"先选Trocadéro完整夜景+一场整点闪灯，保留回程与吃饭；其余机位按体力再加。这是本攻略建议，不是游客统计结论。","sourceIds":["9","11","20"]}],"leads":[{"title":"用户提供：小红书“巴黎攻略”搜索页","url":"https://www.xiaohongshu.com/search_result?keyword=%25E5%25B7%25B4%25E9%25BB%258E%25E6%2594%25BB%25E7%2595%25A5\u0026source=web_explore_feed\u0026type=51","status":"已看搜索页截图；原帖正文与评论未读。需打开具体笔记后补正文/截图，或在浏览器成功连接后逐篇核对。"}],"note":"截图中已看到“秋冬季”“独自旅行”“铁塔拍照”等主题；未从标题推断作者的具体建议。原帖可读后再核对作者、时间和上下文，避免把旧票价、别的星期夜场或个案通融当通用规则。"},"mapData":{"points":[{"id":"louvre_pyramid","name":"卢浮宫 · 玻璃金字塔","lat":48.86101,"lon":2.33585,"description":"露天大金字塔与主入口参考位置。实际队列按票面与现场标志选择；此点不是馆内蒙娜丽莎展厅。","mapQuery":"Pyramide du Louvre Paris","kind":"entrance","sourceUrl":"https://mapcarta.com/fr/W375076234"},{"id":"carrousel","name":"Carrousel · 99 rue de Rivoli","lat":48.86273,"lon":2.33484,"description":"街面地址参考，不是地下检票队列。持票者按开放情况使用，仍需安检；迟到者按官方说明到金字塔。","mapQuery":"99 Rue de Rivoli 75001 Paris","kind":"entrance","sourceUrl":"https://www.louvre.fr/en/visit/map-entrances-directions"},{"id":"storage_louvre","name":"Louvre 寄存店","lat":48.8643643,"lon":2.3344152,"description":"9 rue de l’Échelle；每日07:00–23:00。先确认实际柜位和尺寸；B方案最晚16:10到店且寄存后16:25前到正确入口。","mapQuery":"Stow Your Bags 9 rue de l’Échelle Paris","kind":"storage","sourceUrl":"https://www.stowyourbags.com/en/shop/paris/luggage-storage-louvre/"},{"id":"storage_chatelet","name":"Châtelet 寄存店","lat":48.8609989,"lon":2.3438514,"description":"19 rue du Roule；每日07:00–23:00。距正确卢浮宫队列更远，B方案最晚16:00到店；不是Châtelet站内柜台。","mapQuery":"Stow Your Bags 19 rue du Roule Paris","kind":"storage","sourceUrl":"https://www.stowyourbags.com/en/shop/paris/chatelet-les-halles/"},{"id":"trocadero","name":"Trocadéro · 铁塔观景平台","lat":48.862,"lon":2.28873,"description":"优先拍完整铁塔夜景，提前10–15分钟等待整点闪灯。这里是观景平台，不是环岛中心；无需登塔票。","mapQuery":"Esplanade du Trocadéro Paris","kind":"viewpoint","sourceUrl":"https://mapcarta.com/fr/N1697202142"},{"id":"eiffel","name":"埃菲尔铁塔 · 方位参照","lat":48.85837,"lon":2.29448,"description":"本次主要在Trocadéro看铁塔，此标记用于理解方位；无需走到塔下，更不默认买登塔票。","mapQuery":"Tour Eiffel Paris","kind":"landmark","sourceUrl":"https://www.toureiffel.paris/en/access-map-contact"},{"id":"arts_bridge","name":"艺术桥 Pont des Arts","lat":48.85833,"lon":2.3375,"description":"D方案延长半天的过河节点。雨大或风大可删，连线不是实际步行路线。","mapQuery":"Pont des Arts Paris","kind":"landmark","sourceUrl":"https://en.wikipedia.org/wiki/Pont_des_Arts"},{"id":"st_germain","name":"圣日耳曼 · 午餐片区","lat":48.85397,"lon":2.33447,"description":"以Saint-Germain-des-Prés教堂附近为片区参考，按营业与排队情况选择午餐。不是指定已预订餐厅。","mapQuery":"Saint-Germain-des-Prés Paris","kind":"area","sourceUrl":"https://www.paris.fr/lieux/eglise-saint-germain-des-pres-16869"},{"id":"notre_dame","name":"巴黎圣母院","lat":48.85306,"lon":2.35,"description":"外观为基础；免费入内看当天预约与队列。坐标表示建筑位置，不代表实时安检入口。","mapQuery":"Cathédrale Notre-Dame de Paris","kind":"landmark","sourceUrl":"https://www.notredamedeparis.fr/en/visit/"},{"id":"st_michel","name":"圣米歇尔 · 拉丁区","lat":48.85333,"lon":2.34389,"description":"D方案末段短逛或热饮参考点，离开巴黎较早时优先删去并回住宿取箱。","mapQuery":"Place Saint-Michel Paris","kind":"area","sourceUrl":"https://en.wikipedia.org/wiki/Place_Saint-Michel"}],"routes":{"normal":[{"label":"13日 · 酒店放箱后去观景平台","day":"day1","pointIds":["$hotel","trocadero"]},{"label":"14日 · 从住宿到卢浮宫","day":"day2","pointIds":["$hotel","louvre_pyramid"]}],"rush":[{"label":"13日 · 近馆存箱→卢浮宫→取箱入住→铁塔夜景","day":"day1","pointIds":["$storage","louvre_pyramid","$storage","$hotel","trocadero"]}],"exterior":[{"label":"13日 · 安顿后金字塔外观（可删）→铁塔夜景","day":"day1","pointIds":["$hotel","louvre_pyramid","trocadero"]}],"extended":[{"label":"13日 · 安顿后去铁塔观景平台","day":"day1","pointIds":["$hotel","trocadero"]},{"label":"14日 · 09:00早场路线：卢浮宫→左岸→圣母院→拉丁区→取箱","day":"day2","pointIds":["$hotel","louvre_pyramid","arts_bridge","st_germain","notre_dame","st_michel","$hotel"]}]},"storagePointIds":{"louvre":"storage_louvre","chatelet":"storage_chatelet"},"note":"按近似地理位置绘制的离线方位参考，不含道路或实时交通；连线仅表示游玩顺序，不表示步行线路、可通行路径或耗时。住宿未定位时不绘制酒店点；所选住宿片区点也不是实际酒店位置。B路线须在离馆后回同一寄存点取箱，再入住、去观景平台；折返线可能在图上重合。"},"personalization":{"timeZoneLabel":"全部按巴黎当地时间填写（2026年12月为CET / UTC+1）","hotelAreas":[{"id":"unknown","label":"未选择 / 其他片区","mapPointId":null,"toLouvreMinutes":60,"fromLastSightMinutes":60,"toTowerMinutes":60,"note":"请填写完整地址，并用实际路线用时覆盖下方估算。"},{"id":"louvre","label":"卢浮宫 / Palais-Royal 附近","mapPointId":"storage_louvre","toLouvreMinutes":25,"fromLastSightMinutes":30,"toTowerMinutes":45,"note":"地图使用片区参考点，不是你输入的具体酒店。"},{"id":"chatelet","label":"Châtelet / Les Halles 附近","mapPointId":"storage_chatelet","toLouvreMinutes":35,"fromLastSightMinutes":35,"toTowerMinutes":50,"note":"车站通道较长，用时需要包括从酒店到正确站台及出口的步行。"},{"id":"st_germain","label":"Saint-Germain-des-Prés 附近","mapPointId":"st_germain","toLouvreMinutes":40,"fromLastSightMinutes":35,"toTowerMinutes":50,"note":"以教堂附近为片区参考，实际酒店位置仍以填写地址为准。"},{"id":"trocadero","label":"Trocadéro 附近","mapPointId":"trocadero","toLouvreMinutes":60,"fromLastSightMinutes":60,"toTowerMinutes":20,"note":"方便铁塔夜景，次晨去卢浮宫需另留转场时间。"}],"airports":[{"id":"CDG","label":"CDG · 戴高乐机场","mapQuery":"Aéroport Paris Charles de Gaulle","transferMinutes":90,"note":"参考预留90分钟门到门；以具体航站楼、线路状态和酒店位置覆盖，不能把RER车上时间当总耗时。","leadMinutes":180},{"id":"ORY","label":"ORY · 奥利机场","mapQuery":"Aéroport de Paris Orly","transferMinutes":75,"note":"参考预留75分钟门到门；包含到站、候车、换乘和航站楼内步行。","leadMinutes":180},{"id":"BVA","label":"BVA · 博韦机场","mapQuery":"Aéroport Paris Beauvais","transferMinutes":180,"note":"参考预留180分钟，包含市内到巴士站、候车与机场巴士。另核对实际班次：建议巴黎巴士至少起飞前3小时30分发车，再提前15分钟到巴士站；机场需按航司要求提前抵达。不能只套用市内地铁。","leadMinutes":120}],"stations":[{"id":"nord","label":"Gare du Nord · 巴黎北站","mapQuery":"Paris Gare du Nord","transferMinutes":60},{"id":"lyon","label":"Gare de Lyon · 巴黎里昂站","mapQuery":"Paris Gare de Lyon","transferMinutes":60},{"id":"est","label":"Gare de l’Est · 巴黎东站","mapQuery":"Paris Gare de l’Est","transferMinutes":60},{"id":"montparnasse","label":"Gare Montparnasse · 蒙帕纳斯站","mapQuery":"Paris Gare Montparnasse","transferMinutes":60},{"id":"lazare","label":"Gare Saint-Lazare · 圣拉扎尔站","mapQuery":"Paris Gare Saint-Lazare","transferMinutes":60},{"id":"austerlitz","label":"Gare d’Austerlitz · 奥斯特里茨站","mapQuery":"Paris Gare d’Austerlitz","transferMinutes":60},{"id":"custom","label":"其他车站 / 手填","mapQuery":"","transferMinutes":60}],"services":[{"id":"europe_flight","mode":"flight","label":"法国 / 欧洲航班","leadMinutes":180,"note":"航司要求未知时也先预留180分钟；确认具体航班、托运及边检要求后可自行改为票面要求。不能只凭“欧洲航班”自动按2小时。"},{"id":"intercontinental_flight","mode":"flight","label":"洲际航班 / 出境手续较多","leadMinutes":180,"note":"默认提前180分钟到正确航站楼；参考巴黎机场官方出发指南，最终按航空公司和票面要求调整。"},{"id":"domestic_train","mode":"train","label":"法国国内铁路（TGV / OUIGO等）","leadMinutes":45,"note":"45分钟是本攻略预留；OUIGO官方要求至少提前30分钟到站。不要按关门前最后几分钟规划。"},{"id":"europe_train","mode":"train","label":"其他欧洲跨境铁路","leadMinutes":60,"note":"默认提前60分钟；请核对实际运营商、车站及票面要求。"},{"id":"london_train","mode":"train","label":"Eurostar 去伦敦（Standard / Plus）","leadMinutes":90,"note":"巴黎北站通常建议75–90分钟前到，先按90分钟；以临近出发重新下载的票面建议为准。检票提前关闭，不以关门时刻当到站目标。"}],"defaults":{"hotelArea":"unknown","hotelAddress":"","departureMode":"unknown","departureDateTime":"","airport":"CDG","station":"nord","flightService":"intercontinental_flight","trainService":"domestic_train","luggageMinutes":15,"bufferMinutes":15,"transferVerified":false,"cityTransport":"ride"},"museumPlanning":{"entryBufferMinutes":20,"minimumVisitMinutes":45,"exitBufferMinutes":15,"note":"A/D压缩参观至少预留20分钟入馆+45分钟看展+15分钟离馆。排队超出预留就进一步删减，不承诺看见某件作品；B极限方案按自己的条件执行。"},"notes":["地址用于生成路线导航链接；此离线网页不会自动获取交通时间或酒店坐标。选择片区只提供参考点，实际耗时请打开导航后填写。","市内酒店、卢浮宫、铁塔观景台与巴黎车站之间优先Uber或正规出租车；路程参数须包含接驾等车、拥堵及下车后步行。导航的驾车用时不含Uber接驾等待；实际价格与车辆是否可用以App为准。机场接驳另核选择。","门到门交通用时应包括步行、候车、换乘和找到正确航站楼/站厅。下方数字是本攻略规划预留，非实时预测。","航班/火车按离开时刻倒推到站、取箱与最晚离开景点时间；“仅结束游玩”不按航班处理。空白离开时间保持原方案。","填写的酒店地址与交通信息只保存在当前浏览器，可一键清空。点击外部导航才会把查询地址传给地图服务。","随附PDF为住宿与下一程尚未填写的两页A4基准；个人输入后的安排以此HTML为准。"],"bva":{"busBeforeFlightMinutes":210,"atBusStopBeforeBusMinutes":15,"note":"实际班次尚未核实。这里显示的是建议巴士发车上限，不是已经存在或已订好的班次；请到官网选更早的真实班次。总交通与航司要求若需更早，采用更早时间。","url":"https://www.aerobus.fr/how-early-catch-bus-beauvais-airport"},"sourceIds":["34","35","36","37","38","39","40"],"cityTransportOptions":[{"id":"ride","label":"市内优先 Uber / 正规出租车","travelMode":"driving"},{"id":"public","label":"市内改用公共交通","travelMode":"transit"}],"uberUrl":"https://m.uber.com/","cityTransportNote":"市内酒店、卢浮宫、铁塔观景台与巴黎车站之间优先Uber或正规出租车；路程参数须包含接驾等车、拥堵及下车后步行。导航的驾车用时不含Uber接驾等待；实际价格与车辆是否可用以App为准。机场接驳另核选择。"},"arrivalConfig":{"defaults":{"mode":"flight","dateTime":"2026-12-13T13:30","locationId":"unknown","exitMinutes":75,"transferMinutes":90,"dropMinutes":20,"hotelToTowerMinutes":60},"modes":[{"id":"flight","label":"飞机抵达（填预计落地时间）","exitMinutes":75},{"id":"train","label":"火车抵达（填预计到站时间）","exitMinutes":20}],"airports":[{"id":"unknown","label":"机场尚未确认","mapQuery":"","transferMinutes":90,"note":"90分钟仅为可编辑示例。地点未明，不能据此判断首日入馆可行。"},{"id":"CDG","label":"CDG · 戴高乐机场","mapQuery":"Aéroport Paris Charles de Gaulle","transferMinutes":90,"note":"到巴黎市内住宿先按90分钟地面交通预留；另加下机/入境/取箱。12/13 RER B减班提示只适用于该日期。","leadMinutes":180},{"id":"ORY","label":"ORY · 奥利机场","mapQuery":"Aéroport de Paris Orly","transferMinutes":60,"note":"14号线进城，到市内住宿先按60分钟地面交通预留；另加机场手续及酒店位置差异。","leadMinutes":180},{"id":"BVA","label":"BVA · 博韦机场","mapQuery":"Aéroport Paris Beauvais","transferMinutes":150,"note":"巴士本身1.5小时起，到市内住宿先按150分钟地面交通预留，另加机场手续；必须核实班次与道路。","leadMinutes":120}],"stations":[{"id":"nord","label":"Gare du Nord · 巴黎北站","mapQuery":"Paris Gare du Nord","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"lyon","label":"Gare de Lyon · 巴黎里昂站","mapQuery":"Paris Gare de Lyon","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"est","label":"Gare de l’Est · 巴黎东站","mapQuery":"Paris Gare de l’Est","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"montparnasse","label":"Gare Montparnasse · 蒙帕纳斯站","mapQuery":"Paris Gare Montparnasse","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"lazare","label":"Gare Saint-Lazare · 圣拉扎尔站","mapQuery":"Paris Gare Saint-Lazare","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"austerlitz","label":"Gare d’Austerlitz · 奥斯特里茨站","mapQuery":"Paris Gare d’Austerlitz","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"},{"id":"custom","label":"其他车站 / 手填","mapQuery":"","transferMinutes":45,"note":"市内车站到市内住宿先按45分钟预留，完整出站、换乘和步行须另核；远郊站不可套用。"}],"dateRange":{"min":"2026-12-13","max":"2026-12-14"},"notes":["基准为13日13:30飞机落地，可改为本次13–14日的机场或火车站到达。不同日期的卢浮宫开放和票面时段需重查，本页不自动安排其他日期。","飞机手续默认75分钟，火车出站默认20分钟；都是规划预留。护照检查、行李、晚点和站内步行可能使时间更久。","住宿地址改变后，请核对到住宿和到景点的门到门路线；晚间入住要先确认前台与晚到保留房间。","B固定13日16:30预约，仍须实际门票、寄存和实时到达窗口；到达计算不会自动买票或证明赶得上。"]}}</script>
+<script>/* Paris trip arrival planning: all numeric timestamps are Paris WALL-CLOCK minutes.
+ * They are encoded with UTC arithmetic, not converted to/from a real time zone.
+ * Browser: window.ParisArrivalPlanner. Node: require('./arrival_planner.js').
+ */
+(function (root, factory) {
+  'use strict';
+  var api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (root) root.ParisArrivalPlanner = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  var AIRPORTS = ['CDG', 'ORY', 'BVA'];
+  var STATIONS = ['nord', 'lyon', 'est', 'montparnasse', 'lazare', 'austerlitz'];
+  var TRIP_DATES = ['2026-12-13', '2026-12-14'];
+  var MINUTE = 60000;
+  var MORNING_TARGET = Date.UTC(2026, 11, 14, 8, 30) / MINUTE;
+  var MORNING_OPENING = Date.UTC(2026, 11, 14, 9, 0) / MINUTE;
+
+  function pad(value) { return String(value).padStart(2, '0'); }
+
+  // Strict datetime-local input. Reject date rollover and implicit local-zone parsing.
+  function parseWall(value) {
+    if (typeof value !== 'string') return null;
+    var match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(value.trim());
+    if (!match) return null;
+    var parts = match.slice(1).map(Number);
+    var year = parts[0], month = parts[1], day = parts[2], hour = parts[3], minute = parts[4];
+    if (year < 1 || month < 1 || month > 12 || day < 1 || day > 31 || hour > 23 || minute > 59) return null;
+    var date = new Date(0);
+    date.setUTCFullYear(year, month - 1, day);
+    date.setUTCHours(hour, minute, 0, 0);
+    if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month - 1 ||
+        date.getUTCDate() !== day || date.getUTCHours() !== hour || date.getUTCMinutes() !== minute) return null;
+    return date.getTime() / MINUTE;
+  }
+
+  function formatWall(stamp) {
+    if (typeof stamp !== 'number' || !Number.isFinite(stamp)) return null;
+    var date = new Date(stamp * MINUTE);
+    if (!Number.isFinite(date.getTime())) return null;
+    return String(date.getUTCFullYear()).padStart(4, '0') + '-' + pad(date.getUTCMonth() + 1) + '-' +
+      pad(date.getUTCDate()) + 'T' + pad(date.getUTCHours()) + ':' + pad(date.getUTCMinutes());
+  }
+
+  function dateLabel(stamp) {
+    var formatted = formatWall(stamp);
+    if (!formatted) return null;
+    var date = new Date(stamp * MINUTE);
+    return (date.getUTCMonth() + 1) + '月' + date.getUTCDate() + '日（周' +
+      ['日', '一', '二', '三', '四', '五', '六'][date.getUTCDay()] + '）';
+  }
+
+  function clockLabel(stamp) {
+    var formatted = formatWall(stamp);
+    return formatted ? dateLabel(stamp) + ' ' + formatted.slice(11) : '';
+  }
+
+  function blank(value) { return value === undefined || value === null || value === ''; }
+
+  function getDefaults(input) {
+    input = input || {};
+    var mode = input.mode;
+    var location = input.locationId;
+    return {
+      exitMinutes: mode === 'train' ? 20 : 75,
+      transferMinutes: mode === 'train' ? 45 : ({ CDG: 90, ORY: 60, BVA: 150 }[location] || 90),
+      dropMinutes: 20,
+      hotelToTowerMinutes: 60,
+      hotelToLouvreMinutes: 60
+    };
+  }
+
+  function resultBase() {
+    return {
+      valid: false, supportsDate: false, supported: false,
+      errors: [], warnings: [], planningOnly: true, defaultsUsed: [], durations: {},
+      arrival: null, arrivalDateTime: null, dateLabel: null, dateISO: null,
+      exitComplete: null, atHotel: null, readyAtHotel: null,
+      morningTarget: MORNING_TARGET, morningOpening: MORNING_OPENING,
+      morningEarliestAtEntrance: null, morningArrivalFeasible: false,
+      canMorning: false, morningReason: '请先填写有效到达信息。',
+      night: null, nightCandidate: null, nightAction: 'remove', nightDateTime: null,
+      nightDateLabel: null, nightStart: null, nightEnd: null,
+      suggestedNightStart: null, suggestedNightEnd: null, nightReadyAtPlatform: null,
+      originalNightAvailable: false, nightReason: '请先填写有效到达信息。',
+      conflict: false, cutoffConflict: false, departureCutoff: null,
+      // Legacy flag is deliberately never used as an airport-wide prohibition.
+      // The caller must compare real luggage-storage ETA against its chosen cutoff.
+      rushUnsupported: false, rushEligibilityUnverified: true,
+      rushAirportCaution: false, rushMinimumTransferMinutes: null,
+      rushEarliestAfterAirportTransfer: null, rushUsesDefaultExitMinutes: false,
+      rushTransferFloorNote: null,
+      events: []
+    };
+  }
+
+  function compute(input) {
+    var out = resultBase();
+    if (!input || typeof input !== 'object' || Array.isArray(input)) {
+      out.errors.push('请填写到达日期、时间和交通方式。');
+      return out;
+    }
+
+    var arrival = parseWall(input.dateTime);
+    if (arrival === null) out.errors.push('到达日期时间无效，请按巴黎当地时间填写，例如2026-12-13 15:00。');
+    var mode = input.mode;
+    if (mode !== 'flight' && mode !== 'train') out.errors.push('请选择飞机或火车作为到达方式。');
+    var location = blank(input.locationId) ? 'unknown' : input.locationId;
+    var genericLocation = location === 'unknown' || location === 'custom';
+    if (!genericLocation && !(mode === 'flight' ? AIRPORTS : STATIONS).includes(location)) {
+      out.errors.push('到达地点与交通方式不匹配，请重新选择机场或火车站。');
+    }
+    out.rushAirportCaution = mode === 'flight' && location === 'BVA';
+    if (out.rushAirportCaution) out.rushMinimumTransferMinutes = 90;
+    out.mode = mode;
+    out.locationId = location;
+
+    var defaults = getDefaults({ mode: mode, locationId: location });
+    var specs = [
+      ['exitMinutes', defaults.exitMinutes, '到达手续与出站'],
+      ['transferMinutes', defaults.transferMinutes, '机场或车站到住宿'],
+      ['dropMinutes', defaults.dropMinutes, '寄存或入住'],
+      ['hotelToTowerMinutes', defaults.hotelToTowerMinutes, '住宿到铁塔观景平台'],
+      ['hotelToLouvreMinutes', defaults.hotelToLouvreMinutes, '住宿到卢浮宫入口']
+    ];
+    specs.forEach(function (spec) {
+      var key = spec[0], value = input[key];
+      if (blank(value)) {
+        value = spec[1];
+        out.defaultsUsed.push(key);
+      } else if ((typeof value !== 'number' && typeof value !== 'string') ||
+                 (typeof value === 'string' && value.trim() === '')) {
+        out.errors.push(spec[2] + '用时须为大于0的整分钟数。');
+        return;
+      } else {
+        value = Number(value);
+      }
+      if (!Number.isFinite(value) || !Number.isInteger(value) || value <= 0 || value > 10080) {
+        out.errors.push(spec[2] + '用时须为1–10080之间的整分钟数。');
+        return;
+      }
+      out.durations[key] = value;
+    });
+
+    if (!blank(input.departureCutoff)) {
+      var cutoff = (typeof input.departureCutoff === 'number' || typeof input.departureCutoff === 'string')
+        ? Number(input.departureCutoff) : NaN;
+      if (!Number.isFinite(cutoff) || !Number.isInteger(cutoff) || cutoff <= 0 || !formatWall(cutoff)) {
+        out.errors.push('最晚结束游玩时间无效，请重新填写离开信息。');
+      } else out.departureCutoff = cutoff;
+    }
+    if (out.errors.length) return out;
+
+    out.valid = true; // Well-formed inputs; chronology conflicts are separate below.
+    out.arrival = arrival;
+    out.arrivalDateTime = formatWall(arrival);
+    out.dateISO = out.arrivalDateTime.slice(0, 10);
+    out.dateLabel = dateLabel(arrival);
+    out.supportsDate = TRIP_DATES.includes(out.dateISO);
+    out.supported = out.supportsDate;
+    out.warnings.push('以下为可修改的规划预留，不是实时到达预测；实际手续、交通、住宿地址和寄存条件仍需确认。');
+    if (genericLocation) {
+      out.warnings.push((mode === 'flight' ? '到达机场' : '到达车站') +
+        '尚未确认；当前仅给条件式参考，请填写实际地点并覆盖交通用时。不得据此放行首日极限入馆方案B。');
+    }
+    if (!out.supportsDate) {
+      out.warnings.push('本指南仅支持2026年12月13日和14日到达；其他日期需要重新核对开放时间与行程。');
+      out.nightReason = '到达日期超出本指南支持的两日范围。';
+      out.morningReason = out.nightReason;
+      return out;
+    }
+
+    var d = out.durations;
+    out.exitComplete = arrival + d.exitMinutes;
+    if (out.rushAirportCaution) {
+      out.rushEarliestAfterAirportTransfer = out.exitComplete + out.rushMinimumTransferMinutes;
+      out.rushUsesDefaultExitMinutes = out.defaultsUsed.includes('exitMinutes');
+      out.rushTransferFloorNote = '90分钟只是BVA机场巴士车程下限，不含候车、巴黎市内换乘、步行和存箱。按当前出站预留，巴士段最早结束于' +
+        clockLabel(out.rushEarliestAfterAirportTransfer) + '；只有下限已晚于所选寄存截止时可据此否定，不能据此保证赶上。';
+    }
+    out.atHotel = out.exitComplete + d.transferMinutes;
+    out.readyAtHotel = out.atHotel + d.dropMinutes;
+    out.morningEarliestAtEntrance = out.readyAtHotel + d.hotelToLouvreMinutes;
+    out.morningArrivalFeasible = out.morningEarliestAtEntrance <= MORNING_TARGET;
+    out.nightReadyAtPlatform = out.readyAtHotel + d.hotelToTowerMinutes + 15;
+    out.events = [
+      { id: 'arrival_exit', kind: 'arrival', start: arrival, end: out.exitComplete,
+        title: mode === 'flight' ? '飞机落地 → 入境与取箱' : '火车抵达 → 下车与出站' },
+      { id: 'arrival_transfer', kind: 'transfer', start: out.exitComplete, end: out.atHotel,
+        title: '前往住宿或已确认的寄存点' },
+      { id: 'arrival_drop', kind: 'luggage', start: out.atHotel, end: out.readyAtHotel,
+        title: '放箱 / 入住，完成安顿' }
+    ];
+
+    var cutoffKnown = out.departureCutoff !== null;
+    if (cutoffKnown && out.departureCutoff <= arrival) {
+      out.conflict = true;
+      out.cutoffConflict = true;
+      out.warnings.push('最晚结束游玩时间不晚于到达时间，当前抵达与离开安排无法衔接；请调整日期或交通。');
+    } else if (cutoffKnown && out.departureCutoff < out.readyAtHotel) {
+      out.conflict = true;
+      out.cutoffConflict = true;
+      out.warnings.push('按当前预留，完成到达手续和放箱已晚于最晚结束游玩时间，无法再插入景点。');
+    }
+
+    out.canMorning = out.morningArrivalFeasible && !out.cutoffConflict &&
+      (!cutoffKnown || out.departureCutoff > MORNING_OPENING);
+    if (!out.morningArrivalFeasible) {
+      out.morningReason = '预计最早' + clockLabel(out.morningEarliestAtEntrance) +
+        '到卢浮宫入口，晚于12月14日08:30集合目标；不能保留14日09:00早场。';
+    } else if (out.cutoffConflict || (cutoffKnown && out.departureCutoff <= MORNING_OPENING)) {
+      out.morningReason = '离开安排没有留出12月14日09:00开馆后的时间，不能保留次晨入馆。';
+    } else {
+      out.morningReason = '按到达预留可在12月14日08:30前抵达入口；仍需实际09:00票、寄存与完整参观及离馆时间。';
+    }
+
+    if (out.dateISO === '2026-12-14') {
+      out.warnings.push('到达日期为12月14日，原定12月13日晚铁塔夜景不可执行；14日晚仅能作为另行确认的候选。');
+    }
+
+    var midnight = parseWall(out.dateISO + 'T00:00');
+    var slots = [19, 20, 21].map(function (hour) { return midnight + hour * 60; });
+    var candidate = slots.find(function (slot) { return slot >= out.nightReadyAtPlatform; });
+    if (out.cutoffConflict) {
+      out.nightReason = '到达、放箱与离开时间冲突，取消夜景安排。';
+    } else if (candidate === undefined) {
+      out.nightReason = '按当前预留无法在当天21:00前提前15分钟就位；取消本次夜景或另行调整，不自动顺延到下一天。';
+    } else if (cutoffKnown && candidate + 5 > out.departureCutoff) {
+      out.nightReason = '最晚结束游玩时间之前没有完整5分钟闪灯窗口，取消夜景；不能压缩下一程缓冲。';
+    } else if (out.dateISO === '2026-12-14' && !cutoffKnown) {
+      out.nightReason = '14日晚可能另排，但尚未填写允许延长到晚上的结束时间；不自动把原攻略延期。';
+    } else {
+      var isCandidate = out.dateISO === '2026-12-14';
+      out.nightStart = candidate;
+      out.nightEnd = candidate + 5;
+      out.suggestedNightStart = candidate;
+      out.suggestedNightEnd = candidate + 5;
+      out.nightDateTime = formatWall(candidate);
+      out.nightDateLabel = dateLabel(candidate);
+      out.nightAction = isCandidate ? 'candidate' : 'schedule';
+      out.originalNightAvailable = !isCandidate;
+      out.night = {
+        start: candidate, end: candidate + 5, dateTime: out.nightDateTime,
+        dateLabel: out.nightDateLabel, arriveBy: candidate - 15,
+        status: out.nightAction, requiresNewArrangement: isCandidate
+      };
+      if (isCandidate) {
+        out.nightCandidate = out.night;
+        out.nightReason = '可另行考虑' + clockLabel(candidate) +
+          '夜景；这是14日晚新候选，需要明确延长安排，不能自动替换13日晚。';
+      } else {
+        out.nightReason = '按当前预留建议' + clockLabel(candidate) +
+          '闪灯，提前15分钟到平台；实际交通和当晚照明以现场为准。';
+        out.events.push(
+          { id: 'arrival_to_tower', kind: 'transfer', start: candidate - 15 - d.hotelToTowerMinutes,
+            end: candidate - 15, title: '住宿 → Trocadéro观景平台' },
+          { id: 'arrival_tower_night', kind: 'night', start: candidate - 15, end: candidate + 5,
+            flashStart: candidate, title: 'Trocadéro夜景与整点闪灯' }
+        );
+      }
+    }
+
+    if (out.rushAirportCaution) {
+      out.warnings.push('BVA需要额外核对真实巴士班次和寄存点ETA；不因机场名称直接排除较早到达者，也不把90分钟巴士下限当作门到门耗时。Louvre店16:10 / Châtelet店16:00、正确入口16:25的规划截止仍不变。');
+      out.warnings.push(out.rushTransferFloorNote);
+    }
+    return out;
+  }
+
+  return Object.freeze({
+    compute: compute, getDefaults: getDefaults, parseWall: parseWall, formatWall: formatWall,
+    dateLabel: dateLabel, version: '1.1.0',
+    timestampConvention: 'Paris wall-clock minutes encoded with UTC arithmetic; never apply local-zone conversion.'
+  });
+});
+</script>
+<script>
+(() => {
+ 'use strict';
+ const D = JSON.parse(document.getElementById('trip-data').textContent);
+ const $ = id => document.getElementById(id);
+ const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const safeUrl = x => { try {const u = new URL(String(x)); return /^(https?:)$/.test(u.protocol) ? u.href : '#';}catch{return '#';} };
+ const list = x => Array.isArray(x) ? x : [];
+ const sourceIndex = new Map(list(D.sources).map(s=>[String(s.id),s]));
+ const stateKey = 'paris-short-stay-' + (D.meta?.dateLabel || '2026-12') + '-v1';
+ let stored = {}; try { stored = JSON.parse(localStorage.getItem(stateKey) || '{}') || {}; } catch (_) {}
+ const state = {scenario: D.scenarios?.[stored.scenario] ? stored.scenario : (D.scenarios?.[D.meta?.defaults?.scenario] ? D.meta.defaults.scenario : 'normal'),airport: D.airports?.[stored.airport] ? stored.airport : (D.airports?.[D.meta?.defaults?.airport] ? D.meta.defaults.airport : 'unknown'),rain: !!stored.rain,checks: stored.checks && typeof stored.checks==='object' ? stored.checks : {},rush:{ticket:!!stored.rush?.ticket,storage:!!stored.rush?.storage,storageId:typeof stored.rush?.storageId==='string'?stored.rush.storageId:'louvre',eta:typeof stored.rush?.eta==='string'?stored.rush.eta:'',entranceEta:typeof stored.rush?.entranceEta==='string'?stored.rush.entranceEta:''},tab:'day1',map:{zoom:1,selected:null}};
+ if(!D.scenarios?.[state.scenario]) state.scenario = Object.keys(D.scenarios || {})[0];
+ if(!D.airports?.[state.airport]) state.airport = Object.keys(D.airports || {})[0];
+ const P=D.personalization || {},PD=P.defaults || {},A=D.arrivalConfig || {},AD=A.defaults || {},AP=globalThis.ParisArrivalPlanner || null;
+ const cleanText=(v,n=500)=>typeof v==='string'?v.slice(0,n):'';
+ const pickId=(items,id,fallback)=>list(items).some(x=>x.id===id)?id:fallback;
+ const numericInput=(v,fallback)=>v===undefined?String(fallback ?? ''):(v!==''&&Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=1440?String(Number(v)):'');
+ function personalDefaults(raw={}){
+   const value=raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:{};
+   const hotelArea=pickId(P.hotelAreas,value.hotelArea,PD.hotelArea || 'unknown'),area=list(P.hotelAreas).find(x=>x.id===hotelArea) || {};
+   const airport=pickId(P.airports,value.airport,PD.airport || 'CDG'),station=pickId(P.stations,value.station,PD.station || 'nord');
+   const departureMode=['unknown','end','flight','train'].includes(value.departureMode)?value.departureMode:(PD.departureMode || 'unknown');
+   const flightService=pickId(list(P.services).filter(x=>x.mode==='flight'),value.flightService,PD.flightService || 'intercontinental_flight');
+   const trainService=pickId(list(P.services).filter(x=>x.mode==='train'),value.trainService,PD.trainService || 'domestic_train');
+   const dest=list(departureMode==='train'?P.stations:P.airports).find(x=>x.id===(departureMode==='train'?station:airport)) || {};
+   const service=list(P.services).find(x=>x.id===(departureMode==='train'?trainService:flightService)) || {};
+   return {hotelArea,hotelName:cleanText(value.hotelName,160),hotelAddress:cleanText(value.hotelAddress,500),cityTransport:['ride','public'].includes(value.cityTransport)?value.cityTransport:'ride',departureMode,departureDateTime:cleanText(value.departureDateTime,24),airport,station,customStation:cleanText(value.customStation,300),flightService,trainService,tripNote:cleanText(value.tripNote,300),leadMinutes:numericInput(value.leadMinutes,departureMode==='train'?service.leadMinutes:(dest.leadMinutes ?? service.leadMinutes)),transferMinutes:numericInput(value.transferMinutes,dest.transferMinutes),hotelToLouvreMinutes:numericInput(value.hotelToLouvreMinutes,area.toLouvreMinutes ?? 60),sightToHotelMinutes:numericInput(value.sightToHotelMinutes,area.fromLastSightMinutes ?? 60),luggageMinutes:numericInput(value.luggageMinutes,PD.luggageMinutes ?? 15),bufferMinutes:numericInput(value.bufferMinutes,PD.bufferMinutes ?? 15),transferVerified:value.transferVerified===true,morningManual:value.morningManual===true,hotelTouched:value.hotelTouched===true};
+ }
+ state.personal=personalDefaults(stored.personal);
+ function arrivalDefaults(raw={}){const v=raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:{},mode=['flight','train'].includes(v.mode)?v.mode:(AD.mode||'flight'),airport=pickId(A.airports,v.airport,state.airport||'unknown'),station=pickId(A.stations,v.station,'nord'),place=list(mode==='train'?A.stations:A.airports).find(x=>x.id===(mode==='train'?station:airport))||{},modeData=list(A.modes).find(x=>x.id===mode)||{};return {mode,dateTime:v.dateTime===undefined?(AD.dateTime||'2026-12-13T13:30'):cleanText(v.dateTime,24),airport,station,customStation:cleanText(v.customStation,300),exitMinutes:numericInput(v.exitMinutes,modeData.exitMinutes??75),transferMinutes:numericInput(v.transferMinutes,place.transferMinutes??90),dropMinutes:numericInput(v.dropMinutes,AD.dropMinutes??20),hotelToTowerMinutes:numericInput(v.hotelToTowerMinutes,AD.hotelToTowerMinutes??60)};}
+ state.arrival=arrivalDefaults(stored.arrival);state.airport=state.arrival.airport;
+ const save = () => {try {localStorage.setItem(stateKey,JSON.stringify({scenario:state.scenario,airport:state.airport,rain:state.rain,checks:state.checks,rush:state.rush,personal:state.personal,arrival:state.arrival}));}catch (_) {}};
+ const sourceLinks = ids => list(ids).filter(id=>sourceIndex.has(String(id))).map(id=>`<a href="#source-${esc(id)}" data-source="${esc(id)}" aria-label="查看来源 ${esc(id)}">[${esc(id)}]</a>`).join('');
+ const sourceWrap = ids => {const x=sourceLinks(ids);return x ? `<span class="source-links">${x}</span>`:'';};
+ const rich = text => esc(text).replace(/\[([\d,\s–-]+)\]/g, (whole,group) => {
+   const ids=[];for(const part of group.split(',')){const m=part.trim().match(/^(\d+)(?:[–-](\d+))?$/);if(!m)return whole;const start=Number(m[1]),end=m[2]?Number(m[2]):start;if(end<start||end-start>30)return whole;for(let n=start;n<=end;n++)ids.push(String(n));}
+   return ids.length&&ids.every(id=>sourceIndex.has(id))?sourceWrap([...new Set(ids)]):whole;
+ });
+ const links = e => [e.mapQuery ? `<a class="link-pill" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(e.mapQuery)}" target="_blank" rel="noopener noreferrer">打开地图 ↗</a>` : '', e.url ? `<a class="link-pill" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener noreferrer">官方信息 ↗</a>` : '', sourceWrap(e.sources)].join('');
+ const eventHtml = e => `<article class="event"><div class="event-time">${esc(e.time)}</div><div class="event-content"><div class="event-head"><h3 class="event-title">${esc(e.title)}</h3>${e.tag ? `<span class="event-tag">${esc(e.tag)}</span>` : ''}</div><p class="event-summary">${rich(e.summary)}</p>${state.rain && e.rain ? `<div class="rain-note"><strong>下雨 / 省力调整：</strong>${rich(e.rain)}</div>` : ''}${list(e.details).length ? `<details><summary>查看执行细节与注意事项</summary><ul>${e.details.map(x=>`<li>${rich(x)}</li>`).join('')}</ul></details>` : ''}${links(e) ? `<div class="event-bottom">${links(e)}</div>` : ''}</div></article>`;
+ const timeline = events => list(events).length ? `<div class="timeline">${events.map(eventHtml).join('')}</div>` : '<p class="empty">此分支的具体时间请根据已确认的交通安排补充。</p>';
+ const head = (label,title,note,badge='') => `<div class="section-head"><div><div class="section-label">${esc(label)}</div><h2>${esc(title)}</h2><p>${esc(note)}</p></div>${badge ? `<span class="small-badge">${esc(badge)}</span>` : ''}</div>`;
+ const routeHtml = (routeData) => {const route=routeData===undefined?D.louvreRoute:routeData;return !list(route).length ? '' : `<details class="route-box" open><summary>卢浮宫精简参观顺序</summary><p class="route-intro">以当日开放展厅、现场指示与已预约的入馆时间为准。把排队、步行和离馆时间算进总时长。</p><ol class="route-list">${route.map(r=>`<li><strong>${esc(r.title)}</strong><p>${rich(r.text)}</p></li>`).join('')}</ol></details>`;};
+ function priorityHtml(){
+   const p=list(D.sections).find(s=>s.id==='priority');if(!p)return '';
+   const exterior=list(p.items).find(i=>String(i.title).includes('13日外观'));
+   const tower=list(p.items).find(i=>String(i.title).startsWith('铁塔'));
+   return `<aside class="priority-note" aria-label="13日当晚游览优先级"><h3>${esc(tower?.title || p.title)}</h3>${p.intro?`<p class="priority-main">${esc(p.intro)}</p>`:''}${exterior?`<p>${rich(exterior.text)} ${sourceWrap(exterior.sourceIds)}</p>`:''}</aside>`;
+ }
+ const rushConfig = () => D.rush || D.scenarios?.rush?.rush || {};
+ const chosenStorage = () => list(rushConfig().storageOptions).find(s=>s.id===state.rush.storageId) || list(rushConfig().storageOptions)[0] || {id:'louvre',label:'近馆寄存点（须自行确认）',cutoffStorage:rushConfig().cutoffStorage || '16:10'};
+ const clockMinutes = value => {const m=String(value||'').match(/^(\d{2}):(\d{2})$/);if(!m)return null;const h=Number(m[1]),min=Number(m[2]);return h<24&&min<60?h*60+min:null;};
+ const unsupportedAirport = () => {if(state.scenario!=='rush'||state.arrival?.mode==='train'||state.airport!=='BVA')return false;const a=arrivalPlan(),limit=dayStamp('day1',chosenStorage().cutoffStorage||'16:10');return Number.isFinite(a?.rushEarliestAfterAirportTransfer)&&a.rushEarliestAfterAirportTransfer>=limit;};
+ function updateRushStatus(){
+   if(state.scenario!=='rush')return;
+   const cfg=rushConfig(),cutoff=chosenStorage().cutoffStorage || cfg.cutoffStorage || '16:10',eta=clockMinutes(state.rush.eta),limit=clockMinutes(cutoff) ?? 970,entranceEta=clockMinutes(state.rush.entranceEta),entranceCutoff=cfg.cutoffEntrance || '16:25',entranceLimit=clockMinutes(entranceCutoff) ?? 985,arrival=arrivalPlan(),arrivalStamp=wallStamp(state.arrival.dateTime),arrivalClock=clockMinutes(state.arrival.dateTime.slice(11));
+   let status='pending',message='';
+   if(arrival&&!arrival.valid){status='blocked';message='到达信息或用时无效，暂不能执行B：'+list(arrival.errors).join(' ');}
+   else if(arrivalStamp===null||state.arrival.dateTime.slice(0,10)!=='2026-12-13'){status='blocked';message='B固定使用12月13日16:30预约；当前到达日期不是13日或尚未有效填写，不能执行此分支。';}
+   else if(arrival?.valid&&arrival.exitComplete>=dayStamp('day1',cutoff)){status='blocked';message='按当前抵达与手续 / 出站预留，完成时已不早于所选寄存截止，尚未计入前往寄存点的路程。当前不能执行B，请修正实际信息或选C。';}
+   else if(unsupportedAirport()){status='blocked';message='按当前抵达与出站预留，连BVA巴士最低90分钟车程都已越过所选寄存截止；还没有计入候车和市内接驳。当前输入不能执行B；只有真实更早出站、已确认班次与全程ETA才值得重新评估。';}
+   else if(state.arrival.mode==='flight'&&state.airport==='unknown'){message='尚不能按首日入馆方案执行：请先从机票确认抵达机场，再按实时导航核对寄存点到达时间。';}
+   else if(state.arrival.mode==='train'&&!arrivalLocation()){message='尚不能按首日入馆方案执行：请先填写实际抵达车站，再核对出站、寄存和入口的路线。';}
+   else if((eta!==null&&eta<=arrivalClock)||(entranceEta!==null&&entranceEta<=arrivalClock)){status='blocked';message='所填寄存 / 入口预计时间不晚于实际到达，时间顺序冲突。请按此次到达时刻重新填写，不能使用旧的16点窗口。';}
+   else if(arrival?.valid&&eta!==null&&dayStamp('day1',state.rush.eta)<arrival.exitComplete){status='blocked';message='寄存点预计抵达时间早于你填写的到达手续 / 出站完成时刻。请核实真实手续与路程，并统一这些输入后再判断；不能把相互冲突的预留视为可执行。';}
+   else if(state.arrival.mode==='flight'&&state.airport==='BVA'&&Number.isFinite(arrival?.rushEarliestAfterAirportTransfer)&&eta!==null&&dayStamp('day1',state.rush.eta)<=arrival.rushEarliestAfterAirportTransfer){status='blocked';message='寄存ETA未晚于“实际到达 + 手续预留 + BVA巴士最低90分钟”的下限，未留候车与市内接驳；不能只用巴士车程当全程。';}
+   else if(eta!==null&&eta>limit){status='blocked';message=`预计抵达寄存点已晚于 ${cutoff}：本攻略建议转 C 外观方案，不继续追赶入馆。`;}
+   else if(entranceEta!==null&&entranceEta>entranceLimit){status='blocked';message=`预计办妥寄存后到正确入口已晚于 ${entranceCutoff}：本攻略建议转 C 外观方案，不再依赖这段极限窗口。`;}
+   else if(entranceEta!==null&&eta!==null&&entranceEta<=eta){status='blocked';message='预计到入口时间必须晚于到寄存点时间。请把办理寄存和步行时间一起算入，再重新填写。';}
+   else if(!state.rush.ticket||!state.rush.storage||eta===null||entranceEta===null){const missing=[];if(!state.rush.ticket)missing.push('有效的13日预约票');if(!state.rush.storage)missing.push('已确认可接收箱子的寄存');if(eta===null)missing.push('寄存点预计抵达时间');if(entranceEta===null)missing.push('办妥寄存后到正确入口的预计时间');message='尚不能按首日入馆方案执行：还缺少'+missing.join('、')+'。';}
+   else{status='window';message=`纸面窗口存在，安检或排队仍可能失败。预计 ${state.rush.eta} 到寄存点、${state.rush.entranceEta} 到正确入口；必须实际办妥寄存并符合票面要求，不能据此保证入馆。${state.arrival.mode==='flight'&&state.airport==='BVA'?' BVA还须核实可乘的实际巴士班次；ETA必须含候车和市内接驳，不能只按90分钟巴士车程推算。':''}`;}
+   $('rush-status').dataset.state=status;$('rush-status').textContent=message;
+ }
+ function renderRushGate(){
+   const show=state.scenario==='rush';$('rush-gate').hidden=!show;if(!show)return;
+   const cfg=rushConfig();$('rush-intro').textContent=cfg.note || '想把卢浮宫放在首日时，先按实际票面、寄存确认和实时导航填写；不能用乐观车程代替这些条件。';
+   $('rush-airport-note').textContent=state.arrival.mode==='train'?'火车到达不适用机场BVA限制；从实际车站出站后直达所选寄存点，不先绕酒店。出站和步行仍须按实时路线核对。':(cfg.airportNotes?.[state.airport] || '');
+   const options=list(cfg.storageOptions).length?cfg.storageOptions:[chosenStorage()];if(!options.some(o=>o.id===state.rush.storageId))state.rush.storageId=options[0].id;
+   $('rush-storage-select').innerHTML=options.map(o=>`<option value="${esc(o.id)}">${esc(o.label)}</option>`).join('');$('rush-storage-select').value=state.rush.storageId;
+   $('rush-ticket-label').textContent=`已持13日${cfg.slot || '16:30'}有效时段票`;
+   $('rush-entrance-target').textContent=cfg.targetEntrance || '16:15–16:25';
+   $('rush-stop-time').textContent=cfg.stopChasing || cfg.slot || '16:30';
+   $('rush-official-times').textContent=`${cfg.lastAdmission || '17:00'} / ${cfg.clearance || '17:30'}`;
+   $('rush-cutoff-note').textContent=`所选寄存点预留线：不晚于${chosenStorage().cutoffStorage || cfg.cutoffStorage || '16:10'}抵达。办理寄存并步行后，仍须不晚于${cfg.cutoffEntrance || '16:25'}到正确入口；换店后须重新确认柜位并重填两个预计时间。`;
+   $('rush-ticket').checked=state.rush.ticket;$('rush-storage').checked=state.rush.storage;$('rush-eta').value=state.rush.eta;$('rush-entrance-eta').value=state.rush.entranceEta;
+   updateRushStatus();
+ }
+ function wallStamp(value){
+   const m=String(value||'').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);if(!m)return null;
+   const [year,month,day,hour,minute]=m.slice(1).map(Number);if(month<1||month>12||day<1||hour>23||minute>59)return null;
+   const stamp=Date.UTC(year,month-1,day,hour,minute)/60000,date=new Date(stamp*60000);
+   return date.getUTCFullYear()===year&&date.getUTCMonth()===month-1&&date.getUTCDate()===day?stamp:null;
+ }
+ const pad2=n=>String(n).padStart(2,'0');
+ function wallClock(stamp,withDate=true){const d=new Date(stamp*60000),time=pad2(d.getUTCHours())+':'+pad2(d.getUTCMinutes());return withDate?`${d.getUTCMonth()+1}月${d.getUTCDate()}日 ${time}`:time;}
+ const dayStamp=(day,time)=>wallStamp((day==='day1'?'2026-12-13':'2026-12-14')+'T'+time);
+ function minutesField(value){if(value===''||value===null||value===undefined)return null;const n=Number(value);return Number.isFinite(n)&&n>=0&&n<=1440?n:null;}
+ function hotelQuery(){const p=state.personal;if(p.hotelAddress.trim())return p.hotelAddress.trim();if(p.hotelName.trim())return p.hotelName.trim()+' Paris';if(p.hotelArea==='unknown')return '';const area=list(P.hotelAreas).find(a=>a.id===p.hotelArea),point=list(D.mapData?.points).find(x=>x.id===area?.mapPointId);return point?.mapQuery || '';}
+ function personalDestination(){const p=state.personal;if(p.departureMode==='flight')return list(P.airports).find(x=>x.id===p.airport)||null;if(p.departureMode==='train'){if(p.station==='custom')return p.customStation.trim()?{id:'custom',label:p.customStation.trim(),mapQuery:p.customStation.trim()}:null;return list(P.stations).find(x=>x.id===p.station)||null;}return null;}
+ function routeUrl(origin,destination,kind='city'){const travelmode=kind==='airport'||state.personal.cityTransport==='public'?'transit':'driving';return 'https://www.google.com/maps/dir/?api=1&travelmode='+travelmode+'&origin='+encodeURIComponent(origin)+'&destination='+encodeURIComponent(destination);}
+ function arrivalLocation(){const a=state.arrival;if(a.mode==='train'){if(a.station==='custom')return a.customStation.trim()?{id:'custom',label:a.customStation.trim(),mapQuery:a.customStation.trim()}:null;return list(A.stations).find(x=>x.id===a.station)||null;}return list(A.airports).find(x=>x.id===a.airport)||null;}
+ function arrivalPlan(){if(!AP)return null;const a=state.arrival,raw=departurePlan();return AP.compute({mode:a.mode,dateTime:a.dateTime,locationId:a.mode==='train'?a.station:a.airport,exitMinutes:a.exitMinutes,transferMinutes:a.transferMinutes,dropMinutes:a.dropMinutes,hotelToTowerMinutes:a.hotelToTowerMinutes,hotelToLouvreMinutes:state.personal.hotelToLouvreMinutes,departureCutoff:raw.active?raw.cutoff:undefined});}
+ function hasHotelSettings(){const p=state.personal;return p.hotelArea!=='unknown'||!!p.hotelAddress.trim()||!!p.hotelName.trim()||p.morningManual||p.hotelTouched;}
+ function morningPlan(){const p=state.personal,n=minutesField(p.hotelToLouvreMinutes);return hasHotelSettings()&&n!==null&&['normal','extended'].includes(state.scenario)?{leave:dayStamp('day2','08:30')-n,minutes:n}:null;}
+ function departurePlan(){
+   const p=state.personal,mode=p.departureMode;if(mode==='unknown')return {active:false};
+   if(!p.departureDateTime)return {active:false,pending:'尚未填写离开日期时间，保留基准行程。'};
+   const departure=wallStamp(p.departureDateTime);if(departure===null)return {active:false,error:'日期或时间无效，尚未裁剪行程。请按巴黎当地时间重新填写。'};
+   if(mode==='end')return {active:true,mode,departure,cutoff:departure,conditional:false,warnings:[]};
+   const destination=personalDestination();if(!destination)return {active:false,error:'请填写明确的出发机场或车站，再倒推行程。'};
+   const fields={lead:minutesField(p.leadMinutes),transfer:minutesField(p.transferMinutes),toHotel:minutesField(p.sightToHotelMinutes),luggage:minutesField(p.luggageMinutes),buffer:minutesField(p.bufferMinutes)};
+   if(Object.values(fields).some(x=>x===null))return {active:false,error:'交通或缓冲分钟数缺失 / 无效。请在“调整交通与缓冲”中填写0–1440之间的数值，尚未裁剪行程。'};
+   const arrival=departure-fields.lead,hotelDepart=arrival-fields.transfer-fields.buffer,hotelReturn=hotelDepart-fields.luggage,cutoff=hotelReturn-fields.toHotel;
+   const warnings=[];if(!p.hotelAddress.trim())warnings.push('酒店完整地址尚未填写：这是片区或示例用时的条件式参考。');if(!p.transferVerified)warnings.push('交通尚未按实际日期、酒店与正确航站楼 / 车站核对；当前分钟数不是实时预测。');
+   const service=list(P.services).find(x=>x.id===(mode==='flight'?p.flightService:p.trainService)),recommended=mode==='flight'?(destination.leadMinutes ?? service?.leadMinutes):service?.leadMinutes;
+   if(Number.isFinite(Number(recommended))&&fields.lead<Number(recommended))warnings.push(`提前到场量低于本攻略当前默认的${recommended}分钟；请确认实际票面允许，不把默认建议当作运营商保证。`);
+   if(mode==='flight'&&p.airport==='BVA')warnings.push('BVA须另核对并预订实际机场巴士班次；下方巴士时限是边界计算，不是已查到的发车班次。');
+   return {active:true,mode,departure,destination,arrival,hotelDepart,hotelReturn,cutoff,fields,conditional:!p.hotelAddress.trim()||!p.transferVerified,warnings};
+ }
+ function schedulePlan(){
+   const base=departurePlan(),p=state.personal;
+   if(base.active&&base.mode==='end')return base;
+   if(!hasHotelSettings()||!['normal','extended'].includes(state.scenario))return base;
+   const toHotel=minutesField(p.sightToHotelMinutes),luggage=minutesField(p.luggageMinutes);if(toHotel===null||luggage===null)return base;
+   const target=dayStamp('day2',state.scenario==='extended'?'17:00':'12:00'),baselineCutoff=target-toHotel-luggage;
+   if(!base.active)return {...base,active:true,mode:'baseline',cutoff:baselineCutoff,baselineTarget:target,baselineReturn:target-luggage,conditional:true,warnings:['下一程尚未用于计算；本段只按所选住宿用时校正原方案收尾。']};
+   return {...base,cutoff:Math.min(base.cutoff,baselineCutoff),baselineTarget:target,baselineLimited:baselineCutoff<base.cutoff};
+ }
+ function museumWindow(plan){
+   if(!['normal','extended'].includes(state.scenario))return null;
+   const arrival=arrivalPlan();if(!plan.active&&(!arrival||arrival.valid&&arrival.supportsDate&&arrival.canMorning))return null;
+   const cfg=P.museumPlanning || {},entry=Number(cfg.entryBufferMinutes ?? 20),visit=Number(cfg.minimumVisitMinutes ?? 45),exit=Number(cfg.exitBufferMinutes ?? 15),start=dayStamp('day2','09:00'),window=plan.active?plan.cutoff-start:Infinity,arrivalOkay=!arrival||arrival.valid&&arrival.supportsDate&&arrival.canMorning;
+   return {enough:arrivalOkay&&window>=entry+visit+exit,start,entry,visit,exit,minutes:window,minimum:entry+visit+exit,arrivalReason:arrivalOkay?'':(arrival?.morningReason||'请先填写本指南支持日期内的有效到达信息。'),baselineEnd:dayStamp('day2',state.scenario==='extended'?'12:10':'11:15')};
+ }
+ function eventRange(e,day){if(Number.isFinite(e.startStamp)&&Number.isFinite(e.endStamp))return {start:e.startStamp,end:e.endStamp};const matches=String(e.time||'').match(/\d{1,2}:\d{2}/g);if(!matches?.length)return null;const normalize=x=>x.padStart(5,'0'),start=dayStamp(day,normalize(matches[0]));let end=matches[1]?dayStamp(day,normalize(matches[1])):start;if(end<start)end+=1440;return {start,end};}
+ function personalizedTimeline(events,day,dataOnly=false){
+   const plan=schedulePlan(),arrival=arrivalPlan(),museum=museumWindow(plan),morning=day==='day2'&&(!museum||museum.enough)?morningPlan():null,kept=[],removed=[],notes=[];
+   const timedTravel=plan.active&&['flight','train'].includes(plan.mode),shortMuseum=day==='day2'&&museum?.enough&&plan.cutoff<museum.baselineEnd;
+   let museumEventEnd=null;
+   for(const raw of list(events)){
+     let e={...raw,details:[...list(raw.details)]},range=eventRange(e,day),title=String(e.title||'');
+     if(arrival&&(!arrival.valid||!arrival.supportsDate)){removed.push(`${e.time} ${e.title}：到达信息无效或日期超出本指南支持的13–14日，须重新核对。`);continue;}
+     const isVisit=e.kind==='museum'||(day==='day2'&&/卢浮宫/.test(title)&&!/入口|离馆|出馆|外观|金字塔|票|取箱/.test(title)&&range&&range.start>=dayStamp('day2','09:00'));
+     const isMuseumAccess=day==='day2'&&/卢浮宫入口|到卢浮宫|出馆|离馆|金字塔外观/.test(title);
+     if(morning&&/早餐/.test(title)&&range){const end=Math.min(range.end,morning.leave),start=Math.min(range.start,end-40);e.time=wallClock(start,false)+'–'+wallClock(end,false);e.details.push(`按酒店到卢浮宫约${morning.minutes}分钟的输入，计划${wallClock(morning.leave,false)}从酒店出发，08:30到入口。用时仍需现场核实。`);range={start,end};}
+     if(day!=='day1'&&arrival?.readyAtHotel&&range&&range.start<arrival.readyAtHotel){if(range.end<=arrival.readyAtHotel){removed.push(`${e.time} ${e.title}：预计到达和放箱尚未完成，本段取消。`);continue;}e.time=wallClock(arrival.readyAtHotel,false)+'–'+wallClock(range.end,false);e.tag='抵达后缩短';e.summary+=' 仅保留完成到达和放箱后的时段；来不及时省略。';range={start:arrival.readyAtHotel,end:range.end};}
+     if(day!=='day1'&&(timedTravel||plan.mode==='baseline'||(plan.mode==='end'&&hasHotelSettings()))&&/取箱|取行李|回酒店.*箱|回住宿.*箱/.test(title)){removed.push(`${e.time} ${e.title}：由上方按住宿距离计算的取箱安排替代，不沿用原固定时段。`);continue;}
+     if(day==='day2'&&museum&&!museum.enough&&(isVisit||isMuseumAccess)){removed.push(`${e.time} ${e.title}：${museum.arrivalReason||'09:00预约至离开景点的窗口不足'+museum.minimum+'分钟，A/D入馆不成立。'}`);continue;}
+     if(isVisit&&shortMuseum&&range){const end=Math.min(range.end,plan.cutoff-museum.exit);museumEventEnd=end;e.time=wallClock(range.start,false)+'–'+wallClock(end,false);e.tag='按离开时间缩短';e.summary=`从09:00预约开始先预留约${museum.entry}分钟入馆，最多约${Math.max(0,Math.floor(end-range.start-museum.entry))}分钟看展；排队更久就进一步删减，不承诺看见指定作品。`;e.details=[`最迟${wallClock(end,false)}开始离馆，另留${museum.exit}分钟退出馆区。`,...e.details.filter(x=>!/10:50|11:45|11:15|12:10|最迟/.test(x))];range={start:range.start,end};}
+     if(shortMuseum&&isMuseumAccess&&/出馆|离馆/.test(title)&&range){const start=museumEventEnd ?? (plan.cutoff-museum.exit),end=plan.cutoff;e.time=wallClock(start,false)+'–'+wallClock(end,false);e.title='按个性化时限离馆';e.summary='取消额外外观拍照，拿齐小件后离开馆区，按上方计算返酒店取箱。';e.details=[`这${museum.exit}分钟为离馆预留；现场拥挤时须更早离开展厅。`];e.tag='离馆缓冲';range={start,end};}
+     if(plan.active&&range){
+       if(range.start>=plan.cutoff){removed.push(`${e.time} ${e.title}：超过最晚离开景点时间。`);continue;}
+       if(range.end>plan.cutoff){if(/闪灯/.test(title)){removed.push(`${e.time} ${e.title}：不能完整保留这场闪灯，优先下一程。`);continue;}e.time=wallClock(range.start,false)+'–'+wallClock(plan.cutoff,false);e.tag='按个人时限缩短';e.summary+=' 本段须在'+wallClock(plan.cutoff)+'前结束，其余内容删去。';e.details.unshift('原计划时长已缩短，请按实际进度删除可选内容。');}
+     }
+     kept.push(e);
+   }
+   if(plan.active)notes.push(`按${plan.mode==='baseline'?'住宿用时与本方案收尾目标':'当前离开设置'}，本方案最晚${wallClock(plan.cutoff)}离开游玩地点${timedTravel||plan.mode==='baseline'?'并返回酒店取箱':''}。超时项目已移出当前路线；这仍取决于你填写的用时。`);
+   if(day==='day2'&&museum&&!museum.enough)notes.push(`${museum.arrivalReason||''}A/D的09:00预约至少需${museum.minimum}分钟规划窗口（${museum.entry}分钟入馆 + ${museum.visit}分钟看展 + ${museum.exit}分钟离馆）。当前不够稳，取消次晨入馆；可自行切换B核对首日条件，或选C外观。`);
+   if(morning)notes.push(`按酒店→卢浮宫${morning.minutes}分钟的输入，次晨${wallClock(morning.leave)}从酒店出发，目标08:30到入口。`);
+   if(dataOnly)return {kept,removed,notes};
+   const notice=notes.length?`<div class="schedule-adjustment">${notes.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:'';
+   const body=kept.length?timeline(kept):'<p class="empty">当前条件下，本段没有保留可执行的游玩项目。请按上方取箱、启程安排行动，或调整输入与方案。</p>';
+   const removedHtml=removed.length?`<details class="removed-events"><summary>已移出 / 替代的项目（${removed.length}项）</summary><ul>${removed.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:'';
+   return notice+body+removedHtml;
+ }
+ function arrivalTimeline(base){
+   const a=arrivalPlan();if(!a)return list(base);if(!a.valid||!a.supportsDate)return [];
+   const location=arrivalLocation(),query=hotelQuery(),time=(start,end)=>wallClock(start)+'–'+wallClock(end,false);
+   if(state.scenario==='rush')return list(base).map(e=>{
+     if(/落地.*入境.*取箱/.test(e.title))return {...e,time:wallClock(a.arrival),startStamp:a.arrival,endStamp:a.exitComplete,title:state.arrival.mode==='train'?'火车抵达 → 出站 → 直达寄存点':'飞机抵达 → 入境 → 取箱',summary:'B不先绕酒店；实际手续与寄存点到达时间必须符合上方独立条件卡。',details:[`按输入预留${a.durations.exitMinutes}分钟处理到达 / 出站；若实际更慢，立即重算。`,location?.mapQuery?'从所填抵达地点查到寄存点的实时路线。':'抵达地点还需确认。'],mapQuery:location?.mapQuery};
+     if(/近馆寄存/.test(e.title)){const storage=chosenStorage(),point=list(D.mapData?.points).find(p=>p.id===D.mapData?.storagePointIds?.[storage.id]);return {...e,time:'不晚于'+storage.cutoffStorage+'到店',title:'所选寄存点 · 不绕酒店',summary:`${storage.label}。必须已确认接受箱子并有柜位；办妥寄存后仍须16:25前到正确入口。`,mapQuery:point?.mapQuery,details:list(e.details)};}
+     if(state.arrival.mode==='train'&&e.time==='出机场时')return {...e,time:'出站后，立即核对',summary:`从${location?.label||'实际车站'}到所选寄存点，包含站内步行、候车、换乘与到店操作；Louvre店不晚于16:10、Châtelet店不晚于16:00到店，之后16:25前到入口。`,details:['直接从车站前往已确认的寄存点，不先绕酒店。','把站内出站、换乘与步行一起计入实时到店ETA；车站名和出入口需确认。','柜位、门票或时间窗口有一项不成立，就切C外观。'],mapQuery:location?.mapQuery,sources:[]};
+     if(state.arrival.mode==='train'&&/先查票与寄存/.test(e.title))return {...e,time:'出发前 / 到站后核对',details:list(e.details).map(x=>x.replace(/机场/g,'抵达车站').replace(/入境/g,'到站出站'))};
+     return e;
+   });
+   const first=list(base)[0]||{},platform=list(D.day1).find(e=>/Trocadéro平台/.test(e.title))||{},flash=list(D.day1).find(e=>/看铁塔闪灯/.test(e.title))||{},dinner=list(D.day1).find(e=>/晚餐/.test(e.title))||{},home=list(D.day1).find(e=>/回住宿/.test(e.title))||{};
+   const out=a.events.map(e=>{
+     const common={time:time(e.start,e.end),startStamp:e.start,endStamp:e.end,title:e.title,kind:e.kind,tag:'按到达输入重排',details:[],sources:[]};
+     if(e.id==='arrival_exit')return {...common,summary:`${location?.label||'抵达地点待确认'}；先按${a.durations.exitMinutes}分钟处理${state.arrival.mode==='train'?'下车、站内步行与出站':'下机、入境及取箱'}。这是规划预留。`,details:state.arrival.mode==='train'?['确认站名、站口与行李，出站后再开始导航。']:list(first.details).filter(x=>!x.includes('15:00')),mapQuery:location?.mapQuery,sources:state.arrival.mode==='train'?[]:first.sources};
+     if(e.id==='arrival_transfer')return {...common,summary:`地面交通先按${a.durations.transferMinutes}分钟预留；酒店未定或路线未核实，只能作为条件式参考。`,details:[location?.note||'请确认实际到达地点与住宿地址。','交通用时可在“调整交通与缓冲”中覆盖；不要把固定分钟数当实时路况。'],mapQuery:query||location?.mapQuery};
+     if(e.id==='arrival_drop')return {...common,kind:'arrival_luggage',summary:`预留${a.durations.dropMinutes}分钟办理寄存或入住。箱子有着落后再出门，先确认前台可接收。`,details:['若酒店尚未能入住，先确认寄存规则；晚到需提前确认接待时间。'],mapQuery:query};
+     if(e.id==='arrival_to_tower')return {...common,summary:`按酒店→观景台${a.durations.hotelToTowerMinutes}分钟预留，目标${wallClock(a.night.arriveBy,false)}到平台；具体出口、换乘与步行须实时核对。`,details:list(platform.details),mapQuery:'Esplanade du Trocadéro Paris',sources:platform.sources};
+     return {...common,summary:`计划看${wallClock(a.nightStart,false)}整点闪灯，提前15分钟就位；当晚灯光仍以官网与现场为准。`,details:[...list(platform.details).filter(x=>!/地铁站/.test(x)),...list(flash.details).filter(x=>!/[0-2]?\d:\d{2}/.test(x))],mapQuery:'Esplanade du Trocadéro Paris',sources:flash.sources,rain:platform.rain};
+   });
+   if(state.scenario==='exterior'&&a.nightAction==='schedule'){
+     const exterior=list(base).find(e=>/卢浮宫金字塔/.test(e.title)),start=a.readyAtHotel+a.durations.hotelToLouvreMinutes,end=start+30;
+     if(exterior&&end+60<=a.night.arriveBy){const card={...exterior,time:time(start,end),startStamp:start,endStamp:end,summary:'在已完成放箱且转场仍有余量时，看金字塔外观。下段先为去观景台预留约60分钟；实际导航更久就删掉本项。'};out.splice(3,0,card);const transfer=out.find(e=>e.title==='住宿 → Trocadéro观景平台');if(transfer){transfer.title='卢浮宫外观 → Trocadéro观景平台';transfer.startStamp=a.night.arriveBy-60;transfer.time=time(transfer.startStamp,transfer.endStamp);transfer.summary='先为从卢浮宫外观转场观景台预留约60分钟；这是可删的规划支线，现场用实时导航复核。';}}
+   }
+   if(a.nightAction==='schedule'){
+     const start=a.nightEnd+10,end=start+60;out.push({...dinner,time:time(start,end),startStamp:start,endStamp:end,details:list(dinner.details).filter(x=>!/20:00|20:15/.test(x))});out.push({...home,time:wallClock(end)+'以后',startStamp:end,endStamp:end,details:list(home.details).filter(x=>!/20:00|21:00|22:00/.test(x)),summary:'晚餐后按实时导航返回住宿；若夜景或交通已较晚，取消额外停留。'});
+   }
+   return out;
+ }
+ const arrivalFieldMap={'a-datetime':'dateTime','a-custom-station':'customStation','a-exit':'exitMinutes','a-transfer':'transferMinutes','a-drop':'dropMinutes','a-to-tower':'hotelToTowerMinutes'};
+ function renderArrivalControls(){const a=state.arrival,options=items=>list(items).map(x=>`<option value="${esc(x.id)}">${esc(x.label)}</option>`).join('');$('a-mode').innerHTML=options(A.modes);$('a-mode').value=a.mode;$('a-airport').innerHTML=options(A.airports);$('a-airport').value=a.airport;$('a-station').innerHTML=options(A.stations);$('a-station').value=a.station;for(const [id,key]of Object.entries(arrivalFieldMap))$(id).value=a[key]??'';$('a-airport-field').hidden=a.mode!=='flight';$('a-station-field').hidden=a.mode!=='train';$('a-custom-station-field').hidden=!(a.mode==='train'&&a.station==='custom');$('arrival-airport-selector').hidden=a.mode!=='flight';$('airport-info').hidden=a.mode!=='flight';$('airport-select').value=state.airport;$('arrival-service-note').textContent=(arrivalLocation()?.note||'请确认实际抵达地点。')+' 到达手续、路程与放箱分钟数均可修改；本页不查询实时到达。';}
+ function renderArrivalResults(){const a=arrivalPlan();if(!a){$('arrival-results').hidden=true;return;}$('arrival-results').hidden=false;let html='<h3>到达之后，先看能保留什么</h3>';if(!a.valid||!a.supportsDate){html+=`<div class="personal-warning">${list(a.errors).concat(a.valid&&!a.supportsDate?['本指南仅安排2026年12月13–14日；其他日期须重查开放与重新排程。']:[]).map(x=>`<p>${esc(x)}</p>`).join('')}</div>`;}else{html+=`<span class="personal-result-state">条件式规划 · 非实时到达预测</span><p><strong>${wallClock(a.arrival)}</strong> ${esc(arrivalLocation()?.label||'抵达地点待确认')}，${state.arrival.mode==='train'?'火车到站':'飞机落地'}。</p>`;if(state.scenario==='rush')html+='<p>B走“到达→馆外寄存→卢浮宫→取箱入住”，不以先去酒店的估算判断入馆。请继续逐项核对下方独立条件；馆后夜景以20:00或更晚为条件，不能据本表保证。</p>';else html+=`<div class="personal-milestones"><div><span>预计完成到达手续</span><strong>${wallClock(a.exitComplete)}</strong></div><div><span>预计放箱完成</span><strong>${wallClock(a.readyAtHotel)}</strong></div><div><span>${a.nightAction==='candidate'?'另行确认的夜景候选':'夜景安排'}</span><strong>${a.nightStart?wallClock(a.nightStart):'本次未保留'}</strong></div></div><p class="personal-parameters">当前预留：手续 / 出站${a.durations.exitMinutes} + 去住宿${a.durations.transferMinutes} + 放箱${a.durations.dropMinutes} + 住宿→观景台${a.durations.hotelToTowerMinutes}分钟。闪灯前另留15分钟就位。</p><p>${esc(a.nightReason)}</p>`;if(a.cutoffConflict)html+='<div class="personal-warning">到达、放箱与已填离开时限冲突，下方不得按原游玩表继续执行。</div>';if(a.dateISO==='2026-12-14')html+='<div class="personal-warning">原13日晚夜景已移出。14日晚只在明确允许晚间停留时提供候选，不能自动把中午结束改成晚上。</div>';const origin=arrivalLocation()?.mapQuery,hotel=hotelQuery(),storage=list(D.mapData?.points).find(p=>p.id===D.mapData?.storagePointIds?.[state.rush.storageId])?.mapQuery;if(origin&&(hotel||state.scenario==='rush'&&storage))html+=`<div class="personal-nav"><a class="link-pill" href="${esc(routeUrl(origin,state.scenario==='rush'&&storage?storage:hotel,state.arrival.mode==='flight'?'airport':'city'))}" target="_blank" rel="noopener noreferrer">抵达地点→${state.scenario==='rush'?'所选寄存点':'住宿'} · 地图参考 ↗</a></div>`;html+='<p class="personal-parameters">实际到达晚于预计时，重新填写；机场、酒店位置、行李与站内步行都会改变预留。地址导航需联网。</p>';}$('arrival-results').innerHTML=html;}
+ const personalFieldMap={'p-hotel-name':'hotelName','p-hotel-address':'hotelAddress','p-datetime':'departureDateTime','p-custom-station':'customStation','p-trip-note':'tripNote','p-to-louvre':'hotelToLouvreMinutes','p-lead':'leadMinutes','p-transfer':'transferMinutes','p-to-hotel':'sightToHotelMinutes','p-luggage':'luggageMinutes','p-buffer':'bufferMinutes'};
+ function applyTravelDefaults(){const p=state.personal,mode=p.departureMode,dest=personalDestination() || {},service=list(P.services).find(x=>x.id===(mode==='train'?p.trainService:p.flightService)) || {};p.leadMinutes=String((mode==='flight'?dest.leadMinutes:undefined) ?? service.leadMinutes ?? 60);p.transferMinutes=String(dest.transferMinutes ?? 60);p.transferVerified=false;}
+ function renderPersonalControls(){
+   const p=state.personal,options=items=>list(items).map(x=>`<option value="${esc(x.id)}">${esc(x.label)}</option>`).join('');
+   $('personal-timezone').textContent=P.timeZoneLabel || '全部日期和时间均按巴黎当地时间填写。';
+   $('p-hotel-area').innerHTML=options(P.hotelAreas)||'<option value="unknown">未选择住宿片区</option>';
+   $('p-airport').innerHTML=options(P.airports);$('p-station').innerHTML=options(P.stations);
+   $('p-hotel-area').value=p.hotelArea;$('p-city-transport').value=p.cityTransport;$('p-mode').value=p.departureMode;$('p-airport').value=p.airport;$('p-station').value=p.station;
+   $('p-service').innerHTML=options(list(P.services).filter(s=>s.mode===p.departureMode));$('p-service').value=p.departureMode==='train'?p.trainService:p.flightService;
+   for(const [id,key]of Object.entries(personalFieldMap))$(id).value=p[key] ?? '';
+   $('p-verified').checked=p.transferVerified;
+   const travel=['flight','train'].includes(p.departureMode);
+   $('p-airport-field').hidden=p.departureMode!=='flight';$('p-station-field').hidden=p.departureMode!=='train';$('p-custom-station-field').hidden=!(p.departureMode==='train'&&p.station==='custom');$('p-service-field').hidden=!travel;$('p-trip-note-field').hidden=!travel;
+   for(const id of ['p-lead-field','p-transfer-field','p-buffer-field','p-verified-field'])$(id).hidden=!travel;
+   $('p-to-hotel-field').hidden=false;$('p-luggage-field').hidden=false;
+   const service=list(P.services).find(s=>s.id===(p.departureMode==='train'?p.trainService:p.flightService)),dest=personalDestination();
+   $('personal-service-note').hidden=!travel;$('personal-service-note').textContent=travel?((p.departureMode==='flight'&&p.airport==='BVA'?'BVA默认到机场预留采用机场选项；若航司要求更长，请上调。 ':service?.note || '')+(dest?.note?' '+dest.note:'')):'';
+ }
+ function renderPersonalResults(){
+   const p=state.personal,raw=departurePlan(),plan=schedulePlan(),museum=museumWindow(plan),morning=(!museum||museum.enough)?morningPlan():null,area=list(P.hotelAreas).find(a=>a.id===p.hotelArea),query=hotelQuery(),dest=personalDestination();
+   let content='<h3>你的住宿与下一程</h3>';
+   content+=`<p><strong>市内出行：</strong>${p.cityTransport==='ride'?'Uber / 正规出租车优先；导航默认显示驾车路线。':'公共交通优先；导航默认显示公交 / 地铁路线。'}</p><p class="personal-parameters">现有分钟数是可覆盖的规划预留；叫车时须包含等车、拥堵与下车后步行。Google驾车路线不含Uber接驾承诺，实际App报价与预计时间须另核。机场接驳仍单独比较铁路 / 巴士、正规出租车或网约车；机场出租车固定价不等于Uber价格。</p>${p.cityTransport==='ride'?'<a class="link-pill" href="https://m.uber.com/" target="_blank" rel="noopener noreferrer">打开 Uber 官方入口 ↗</a>':''}`;
+   if(hasHotelSettings())content+=`<p><strong>住宿：</strong>${esc(p.hotelName || (p.hotelArea!=='unknown'?area?.label:'名称未填'))}${p.hotelAddress?' · '+esc(p.hotelAddress):'；完整地址未填，片区仅作参考。'}</p>`;
+   if(p.tripNote)content+=`<p><strong>交通备注：</strong>${esc(p.tripNote)}</p>`;
+   if(raw.error)content+=`<div class="personal-warning">${esc(raw.error)}</div>`;
+   if(!plan.active){content+=`<p>${esc(raw.pending || '下一程尚未确定，暂不按航班或火车时间裁剪；选择住宿后可校正早晨出发和取箱用时。')}</p>`;}
+   else if(plan.mode==='end'){
+     content+=`<span class="personal-result-state">仅设置游玩截止，不按航班处理</span><p><strong>${wallClock(plan.cutoff)}</strong>结束游玩；这里没有扣机场提前量，也不表示此时已到机场或已取好箱子。</p>`;
+     if(hasHotelSettings()){const back=minutesField(p.sightToHotelMinutes),bag=minutesField(p.luggageMinutes);if(back!==null&&bag!==null)content+=`<p>若在截止时刻离开景点，再按${back}分钟回酒店、${bag}分钟取箱计算，约${wallClock(plan.cutoff+back+bag)}取齐箱子；下一程仍另行安排。</p>`;}
+   }else if(plan.mode==='baseline'){
+     content+='<span class="personal-result-state">住宿用时参考 · 下一程尚未参与倒推</span>';
+     content+=`<p>为保留${state.scenario==='extended'?'D方案17:00':'A方案12:00'}取箱收尾目标，按当前住宿距离调整：</p><div class="personal-milestones"><div><span>最晚离开景点</span><strong>${wallClock(plan.cutoff)}</strong></div><div><span>返抵酒店取箱</span><strong>${wallClock(plan.baselineReturn)}</strong></div><div><span>计划取箱完成</span><strong>${wallClock(plan.baselineTarget)}</strong></div></div><p class="personal-parameters">景点→酒店${esc(p.sightToHotelMinutes)}分钟 + 取箱${esc(p.luggageMinutes)}分钟。片区为参考，未据此保证实际交通。</p>`;
+   }else{
+     const plannedReturn=plan.cutoff+plan.fields.toHotel;
+     content+=`<span class="personal-result-state">${plan.conditional?'条件式参考 · 地址或交通尚未核齐':'按你确认的路线用时倒推 · 仍需现场复核'}</span><p><strong>${esc(plan.destination.label)}</strong> · ${wallClock(plan.departure)}${plan.mode==='flight'?'起飞':'发车'}，全部为巴黎当地时间。</p>`;
+     content+=`<div class="personal-milestones"><div><span>本方案最晚离开景点</span><strong>${wallClock(plan.cutoff)}</strong></div><div><span>返抵酒店取箱</span><strong>${wallClock(plannedReturn)}</strong></div><div><span>从酒店最晚启程</span><strong>${wallClock(plan.hotelDepart)}</strong></div><div><span>机场 / 车站到场目标</span><strong>${wallClock(plan.arrival)}</strong></div></div>`;
+     content+=`<p class="personal-parameters">当前参数：提前到场${plan.fields.lead} + 酒店→终点${plan.fields.transfer} + 额外机动${plan.fields.buffer} + 取箱${plan.fields.luggage} + 景点→酒店${plan.fields.toHotel}分钟。${plan.baselineLimited?'同时保留原方案收尾目标，已采用更早的游玩截止。':''}</p>`;
+     for(const warning of plan.warnings)content+=`<p class="personal-parameters">${esc(warning)}</p>`;
+     if(p.departureMode==='flight'&&p.airport==='BVA'){const b=P.bva || {},bus=plan.departure-Number(b.busBeforeFlightMinutes ?? 210),stop=bus-Number(b.atBusStopBeforeBusMinutes ?? 15);content+=`<div class="personal-warning"><strong>BVA机场巴士另查班次：</strong>按起飞前${Number(b.busBeforeFlightMinutes ?? 210)}分钟发车的预留边界，巴黎巴士应不晚于${wallClock(bus)}出发，约${wallClock(stop)}前到巴士站。<strong>这是计算边界，不是实际班次；实际班次未核实。</strong> ${b.url?`<a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer">查官方巴士安排 ↗</a>`:''}</div>`;}
+   }
+   if(morning)content+=`<p><strong>次晨去卢浮宫：</strong>按酒店到入口${morning.minutes}分钟估算，${wallClock(morning.leave)}从酒店出发，目标08:30到入口；安检与检票另留时间。</p>`;
+   if(museum&&!museum.enough)content+=`<div class="personal-warning"><strong>A / D 的次晨入馆窗口不够稳。</strong>${esc(museum.arrivalReason||'')}从09:00预约起至少需要${museum.minimum}分钟（${museum.entry}入馆预留 + ${museum.visit}看展 + ${museum.exit}离馆）。下方已移除入馆项目，不再显示去入口的执行提示。<div class="personal-switches"><button type="button" data-plan-switch="rush">切换B，核对首日条件</button><button type="button" data-plan-switch="exterior">切换C，保留外观</button></div></div>`;
+   if(plan.active&&wallStamp(state.arrival.dateTime)!==null&&plan.cutoff<wallStamp(state.arrival.dateTime))content+='<div class="personal-warning"><strong>离开安排与所填到达时间冲突。</strong>倒推后需要在抵达前结束游玩；当前到达、取箱和离开安排无法衔接，请核对日期与交通。</div>';
+   else if(plan.active&&plan.cutoff<dayStamp('day1',state.airport==='BVA'?'20:05':'19:05'))content+='<div class="personal-warning">按当前离开时限，无法完整保留原定铁塔闪灯；下方已删去超时项目。请先保证下一程，不把夜景当作仍可必达。</div>';
+   const nav=[];if(query){nav.push(`<a class="link-pill" href="${esc(routeUrl(query,'Pyramide du Louvre Paris'))}" target="_blank" rel="noopener noreferrer">住宿→卢浮宫 ↗</a>`,`<a class="link-pill" href="${esc(routeUrl('Pyramide du Louvre Paris',query))}" target="_blank" rel="noopener noreferrer">卢浮宫→住宿 ↗</a>`,`<a class="link-pill" href="${esc(routeUrl(query,'Esplanade du Trocadéro Paris'))}" target="_blank" rel="noopener noreferrer">住宿→铁塔观景台 ↗</a>`,`<a class="link-pill" href="${esc(routeUrl('Esplanade du Trocadéro Paris',query))}" target="_blank" rel="noopener noreferrer">观景台→住宿 ↗</a>`);if(dest?.mapQuery)nav.push(`<a class="link-pill" href="${esc(routeUrl(query,dest.mapQuery,state.personal.departureMode==='flight'?'airport':'city'))}" target="_blank" rel="noopener noreferrer">住宿→离开地点 ↗</a>`);}
+   if(nav.length)content+=`<div class="personal-nav">${nav.join('')}</div><p class="personal-parameters">以上是备选导航链接，需联网；没有填具体地址时，路线只从所选片区参考点出发，不代表实际酒店。</p>`;
+   content+='<p class="personal-pdf-note">随附PDF是未填写个人信息的两页A4基准速查；填写后的安排以此HTML为准。“打印详细版”会包含当前参数与计算结果，不保证仅两页。</p>';
+   $('personal-results').innerHTML=content;
+ }
+ function refreshPersonal(controls=false){if(controls){renderPersonalControls();renderArrivalControls();}$('p-verified').checked=state.personal.transferVerified;save();renderArrivalResults();renderPersonalResults();renderPlans();}
+ function renderPlans(){
+   const scenario = D.scenarios[state.scenario] || {},airport = D.airports[state.airport] || {},override=scenario.airportOverrides?.[state.airport] || {};
+   if(state.scenario==='rush')updateRushStatus();
+   const arrived=arrivalPlan(),rushDateInvalid=state.scenario==='rush'&&(wallStamp(state.arrival.dateTime)===null||state.arrival.dateTime.slice(0,10)!=='2026-12-13'),unsupported=state.scenario==='rush'&&($('rush-status').dataset.state==='blocked'||unsupportedAirport()||rushDateInvalid);
+   const day1=arrivalTimeline((state.arrival.mode==='flight'?override.day1:null) || scenario.day1 || (state.scenario!=='rush'&&state.arrival.mode==='flight'?airport.day1:null) || D.day1);
+   const louvreDay=Object.prototype.hasOwnProperty.call(scenario,'louvreDay')?scenario.louvreDay:(['normal','extended'].includes(state.scenario)?'day2':null);
+   const personalPlan=schedulePlan(),museum=museumWindow(personalPlan),showOriginalRoute=!museum||museum.enough&&personalPlan.cutoff>=museum.baselineEnd;
+   $('scenario-note').textContent = [scenario.note,state.arrival.mode==='flight'?override.note:''].filter(Boolean).join(' ');
+   $('airport-summary').innerHTML = `<strong>${esc(airport.label || '')}</strong><span>${esc(airport.summary || '')}</span>`;
+   $('airport-details').innerHTML = list(airport.details).map(x=>`<li>${rich(x)}</li>`).join('');
+   $('print-context').textContent = `所选条件：${scenario.label || ''}；抵达：${state.arrival.dateTime.replace('T',' ')} ${arrivalLocation()?.label||'地点待确认'}。${scenario.note || ''}`;
+   $('tab-day1').innerHTML=`抵达与夜景 <small>${esc(arrived?.dateISO?.slice(5).replace('-',' / ')||'待确认')}</small>`;
+   const day1Note=scenario.day1Note || '先完成入境、取行李和进城。下列时段是规划估算，延误时优先保留铁塔夜景和回程。';
+   const blocked=`<div class="blocked-route"><strong>当前到达输入不适合执行 B</strong><p>${esc($('rush-status').textContent)}</p><p>这里不展示可执行的首日时间线。可选C外观；只有真实信息变化后才重新核对B，勾选条件本身不会改变交通所需时间。</p></div>`;
+   const arrivalNote=arrived&&(!arrived.valid||!arrived.supportsDate||arrived.nightAction!=='schedule')?`<div class="extension-note">${esc(arrived.nightReason||'请先填写有效到达信息。')}</div>`:'';
+   $('panel-day1').innerHTML = head('ARRIVAL · NIGHT',arrived?.dateISO==='2026-12-14'?'12月14日抵达 · 原13日晚行程已移出':scenario.day1Title || '抵达当晚，按余量安排夜景',day1Note,state.scenario==='rush'?'条件型备选':'先安顿，再出门') + (['normal','extended'].includes(state.scenario)&&arrived?.dateISO!=='2026-12-14'?priorityHtml():'') + (state.arrival.mode==='flight'&&override.note&&!unsupported?`<div class="extension-note">${rich(override.note)}</div>`:'') + (state.scenario!=='rush'?arrivalNote:'') + (unsupported?blocked:personalizedTimeline(day1,'day1')) + (!unsupported&&louvreDay==='day1'?routeHtml(scenario.louvreRoute):'');
+   const shortRoute=louvreDay==='day2'&&museum?.enough&&!showOriginalRoute?routeHtml([{title:'缩短窗口：只选少量重点',text:'先留入馆与离馆缓冲；只保留一件主目标或邻近展厅。排队超过预留时提前离馆，不承诺看见指定作品。'}]):'';
+   $('panel-day2').innerHTML = head('DAY 02 · MORNING',scenario.day2Title || (louvreDay==='day2'?'次日上午，留给卢浮宫':'次日安排'),scenario.day2Note || scenario.note || '',louvreDay==='day2'?'优先卢浮宫':'按所选方案') + (list(scenario.day2).length?personalizedTimeline(scenario.day2,'day2'):`<p class="empty">${esc(scenario.day2Note || '本方案没有安排次日游览。')}</p>`) + (louvreDay==='day2'&&showOriginalRoute?routeHtml(scenario.louvreRoute):shortRoute);
+   const isExtendable=state.scenario!=='rush';$('panel-extra').dataset.printSkip=isExtendable?'false':'true';
+   const extraNote=scenario.extraNote || (isExtendable?'若愿意多留半天，可启用以下下午路线。离开巴黎的交通时间需要另外预留。':'仅在重新获得额外时间后才考虑本段；不能接在第二天完全没时间的安排中。');
+   $('panel-extra').innerHTML = head('OPTION · EXTRA HALF DAY','多留半天，走进塞纳河两岸','下午按体力、天气和后续安排取舍，行李先寄存在已确认可接受的地点。','可随时删减') + `<div class="extension-note">${rich(extraNote)}</div>` + personalizedTimeline(scenario.extra || D.extra,'extra');
+   renderRushGate();renderReferenceMap();
+ }
+ function renderPractical(){
+   const cards = list(D.sections).map(s=>`<section class="practical-card" id="info-${esc(s.id)}"><h3>${esc(s.title)}</h3>${s.intro ? `<p class="card-intro">${esc(s.intro)}</p>` : ''}${list(s.items).map(i=>`<div class="info-item"><h4>${esc(i.title)}</h4><p>${rich(i.text)}</p>${i.url ? `<a class="link-pill" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener noreferrer">查看官方页面 ↗</a> ` : ''}${sourceWrap(i.sourceIds)}</div>`).join('')}</section>`).join('');
+   const budget = list(D.budget).length ? `<section class="practical-card practical-wide"><h3>费用速查 · A方案单人基准</h3><p class="card-intro">这是基准预算，未按你的住宿、下一程或所选分支重新报价。实际支付以官方售票页面、交通票面及现场菜单为准。</p><table class="budget-table"><thead><tr><th scope="col">项目</th><th scope="col">参考金额</th><th scope="col">适用条件 / 备注</th></tr></thead><tbody>${D.budget.map(b=>`<tr><td>${esc(b.label)}</td><td>${esc(b.value)}</td><td>${rich(b.note)}</td></tr>`).join('')}</tbody></table></section>` : '';
+   const checks = `<section class="practical-card practical-wide" id="checklist-card"><div class="check-header"><h3>出门前，一项项确认</h3><span class="check-count" id="check-count"></span></div><div class="checklist">${list(D.checklist).map(c=>`<label class="checkrow"><input type="checkbox" data-check-id="${esc(c.id)}" ${state.checks[c.id]?'checked':''}><span>${esc(c.text)}</span></label>`).join('')}</div><p class="check-help">勾选记录尽量保存在当前浏览器；隐私模式或部分文件预览器可能不会保留。未勾选的项目不会自动完成。</p></section>`;
+   const sources = `<details class="source-section" id="sources"><summary>信息来源与核实范围 · ${list(D.sources).length} 项</summary><p class="source-intro">链接指向官方信息或本攻略注明的查询来源。开放情况、票额和交通可能随时变化；本文件不代表已购票或实时余票确认。</p><ol class="source-list">${list(D.sources).map(s=>`<li id="source-${esc(s.id)}"><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">[${esc(s.id)}] ${esc(s.title)}</a>${s.note ? `<p class="source-note">${esc(s.note)}</p>` : ''}</li>`).join('')}</ol></details>`;
+   $('panel-practical').innerHTML = head('PRACTICAL · KEEP HANDY','票务、交通与独行准备','需要临时核实时，直接打开官方页面；到站后再用实时导航确认出口、方向与线路状态。') + `<div class="practical-grid">${cards}${budget}${checks}</div>${sources}`;
+   updateCheckCount();
+ }
+ function renderExperience(){
+   const review=D.experienceReview || {};
+   const scope=Array.isArray(review.scope)?`<ul>${review.scope.map(x=>`<li>${rich(x)}</li>`).join('')}</ul>`:(review.scope?`<p>${rich(review.scope)}</p>`:'');
+   const status=`<section class="experience-status"><h3>${esc(review.status || '公开经验核读范围')}</h3>${scope}</section>`;
+   const items=`<div class="experience-list">${list(review.items).map(i=>`<article class="experience-item"><span class="experience-decision">${esc(i.decision || '待核对')}</span><h3>${esc(i.claim)}</h3><p>${rich(i.reason)}</p>${sourceWrap(i.sourceIds)}</article>`).join('')}</div>`;
+   const leads=list(review.leads).length?`<section class="experience-leads"><h3>原帖与公开线索</h3><p>每条都注明实际读取范围；原帖全文、公开摘要和 AI 整理不具有相同的证据强度。</p>${review.leads.map(l=>`<div class="experience-lead"><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.title)} ↗</a><p>${rich(l.status || '阅读范围尚未确认，不作为已核实的实测经验。')}</p></div>`).join('')}</section>`:'';
+   $('panel-experience').innerHTML=head('EXPERIENCE · VERIFIED BOUNDARIES','经验与避坑，把有用的做法留下','排队与游览经验用于安排余量；票务、入口资格、行李与截止时间仍按官方规则。')+status+items+leads+(review.note?`<p class="experience-endnote">${rich(review.note)}</p>`:'');
+ }
+ // Optional online street map. The itinerary engine remains independent of this adapter.
+ let onlineMap=null,onlineTiles=null,onlineLayers=null,onlineMarkers=new Map(),onlineModel=null;
+ let leafletLoadPromise=null,onlineStatus='idle',onlineStatusMessage='打开地图标签后加载街道底图；需要联网。',onlineContextKey='';
+ let onlineEmbedFrame=null,onlineEmbedReason='',onlineEmbedView='all';
+ const isHostedMap=()=>/^https?:$/.test(String(location.protocol||''));
+ function onlinePlaceNavigationUrl(point){
+   const destination=point.mapQuery||point.address||point.name+' Paris';
+   return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(destination)+'&travelmode='+(state.personal.cityTransport==='public'?'transit':'driving');
+ }
+ function setOnlineMapStatus(kind,message){
+   onlineStatus=kind;onlineStatusMessage=message;
+   const status=$('online-map-status'),canvas=$('online-map-canvas'),legend=$('online-map-legend');
+   if(status){status.dataset.state=kind;status.textContent=message;}
+   if(canvas)canvas.hidden=kind==='error'||kind==='local';
+   if(legend)legend.hidden=!!onlineEmbedReason;
+   if(['error','local','degraded'].includes(kind)&&$('offline-map-details'))$('offline-map-details').open=true;
+ }
+ function loadLeaflet(){
+   if(globalThis.L?.version==='1.9.4'&&typeof globalThis.L.map==='function')return Promise.resolve(globalThis.L);
+   if(leafletLoadPromise)return leafletLoadPromise;
+   leafletLoadPromise=new Promise((resolve,reject)=>{
+     let completed=false,cssReady=false,jsReady=false;
+     const finish=error=>{if(completed)return;if(!error&&(!cssReady||!jsReady))return;completed=true;clearTimeout(timer);if(error){reject(error);return;}const api=globalThis.L;if(!api||api.version!=='1.9.4'||['map','tileLayer','layerGroup','divIcon','marker','polyline'].some(k=>typeof api[k]!=='function')){reject(new Error('地图组件未正确加载'));return;}resolve(api);};
+     const timer=setTimeout(()=>finish(new Error('地图加载超时')),15000);
+     try{
+       const css=document.createElement('link');css.id='leaflet-map-css';css.rel='stylesheet';css.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';css.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';css.crossOrigin='anonymous';css.onload=()=>{cssReady=true;finish();};css.onerror=()=>finish(new Error('地图样式加载失败'));
+       const script=document.createElement('script');script.id='leaflet-map-js';script.src='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';script.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';script.crossOrigin='anonymous';script.async=true;script.onload=()=>{jsReady=true;finish();};script.onerror=()=>finish(new Error('地图脚本加载失败'));
+       document.head.appendChild(css);document.head.appendChild(script);
+     }catch(error){finish(error);}
+   });
+   return leafletLoadPromise;
+ }
+ function disposeOnlineMap(){
+   if(onlineMap){try{onlineMap.remove();}catch(_){}}
+   onlineMap=null;onlineTiles=null;onlineLayers=null;onlineMarkers=new Map();onlineContextKey='';
+ }
+ function fitOnlineMap(){
+   if(!onlineMap||!onlineModel?.points.length)return;
+   onlineMap.fitBounds(onlineModel.points.map(p=>[p.lat,p.lon]),{padding:[28,28],maxZoom:15,animate:false});
+ }
+ function showOsmEmbed(reason){
+   if(state.tab!=='map'||!onlineModel)return;
+   onlineEmbedReason=reason||onlineEmbedReason||'使用官方内嵌街道地图。';
+   const host=$('online-map-canvas'),point=onlineModel.byId.get(state.map.selected)||onlineModel.points[0];if(!host||!point)return;
+   if(state.map.onlineFocus||state.map.onlinePopup){onlineEmbedView='point';state.map.onlineFocus=false;state.map.onlinePopup=false;}
+   let west,east,south,north;
+   if(onlineEmbedView==='point'){west=point.lon-.009;east=point.lon+.009;south=point.lat-.005;north=point.lat+.005;}
+   else{west=Math.min(...onlineModel.points.map(p=>p.lon))-.006;east=Math.max(...onlineModel.points.map(p=>p.lon))+.006;south=Math.min(...onlineModel.points.map(p=>p.lat))-.004;north=Math.max(...onlineModel.points.map(p=>p.lat))+.004;}
+   const bbox=[west,south,east,north].map(x=>x.toFixed(6)).join(','),marker=point.lat.toFixed(6)+','+point.lon.toFixed(6);
+   const url='https://www.openstreetmap.org/export/embed.html?bbox='+encodeURIComponent(bbox)+'&layer=mapnik&marker='+encodeURIComponent(marker);
+   if(!onlineEmbedFrame){
+     const iframe=document.createElement('iframe');iframe.id='online-map-iframe';iframe.title='OpenStreetMap官方街道地图：选中地点';iframe.loading='lazy';iframe.referrerPolicy='strict-origin-when-cross-origin';
+     iframe.onerror=()=>setOnlineMapStatus('degraded','官方内嵌地图暂未加载成功。下方离线示意和Google导航仍可使用。');
+     onlineEmbedFrame=iframe;host.appendChild(iframe);
+   }
+   if(onlineEmbedFrame.getAttribute('src')!==url)onlineEmbedFrame.setAttribute('src',url);
+   host.hidden=false;
+   setOnlineMapStatus('embed',onlineEmbedReason+' 本模式只标当前地点“'+point.name+'”；下方列表可切换。需要联网，完整路线顺序请展开离线示意。');
+ }
+ function syncOnlineMap(){
+   if(!onlineMap||!onlineLayers||!onlineModel||state.tab!=='map')return;
+   const L=globalThis.L,model=onlineModel;
+   onlineMap.invalidateSize({pan:false,animate:false});onlineLayers.clearLayers();onlineMarkers.clear();
+   for(const route of model.routes){
+     if(route.ids.length<2)continue;
+     const coordinates=route.ids.map(id=>model.byId.get(id)).filter(Boolean).map(p=>[p.lat,p.lon]);
+     if(coordinates.length>1)L.polyline(coordinates,{color:route.color,weight:3,opacity:.85,dashArray:'8 9',interactive:false}).addTo(onlineLayers);
+   }
+   for(const point of model.points){
+     const active=model.activeIds.has(point.id),selected=point.id===state.map.selected;
+     const marker=L.marker([point.lat,point.lon],{title:point.name,keyboard:true,riseOnHover:true,zIndexOffset:selected?1000:point.id==='hotel_reference'?500:0,icon:L.divIcon({className:'online-map-pin-shell',html:`<span class="online-map-pin ${selected?'is-selected':active?'is-active':''}">${point.number}</span>`,iconSize:[44,44],iconAnchor:[22,22],popupAnchor:[0,-18]})});
+     const popup=`<div class="online-map-popup"><strong>${esc(point.name)}</strong><p>${esc(point.description||point.note||'公开地点参考；准确入口请看导航。')}</p>${point.address?`<p>${esc(point.address)}</p>`:''}<a class="link-pill" href="${esc(onlinePlaceNavigationUrl(point))}" target="_blank" rel="noopener noreferrer">用 Google 地图导航 ↗</a></div>`;
+     marker.bindPopup(popup,{maxWidth:300});marker.on('click',()=>selectMapPoint(point.id,false));marker.addTo(onlineLayers);onlineMarkers.set(point.id,marker);
+   }
+   if(onlineContextKey!==model.contextKey){fitOnlineMap();onlineContextKey=model.contextKey;}
+   const point=model.byId.get(state.map.selected);
+   if(state.map.onlineFocus&&point){onlineMap.setView([point.lat,point.lon],Math.max(16,onlineMap.getZoom()),{animate:false});state.map.onlineFocus=false;}
+   if(state.map.onlinePopup&&onlineMarkers.has(state.map.selected)){onlineMarkers.get(state.map.selected).openPopup();state.map.onlinePopup=false;}
+ }
+ async function activateOnlineMap(){
+   if(state.tab!=='map'||!onlineModel)return;
+   try{
+     if(!isHostedMap()){showOsmEmbed('本地文件使用OpenStreetMap官方内嵌街道地图。');return;}
+     if(onlineEmbedReason){showOsmEmbed(onlineEmbedReason);return;}
+     if(!onlineMap){
+       setOnlineMapStatus('loading','正在加载真实街道地图；行程和其他表单仍可使用。');
+       const L=await loadLeaflet();if(state.tab!=='map')return;
+       if(!onlineMap){
+         const host=$('online-map-canvas');if(!host)return;host.hidden=false;
+         onlineMap=L.map(host,{zoomControl:true,attributionControl:true,scrollWheelZoom:false,trackResize:false});onlineLayers=L.layerGroup().addTo(onlineMap);
+         let tileErrors=0;
+         onlineTiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,noWrap:true,keepBuffer:1,updateWhenIdle:true,referrerPolicy:'strict-origin-when-cross-origin',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'});
+         onlineTiles.on('loading',()=>{tileErrors=0;});onlineTiles.on('tileerror',()=>{tileErrors+=1;setOnlineMapStatus('degraded','部分街道底图未能加载。可使用下方离线备选，或打开Google地图继续导航。');});
+         onlineTiles.on('load',()=>setOnlineMapStatus(tileErrors?'degraded':'ready',tileErrors?'部分底图加载失败；离线示意和Google导航仍可使用。':'真实街道底图已加载。虚线只是地点顺序，不是道路导航或实时交通。'));
+         onlineTiles.addTo(onlineMap);setOnlineMapStatus('ready','地图已就绪，街道底图按当前视野加载；虚线仅表示地点顺序。');
+       }
+     }
+     syncOnlineMap();
+   }catch(_){disposeOnlineMap();try{showOsmEmbed('地图组件未能加载，已切换到OpenStreetMap官方内嵌街道地图。');}catch(__){setOnlineMapStatus('error','联网地图暂时无法加载，已展开离线备选；其他行程功能与Google导航仍可使用。');}}
+ }
+
+ let mapGeometry=null;
+ function applyMapViewBox(){
+   const svg=$('reference-map-svg');if(!svg||!mapGeometry)return;
+   const {W,H,byId}=mapGeometry,zoom=state.map.zoom,w=W/zoom,h=H/zoom,point=byId.get(state.map.selected);
+   const cx=point?point.x:W/2,cy=point?point.y:H/2;
+   const x=Math.max(0,Math.min(W-w,cx-w/2)),y=Math.max(0,Math.min(H-h,cy-h/2));
+   svg.setAttribute('viewBox',`${x.toFixed(2)} ${y.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`);
+   if($('map-zoom-value'))$('map-zoom-value').textContent=`${Math.round(zoom*100)}%`;
+   if($('map-zoom'))$('map-zoom').value=String(zoom);
+ }
+ function selectMapPoint(id,focus=false){
+   if(!mapGeometry?.byId.has(String(id)))return;state.map.selected=String(id);if(focus)state.map.zoom=Math.max(1.75,state.map.zoom);state.map.onlineFocus=!!focus;state.map.onlinePopup=true;renderReferenceMap();
+ }
+ function renderReferenceMap(){
+   const retainedOnlineContainer=onlineMap?.getContainer?.()||(onlineEmbedFrame?$('online-map-canvas'):null),offlineWasOpen=$('offline-map-details')?.open||false;
+   const data=D.mapData || {},input=list(data.points).filter(p=>Number.isFinite(Number(p.lat))&&Number.isFinite(Number(p.lon ?? p.lng)));
+   const area=list(P.hotelAreas).find(a=>a.id===state.personal.hotelArea),reference=input.find(p=>p.id===area?.mapPointId),hotelId='hotel_reference';
+   if(reference&&state.personal.hotelArea!=='unknown')input.push({...reference,id:hotelId,name:'住宿片区参考点',shortName:'住宿片区参考',description:`${area.label}。本点沿用所选片区的公开参考坐标，不是酒店精确位置。${state.personal.hotelAddress?'详细地址已用于导航链接，但没有在此地图自动定位。':'填入完整酒店地址后，外部导航将使用该地址。'}`,mapQuery:hotelQuery(),address:state.personal.hotelAddress || undefined,kind:'hotel_reference'});
+   if(!input.length){$('panel-map').innerHTML=head('MAP · OFFLINE REFERENCE','参考地图','公开地标的方位参考；具体出入口与步行路线以联网导航和现场指示为准。')+'<p class="empty">地图点位尚未提供；请使用各行程卡片里的地图按钮查看地点。</p>';return;}
+   const narrow=matchMedia('(max-width:760px)').matches,W=narrow?600:900,H=narrow?500:540,padX=narrow?55:65,padY=64;
+   const lat0=input.reduce((a,p)=>a+Number(p.lat),0)/input.length,lon0=input.reduce((a,p)=>a+Number(p.lon ?? p.lng),0)/input.length,rad=Math.PI/180,R=6371000;
+   const points=input.map((p,i)=>({...p,id:String(p.id),name:p.name || p.label || String(p.id),lat:Number(p.lat),lon:Number(p.lon ?? p.lng),number:i+1,rx:(Number(p.lon ?? p.lng)-lon0)*rad*R*Math.cos(lat0*rad),ry:-(Number(p.lat)-lat0)*rad*R}));
+   const minX=Math.min(...points.map(p=>p.rx)),maxX=Math.max(...points.map(p=>p.rx)),minY=Math.min(...points.map(p=>p.ry)),maxY=Math.max(...points.map(p=>p.ry));
+   const scale=Math.min((W-2*padX)/Math.max(1,maxX-minX),(H-2*padY)/Math.max(1,maxY-minY));
+   const left=(W-(maxX-minX)*scale)/2,top=(H-(maxY-minY)*scale)/2;
+   points.forEach(p=>{p.x=left+(p.rx-minX)*scale;p.y=top+(p.ry-minY)*scale;});
+   const byId=new Map(points.map(p=>[p.id,p]));mapGeometry={W,H,byId};
+   if(!byId.has(state.map.selected))state.map.selected=(points.find(p=>p.id==='louvre_pyramid') || points[0]).id;
+   const selected=byId.get(state.map.selected),blocked=state.scenario==='rush'&&($('rush-status').dataset.state==='blocked'||unsupportedAirport()||wallStamp(state.arrival.dateTime)===null||state.arrival.dateTime.slice(0,10)!=='2026-12-13');
+   const storagePoint=data.storagePointIds?.[state.rush.storageId] || points.find(p=>p.storageId===state.rush.storageId)?.id;
+   const resolveId=id=>String(id)==='$storage'?String(storagePoint || ''):String(id)==='$hotel'?(reference?hotelId:''):String(id);
+   const scenario=D.scenarios[state.scenario]||{},override=scenario.airportOverrides?.[state.airport]||{},airport=D.airports[state.airport]||{};
+   const day1Events=arrivalTimeline((state.arrival.mode==='flight'?override.day1:null)||scenario.day1||(state.scenario!=='rush'&&state.arrival.mode==='flight'?airport.day1:null)||D.day1);
+   const keptDay1=personalizedTimeline(day1Events,'day1',true).kept,keptDay2=personalizedTimeline(scenario.day2,'day2',true).kept,keptExtra=personalizedTimeline(scenario.extra||D.extra,'extra',true).kept;
+   const contains=(events,re)=>events.some(e=>re.test(String(e.title||'')));
+   const allowed=(id,isSecond)=>{if(id===hotelId)return true;if(!isSecond){if(id==='trocadero'||id==='eiffel')return contains(keptDay1,/Trocadéro|铁塔|闪灯/);if(id==='louvre_pyramid')return contains(keptDay1,/卢浮宫金字塔|安检检票|Denon/);if(id.startsWith('storage_'))return contains(keptDay1,/近馆寄存|所选寄存点|取箱.*酒店/);return true;}if(id==='louvre_pyramid')return contains(keptDay2,/卢浮宫精简参观|更从容地逛卢浮宫|出馆|离馆/)||keptDay2.some(e=>e.kind==='museum');if(id==='arts_bridge')return contains(keptExtra,/艺术桥/);if(id==='st_germain')return contains(keptExtra,/圣日耳曼/);if(id==='notre_dame')return contains(keptExtra,/巴黎圣母院/);if(id==='st_michel')return contains(keptExtra,/拉丁区/);return true;};
+   const routes=(blocked?[]:list(data.routes?.[state.scenario])).map((raw,i)=>{const r=Array.isArray(raw)?{pointIds:raw}:raw;const isSecond=String(r.day||'').includes('day2')||String(r.day||'').includes('14');let ids=list(r.pointIds||r.ids||r.points).map(resolveId).filter(id=>byId.has(id)&&allowed(id,isSecond));if(!ids.some(id=>id!==hotelId))ids=[];return {...r,index:i,ids,color:isSecond?'#3c7b72':'#b27b36',dash:isSecond?'10 7':'',label:r.label||(isSecond?'14日连接顺序':'13日连接顺序')};}).filter(r=>r.ids.length);
+   const activeIds=new Set(routes.flatMap(r=>r.ids));
+   const defs=routes.map(r=>`<marker id="map-arrow-${r.index}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="${r.color}"/></marker>`).join('');
+   const paths=routes.filter(r=>r.ids.length>1).map(r=>`<polyline points="${r.ids.map(id=>{const p=byId.get(id);return p.x.toFixed(2)+','+p.y.toFixed(2);}).join(' ')}" fill="none" stroke="${r.color}" stroke-width="3.1" stroke-linejoin="round" ${r.dash?`stroke-dasharray="${r.dash}"`:''} marker-end="url(#map-arrow-${r.index})" opacity=".85"><title>${esc(r.label)}；连线不是实际道路</title></polyline>`).join('');
+   const placed=[];
+   const badge=p=>{const candidates=[[0,-26],[26,0],[-26,0],[0,26],[34,-28],[-34,-28],[34,28],[-34,28],[0,-58],[48,0],[-48,0]];let result=null;for(const [dx,dy]of candidates){const q={x:Math.max(20,Math.min(W-20,p.x+dx)),y:Math.max(20,Math.min(H-20,p.y+dy))};if(placed.every(a=>Math.hypot(q.x-a.x,q.y-a.y)>38)){result=q;break;}}if(!result)result={x:p.x,y:p.y-26};placed.push(result);return result;};
+   const markers=points.map(p=>{const b=badge(p),chosen=p.id===state.map.selected,active=activeIds.has(p.id),stroke=chosen?'#276459':active?'#193246':'#819294',fill=chosen?'#276459':'#fffefa';return `<g class="map-point" role="button" tabindex="0" aria-label="${p.number}，${esc(p.name)}，显示详情" aria-pressed="${chosen}" data-map-select="${esc(p.id)}"><title>${esc(p.name)}</title><circle cx="${p.x.toFixed(2)}" cy="${p.y.toFixed(2)}" r="4.2" fill="${stroke}"/><line x1="${p.x.toFixed(2)}" y1="${p.y.toFixed(2)}" x2="${b.x.toFixed(2)}" y2="${b.y.toFixed(2)}" stroke="${stroke}" stroke-width="1.3"/><circle cx="${b.x.toFixed(2)}" cy="${b.y.toFixed(2)}" r="27" fill="transparent"/><circle class="map-pin-bubble" cx="${b.x.toFixed(2)}" cy="${b.y.toFixed(2)}" r="16" fill="${fill}" stroke="${stroke}" stroke-width="${chosen?3:1.8}"/><text class="map-pin-number" x="${b.x.toFixed(2)}" y="${(b.y+6).toFixed(2)}" text-anchor="middle" fill="${chosen?'#ffffff':stroke}">${p.number}</text></g>`;}).join('');
+   const svg=`<svg class="reference-map" id="reference-map-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="巴黎公开地标相对位置图；编号可选择，下方列表提供同样的交互"><title>巴黎地标方位与所选方案的连接顺序</title><desc>北方朝上。根据约值经纬度做局部投影；彩色线只连接地点，不代表真实道路或实时导航。不显示未确定酒店。</desc><defs>${defs}</defs>${paths}${markers}</svg>`;
+   const north='<svg class="map-north" viewBox="0 0 25 45" aria-label="北方朝上" role="img"><text x="12.5" y="12" text-anchor="middle" font-size="11" fill="#3b5967">N</text><path d="M12.5 39 V20 M6.5 26 L12.5 18 L18.5 26" stroke="#3b5967" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>';
+   const legend=routes.map(r=>`<span><svg viewBox="0 0 31 8" aria-hidden="true"><line x1="0" y1="4" x2="31" y2="4" stroke="${r.color}" stroke-width="3" ${r.dash?'stroke-dasharray="6 4"':''}/></svg>${esc(r.label)}</span>`).join('');
+   const mapQuery=selected.mapQuery || selected.address || selected.name+' Paris';
+   const detail=`<aside class="map-detail" aria-live="polite"><span class="detail-index">${selected.number}</span><h3>${esc(selected.name)}</h3>${selected.address?`<p>${esc(selected.address)}</p>`:''}<p>${rich(selected.description || selected.note || '公开地标参考点；准确出入口与通行条件请以现场及导航为准。')}</p>${sourceWrap(selected.sourceIds)}<a class="link-pill" href="${esc(onlinePlaceNavigationUrl(selected))}" target="_blank" rel="noopener noreferrer">在 Google 地图中导航 ↗</a>${selected.sourceUrl?`<a class="link-pill" href="${esc(safeUrl(selected.sourceUrl))}" target="_blank" rel="noopener noreferrer">查看点位来源 ↗</a>`:''}<p>外部导航需要联网。商家点位只说明位置，不代表有可用柜位或已完成预订。</p></aside>`;
+   const buttons=points.map(p=>`<button type="button" class="map-place-button" data-map-select="${esc(p.id)}" aria-pressed="${p.id===state.map.selected}"><span>${p.number}</span><span class="map-place-name">${esc(p.shortName || p.name)}</span></button>`).join('');
+   const dest=personalDestination(),query=hotelQuery();
+   const destinationCard=dest?.mapQuery?`<div class="extension-note"><strong>离开地点：${esc(dest.label)}</strong><p>机场 / 车站未在这张市中心小地图中定位；请另查正确航站楼或出发大厅。</p><a class="link-pill" href="${esc(query?routeUrl(query,dest.mapQuery,state.personal.departureMode==='flight'?'airport':'city'):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(dest.mapQuery))}" target="_blank" rel="noopener noreferrer">${query?'住宿→离开地点':'查看离开地点'} ↗</a></div>`:'';
+   const hotelNote=state.personal.hotelArea==='unknown'&&query?'<p class="map-help">已填酒店地址用于导航；尚未选择住宿片区，因此此图不绘制酒店位置。</p>':'';
+   const onlineLegend=routes.map(r=>`<span><svg viewBox="0 0 31 8" aria-hidden="true"><line x1="0" y1="4" x2="31" y2="4" stroke="${r.color}" stroke-width="3" stroke-dasharray="6 4"/></svg>${esc(r.label)}</span>`).join('');
+   $('panel-map').innerHTML=head('MAP · STREETS & PLACES','真实街道地图与导航','点编号查看地点与Google导航；改变方案、住宿或离开时限后，保留地点与虚线会随之更新。','街道底图需联网')+`<div class="map-disclaimer">街道底图来自OpenStreetMap。彩色虚线仅表示保留地点的连接顺序，<strong>不是可走道路、驾车路线或实时交通</strong>。住宿只画所选片区参考点，不自动定位手填地址。</div><p class="map-plan-label">当前方案：${esc(D.scenarios?.[state.scenario]?.label||'')}${state.scenario==='rush'?' · 寄存点：'+esc(chosenStorage().label):''}${state.scenario==='extended'?' · 仅按09:00早场；下午票须另排':''}</p>${blocked?'<div class="map-blocked">当前到达或寄存时间条件不满足B的窗口，不绘制可执行路线；地点仍可查看。</div>':''}<div class="map-layout"><div class="online-map-card"><div class="online-map-toolbar"><button type="button" id="online-map-reset">查看全图</button><button type="button" id="online-map-offline">查看离线备选</button></div><p class="online-map-status" id="online-map-status" role="status" aria-live="polite">${esc(onlineStatusMessage)}</p><div class="online-map-canvas" id="online-map-canvas" role="region" aria-label="巴黎真实街道地图，可缩放与点击景点"></div><p class="online-map-attribution">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">报告地图问题</a></p><div class="map-legend" id="online-map-legend">${onlineLegend||'<span>当前无保留路线；仍可查看各地点。</span>'}</div></div>${detail}</div><div class="map-point-list" aria-label="地图地点列表">${buttons}</div>${hotelNote}${destinationCard}<details class="offline-map-details" id="offline-map-details" ${offlineWasOpen?'open':''}><summary>离线方位示意 · 备用</summary><div class="map-disclaimer">${rich(data.note||'离线示意仅表示相对位置，连线不是实际道路；不能据此测距或导航。')}</div><div class="map-controls"><label class="map-zoom-control" for="map-zoom">示意图缩放 <strong id="map-zoom-value">${Math.round(state.map.zoom*100)}%</strong><input id="map-zoom" type="range" min="1" max="3" step="0.25" value="${state.map.zoom}" aria-label="离线示意图缩放"></label><button type="button" class="map-reset" id="map-reset">复位示意图</button></div><div class="map-stage" id="reference-map-stage">${svg}${north}<span class="map-stage-caption">离线方位示意 · 连线不是道路</span></div><p class="map-help">示意图按约值经纬度作局部投影；离线仍可看点位与行程，联网导航请使用Google地图。${data.sourceNote?' '+rich(data.sourceNote):''}</p></details>`;
+   if(retainedOnlineContainer&&(onlineMap||onlineEmbedFrame)){const fresh=$('online-map-canvas');if(fresh&&typeof fresh.replaceWith==='function')fresh.replaceWith(retainedOnlineContainer);else{disposeOnlineMap();onlineEmbedFrame=null;}}
+   onlineModel={points,routes,activeIds,byId,contextKey:JSON.stringify({points:points.map(p=>[p.id,p.lat,p.lon]),routes:routes.map(r=>r.ids)})};
+   setOnlineMapStatus(onlineStatus,onlineStatusMessage);
+   $('online-map-reset').addEventListener('click',()=>{if(onlineMap){fitOnlineMap();onlineMap.closePopup();}else if(onlineEmbedFrame){onlineEmbedView='all';showOsmEmbed(onlineEmbedReason);}});
+   $('online-map-offline').addEventListener('click',()=>{$('offline-map-details').open=true;$('offline-map-details').scrollIntoView({block:'nearest',behavior:'smooth'});});
+   $('map-zoom').addEventListener('input',e=>{const z=Number(e.target.value);state.map.zoom=Number.isFinite(z)?Math.max(1,Math.min(3,z)):1;applyMapViewBox();});
+   $('map-reset').addEventListener('click',()=>{state.map.zoom=1;applyMapViewBox();});
+   applyMapViewBox();
+   if(state.tab==='map')activateOnlineMap();
+ }
+ function updateCheckCount(){const all=list(D.checklist),done=all.filter(c=>state.checks[c.id]).length;if($('check-count')) $('check-count').textContent=`${done} / ${all.length} 已确认`;}
+ function selectTab(name,focus=false){
+   const valid=['day1','day2','extra','practical','experience','map'];if(!valid.includes(name))return;
+   state.tab=name;
+   document.querySelectorAll('[data-tab]').forEach(b=>{const active=b.dataset.tab===name;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;if(active&&focus)b.focus();});
+   valid.forEach(n=>{$('panel-'+n).hidden=n!==name;});
+   if(name==='map')requestAnimationFrame(()=>activateOnlineMap());
+ }
+ function showSource(id){selectTab('practical');$('sources').open=true;const el=$('source-'+id);if(el){requestAnimationFrame(()=>el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));}}
+ const meta=D.meta || {};
+ document.title=meta.title || '巴黎短途独行攻略';
+ $('page-title').textContent=meta.title || '巴黎短途独行攻略';
+ $('subtitle').textContent=meta.subtitle || '';
+ $('date-label').textContent=meta.dateLabel || '2026.12.13 — 12.14';
+ $('time-zone').textContent=meta.timezone || '全部为巴黎当地时间';
+ $('updated').textContent=meta.updated ? '核实于 '+meta.updated : '';
+ if(!meta.updated)$('updated').hidden=true;
+ $('footer-note').textContent=D.footerNote || '';
+ if(list(meta.pending).length){$('pending-block').hidden=false;$('pending-block').innerHTML='<strong>出发前仍需确认</strong><ul class="pending-list">'+meta.pending.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';}
+ if(list(meta.assumptions).length){$('assumptions-block').hidden=false;$('assumptions-list').innerHTML=meta.assumptions.map(x=>`<li>${esc(x)}</li>`).join('');}
+ $('scenario-select').innerHTML=Object.entries(D.scenarios || {}).map(([key,s])=>`<option value="${esc(key)}">${esc(s.label)}</option>`).join('');
+ $('airport-select').innerHTML=Object.entries(D.airports || {}).map(([key,a])=>`<option value="${esc(key)}">${esc(a.label)}</option>`).join('');
+ $('scenario-select').value=state.scenario;$('airport-select').value=state.airport;$('rain-toggle').checked=state.rain;
+ $('scenario-select').addEventListener('change',e=>{state.scenario=e.target.value;save();renderArrivalResults();renderPersonalResults();renderPlans();});
+ function invalidateArrival(){state.personal.transferVerified=false;state.rush.eta='';state.rush.entranceEta='';}
+ function resetArrivalTravel(){const a=state.arrival,d=AP?.getDefaults({mode:a.mode,locationId:a.mode==='train'?a.station:a.airport})||{};a.exitMinutes=String(d.exitMinutes??(a.mode==='train'?20:75));a.transferMinutes=String(d.transferMinutes??(a.mode==='train'?45:90));invalidateArrival();}
+ $('airport-select').addEventListener('change',e=>{state.airport=e.target.value;state.arrival.airport=e.target.value;resetArrivalTravel();refreshPersonal(true);});
+ $('rain-toggle').addEventListener('change',e=>{state.rain=e.target.checked;save();renderPlans();});
+ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>selectTab(b.dataset.tab)));
+ document.querySelector('[role=tablist]').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const names=['day1','day2','extra','practical','experience','map'];let i=names.indexOf(state.tab);if(e.key==='Home')i=0;else if(e.key==='End')i=names.length-1;else i=(i+(e.key==='ArrowRight'?1:-1)+names.length)%names.length;e.preventDefault();selectTab(names[i],true);});
+ $('rush-ticket').addEventListener('change',e=>{state.rush.ticket=e.target.checked;save();renderPlans();});
+ $('rush-storage').addEventListener('change',e=>{state.rush.storage=e.target.checked;save();renderPlans();});
+ $('rush-storage-select').addEventListener('change',e=>{state.rush.storageId=e.target.value;state.rush.storage=false;state.rush.eta='';state.rush.entranceEta='';save();renderArrivalResults();renderPlans();});
+ $('rush-eta').addEventListener('input',e=>{state.rush.eta=e.target.value;save();renderPlans();});
+ $('rush-entrance-eta').addEventListener('input',e=>{state.rush.entranceEta=e.target.value;save();renderPlans();});
+ $('p-hotel-area').addEventListener('change',e=>{const p=state.personal;p.hotelArea=e.target.value;p.hotelTouched=true;const area=list(P.hotelAreas).find(x=>x.id===p.hotelArea)||{};p.hotelToLouvreMinutes=String(area.toLouvreMinutes??60);p.sightToHotelMinutes=String(area.fromLastSightMinutes??60);state.arrival.hotelToTowerMinutes=String(area.toTowerMinutes??60);p.morningManual=false;p.transferVerified=false;refreshPersonal(true);});
+ $('p-city-transport').addEventListener('change',e=>{state.personal.cityTransport=e.target.value;invalidateArrival();refreshPersonal(true);});
+ $('a-mode').addEventListener('change',e=>{state.arrival.mode=e.target.value;resetArrivalTravel();refreshPersonal(true);});
+ $('a-airport').addEventListener('change',e=>{state.airport=e.target.value;state.arrival.airport=e.target.value;resetArrivalTravel();refreshPersonal(true);});
+ $('a-station').addEventListener('change',e=>{state.arrival.station=e.target.value;resetArrivalTravel();refreshPersonal(true);});
+ for(const [id,key]of Object.entries(arrivalFieldMap))$(id).addEventListener('input',e=>{state.arrival[key]=e.target.value;invalidateArrival();refreshPersonal(false);});
+ $('p-mode').addEventListener('change',e=>{state.personal.departureMode=e.target.value;applyTravelDefaults();refreshPersonal(true);});
+ $('p-airport').addEventListener('change',e=>{state.personal.airport=e.target.value;applyTravelDefaults();refreshPersonal(true);});
+ $('p-station').addEventListener('change',e=>{state.personal.station=e.target.value;applyTravelDefaults();refreshPersonal(true);});
+ $('p-service').addEventListener('change',e=>{const p=state.personal;p[p.departureMode==='train'?'trainService':'flightService']=e.target.value;applyTravelDefaults();refreshPersonal(true);});
+ for(const [id,key]of Object.entries(personalFieldMap))$(id).addEventListener('input',e=>{const p=state.personal;p[key]=e.target.value;p.transferVerified=false;if(['hotelName','hotelAddress','sightToHotelMinutes','luggageMinutes'].includes(key))p.hotelTouched=true;if(key==='hotelToLouvreMinutes')p.morningManual=true;refreshPersonal(false);});
+ $('p-verified').addEventListener('change',e=>{state.personal.transferVerified=e.target.checked;refreshPersonal(false);});
+ $('personal-reset').addEventListener('click',()=>{state.personal=personalDefaults();state.airport=AD.locationId||'unknown';state.arrival=arrivalDefaults();invalidateArrival();refreshPersonal(true);});
+ document.addEventListener('click',e=>{const switcher=e.target.closest('[data-plan-switch]');if(switcher&&D.scenarios?.[switcher.dataset.planSwitch]){state.scenario=switcher.dataset.planSwitch;$('scenario-select').value=state.scenario;save();renderArrivalResults();renderPersonalResults();renderPlans();return;}const a=e.target.closest('[data-source]');if(a){e.preventDefault();showSource(a.dataset.source);return;}const p=e.target.closest('[data-map-select]');if(p){selectMapPoint(p.dataset.mapSelect,p.tagName?.toLowerCase()==='button');}});
+ document.addEventListener('keydown',e=>{const p=e.target.closest('[data-map-select]');if(p&&['Enter',' '].includes(e.key)&&p.tagName?.toLowerCase()!=='button'){e.preventDefault();selectMapPoint(p.dataset.mapSelect);}});
+ document.addEventListener('change',e=>{if(e.target.matches('[data-check-id]')){state.checks[e.target.dataset.checkId]=e.target.checked;updateCheckCount();save();}});
+ $('print-button').addEventListener('click',()=>window.print());
+ $('checklist-button').addEventListener('click',()=>{selectTab('practical');requestAnimationFrame(()=>$('checklist-card').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));});
+ if(typeof window.addEventListener==='function')window.addEventListener('resize',()=>{if(D.mapData)renderReferenceMap();});
+ renderPersonalControls();renderArrivalControls();renderArrivalResults();renderPersonalResults();renderPlans();renderPractical();renderExperience();selectTab('day1');
+ if(location.hash.startsWith('#source-'))showSource(decodeURIComponent(location.hash.slice(8)));
+})();
+</script>
+</body>
+</html>
