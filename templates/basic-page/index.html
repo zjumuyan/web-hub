@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>页面标题</title>
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { color-scheme: light; }
+    body { margin: 0; background: #f5f3ed; color: #24392f; font: 400 17px/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { width: min(100% - 40px, 760px); margin: 40px auto; padding: clamp(24px, 5vw, 44px); border: 1px solid #d9ded5; border-radius: 20px; background: #fffefb; }
+    h1 { margin: 0 0 20px; font-size: clamp(28px, 5vw, 38px); line-height: 1.3; letter-spacing: -.02em; }
+    p { margin: 0 0 20px; overflow-wrap: anywhere; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    button, input { font: inherit; font-size: 16px; }
+    button { min-height: 44px; padding: 10px 18px; border: 1px solid #b9c6bc; border-radius: 12px; background: #fffefb; color: #254936; cursor: pointer; touch-action: manipulation; }
+    button.primary { background: #254936; border-color: #254936; color: #fff; }
+    button:hover:not(:disabled) { filter: brightness(.96); }
+    button:disabled { opacity: .55; cursor: default; }
+    button:focus-visible, input:focus-visible { outline: 3px solid #b5822b; outline-offset: 3px; }
+    .note { color: #59665e; font-size: 16px; margin: 16px 0 0; }
+    #share-status:empty { display: none; }
+    .manual { margin-top: 20px; padding: 18px; border-radius: 12px; background: #edf1e9; }
+    label { display: block; margin-bottom: 8px; }
+    input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #a8b7a9; border-radius: 8px; background: #fff; color: #24392f; }
+    .manual p { margin: 10px 0; font-size: 16px; }
+    @media (max-width: 420px) { main { width: calc(100% - 28px); margin: 20px auto; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>页面标题</h1>
+    <p>将此处替换为要分享的正文。</p>
+    <div class="actions" aria-label="分享本页">
+      <button class="primary" id="share-page" type="button">分享当前页</button>
+      <button id="copy-page" type="button">复制当前页链接</button>
+    </div>
+    <p class="note">分享的是本页地址，不包含查询参数或页内状态。</p>
+    <p class="note" id="share-status" role="status" aria-live="polite"></p>
+    <section class="manual" id="manual-copy" hidden aria-label="手动复制链接">
+      <label for="share-url">当前页面的分享地址</label>
+      <input id="share-url" type="url" readonly autocomplete="off" spellcheck="false">
+      <p>自动复制不可用。请长按或选中上方地址，手动复制。</p>
+      <button id="close-manual" type="button">收起</button>
+    </section>
+  </main>
+  <script>
+    (() => {
+      'use strict';
+      const byId = id => document.getElementById(id);
+      const localMessage = '本地预览：请先发布页面，再复制或分享公开网址。不会复制本机文件路径。';
+      function pageUrl() {
+        try {
+          const url = new URL(window.location.href);
+          if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) return null;
+          url.search = '';
+          url.hash = '';
+          url.pathname = url.pathname.replace(/\/index\.html$/i, '/');
+          return url.href;
+        } catch (_) { return null; }
+      }
+      function announce(text) { byId('share-status').textContent = text; }
+      function manualCopy(url) {
+        byId('share-url').value = url;
+        byId('manual-copy').hidden = false;
+        announce('请在下方手动复制链接。');
+        byId('share-url').focus();
+        byId('share-url').select();
+      }
+      async function copyPage() {
+        const url = pageUrl();
+        if (!url) { byId('manual-copy').hidden = true; announce(localMessage); return; }
+        try {
+          if (typeof navigator.clipboard?.writeText !== 'function') throw new Error('Clipboard unavailable');
+          await navigator.clipboard.writeText(url);
+          byId('manual-copy').hidden = true;
+          announce('链接已复制，可以粘贴分享。');
+        } catch (_) { manualCopy(url); }
+      }
+      async function sharePage() {
+        const url = pageUrl();
+        if (!url) { byId('manual-copy').hidden = true; announce(localMessage); return; }
+        const payload = { title: document.title, url };
+        announce('');
+        try {
+          if (typeof navigator.share !== 'function' || (typeof navigator.canShare === 'function' && !navigator.canShare(payload))) {
+            await copyPage();
+            return;
+          }
+          await navigator.share(payload);
+          byId('manual-copy').hidden = true;
+          announce('系统已接收分享请求，请在所选应用中确认。');
+        } catch (error) {
+          if (error?.name === 'AbortError') return;
+          await copyPage();
+        }
+      }
+      byId('copy-page').addEventListener('click', copyPage);
+      byId('share-page').addEventListener('click', sharePage);
+      byId('close-manual').addEventListener('click', () => {
+        byId('manual-copy').hidden = true;
+        byId('copy-page').focus();
+      });
+      if (!pageUrl()) {
+        byId('copy-page').disabled = true;
+        byId('share-page').disabled = true;
+        announce(localMessage);
+      }
+    })();
+  </script>
+</body>
+</html>
